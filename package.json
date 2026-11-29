@@ -1,6 +1,6 @@
 {
   "name": "@eneskeremaydin/seniormode",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Real-world engineering knowledge for AI coding agents. Includes a local Agent Skill, engineering decision records, CLI, and MCP.",
   "type": "module",
   "license": "(MIT AND CC-BY-4.0)",

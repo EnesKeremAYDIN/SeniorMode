@@ -16,7 +16,7 @@
 
 เริ่มต้นด้วยผลลัพธ์ที่คุณต้องการ SeniorMode ช่วยให้ตัวแทนของคุณเปลี่ยนคำขอทั่วไปให้เป็นการตัดสินใจที่เหมาะกับโครงการของคุณ ปกป้องสิ่งที่สำคัญ และสามารถตรวจสอบได้ ความรู้จะมีอยู่ในท้องถิ่นเพื่อให้คุณและตัวแทนตรวจสอบได้
 
-**103** การตัดสินใจทางวิศวกรรม · **13** หมวดหมู่ · **16** มาตรฐานทางวิศวกรรม · **5** ตัวแทนที่ได้รับการสนับสนุน
+**107** การตัดสินใจทางวิศวกรรม · **13** หมวดหมู่ · **16** มาตรฐานทางวิศวกรรม · **5** ตัวแทนที่ได้รับการสนับสนุน
 
 ## ทำไมการสับเปลี่ยนจึงรู้สึกเสีย?
 
@@ -31,6 +31,8 @@
 การสุ่มสามเพลงจากหกเพลงเดียวกันแสดงให้เห็นว่าเหตุใดการเล่นแบบสุ่มจึงยังคงรู้สึกซ้ำซาก ทุกเพลงจะยังคงอยู่ในคิว และเพลงของศิลปินคนเดียวกันจะถูกเว้นระยะห่างเมื่อเพลย์ลิสต์อนุญาต [สุ่มเพลง](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;ลองสาธิตสด</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;ดูตัวอย่างพร้อมคำบรรยายเสียง</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 ค้นหาปัญหาที่คุณกำลังเผชิญด้านล่าง แต่ละรายการจะเชื่อมโยงกับคู่มือภาษาอังกฤษพร้อมตัวเลือก ข้อดี และวิธีการตรวจสอบผลลัพธ์
 
-**103** การตัดสินใจทางวิศวกรรม · **13** หมวดหมู่ · **16** มาตรฐานทางวิศวกรรม
+**107** การตัดสินใจทางวิศวกรรม · **13** หมวดหมู่ · **16** มาตรฐานทางวิศวกรรม
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;อัลกอริทึมและโครงสร้างข้อมูล (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;สถาปัตยกรรม (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;แบ็กเอนด์และ API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;เห็นพ้องต้องกัน (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;ข้อมูลและการจัดเก็บข้อมูล (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;ส่วนหน้า (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;ภูมิสารสนเทศ (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;เครือข่าย (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;ประสิทธิภาพ (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;พฤติกรรมของผลิตภัณฑ์ (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;ความน่าเชื่อถือ (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;ความปลอดภัย (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;การทดสอบ (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;มาตรฐานทางวิศวกรรม (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;อัลกอริทึมและโครงสร้างข้อมูล (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;สถาปัตยกรรม (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;แบ็กเอนด์และ API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;เห็นพ้องต้องกัน (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;ข้อมูลและการจัดเก็บข้อมูล (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;ส่วนหน้า (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;ภูมิสารสนเทศ (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;เครือข่าย (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;ประสิทธิภาพ (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;พฤติกรรมของผลิตภัณฑ์ (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;ความน่าเชื่อถือ (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;ความปลอดภัย (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;การทดสอบ (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;มาตรฐานทางวิศวกรรม (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>ความปลอดภัย (8)</summary>
+<summary>ความปลอดภัย (12)</summary>
 
 - [การเข้าถึงบันทึกส่วนบุคคล](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — คุณจะตรวจสอบได้อย่างไรว่าบุคคลสามารถอ่านหรือแก้ไขบันทึกเฉพาะที่พวกเขาร้องขอได้
 - [ข้อ จำกัด ของเนื้อหาเบราว์เซอร์](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — คุณจะจำกัดการโหลดเพจในขณะที่จัดสรรทรัพยากรที่ต้องการอย่างแท้จริงได้อย่างไร
 - [การสุ่มที่ปลอดภัย](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — เมื่อใดที่ค่าสุ่มจำเป็นต้องคาดเดาไม่ได้ และเมื่อใดที่ผลลัพธ์ที่ยุติธรรมจะเพียงพอ
 - [การป้องกันคำขอข้ามไซต์](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — คุณจะป้องกันไม่ให้ไซต์อื่นเริ่มดำเนินการในเบราว์เซอร์ที่ลงชื่อเข้าใช้ได้อย่างไร
+- [การกู้คืน MFA และวงจรปัจจัยยืนยันตัวตน](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — จะเปลี่ยนหรือลบปัจจัยเข้าสู่ระบบที่สูญหายโดยไม่ลดความปลอดภัยบัญชีได้อย่างไร?
 - [แบบสอบถามที่มีพารามิเตอร์](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — คุณจะส่งผ่านอินพุตของผู้ใช้ไปยังฐานข้อมูลเป็นค่าแทนข้อความค้นหาที่ปฏิบัติการได้อย่างไร
+- [Passkey และการยืนยันตัวตนที่ทนต่อฟิชชิง](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — จะป้องกันเว็บไซต์ปลอมและตรวจสอบ Passkey อย่างถูกต้องได้อย่างไร?
 - [การอัพโหลดไฟล์อย่างปลอดภัย](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — คุณจะตรวจสอบ จัดเก็บ และให้บริการการอัปโหลดของผู้ใช้อย่างปลอดภัยได้อย่างไร
 - [วงจรชีวิตข้อมูลรับรอง](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — คุณจะจัดเก็บและหมุนเวียนข้อมูลรับรองอย่างไรโดยไม่ทำให้ข้อมูลรั่วไหลหรือขัดจังหวะบริการ
+- [การยืนยันเพิ่มและความน่าเชื่อถือของเซสชัน](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — ผู้ใช้ที่เข้าสู่ระบบแล้วควรยืนยันตัวตนอีกครั้งเมื่อใดก่อนทำรายการสำคัญ?
+- [การลงทะเบียนและตรวจสอบ TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — จะตั้งค่ารหัสจากแอปยืนยันตัวตนอย่างไรให้ปลอดภัยและป้องกันการเดาหรือใช้ซ้ำ?
 - [การตรวจสอบเว็บฮุค](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — คุณจะตรวจสอบได้อย่างไรว่าเหตุการณ์มาจากผู้ส่งที่อ้างสิทธิ์และจัดการกับการจัดส่งซ้ำ
 
 </details>

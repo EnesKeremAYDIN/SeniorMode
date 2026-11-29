@@ -16,7 +16,7 @@
 
 用平常的话说出你想实现的结果。SeniorMode 帮助智能体找出适合项目的工程决策，并验证结果。相关知识保存在本地，随时可以查阅。
 
-**103** 条工程记录 · **13** 个类别 · **16** 工程标准 · **5** 支持的智能体
+**107** 条工程记录 · **13** 个类别 · **16** 工程标准 · **5** 支持的智能体
 
 ## 随机播放为什么有时感觉不对
 
@@ -31,6 +31,8 @@
 同样六首歌排成三种顺序，展示了随机播放为什么听起来也可能很重复。 每首歌都保留在队列中。列表允许时，会错开同一歌手的歌曲。 [音乐随机播放](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;体验交互演示（英语）</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;观看简短讲解</a>
 
 ## 安装
 
@@ -415,9 +417,9 @@ node --test test/pagination.test.js
 
 你可以在下面查找遇到的问题。每项都链接到英文指南，介绍可选方案、取舍和验证结果的方法。
 
-**103** 条工程记录 · **13** 个类别 · **16** 工程标准
+**107** 条工程记录 · **13** 个类别 · **16** 工程标准
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;算法与数据结构 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;架构 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;后端与 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;并发 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;数据与存储 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;前端 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理位置 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;网络 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;性能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;产品行为 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;可靠性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;安全 (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;测试 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;工程标准 (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;算法与数据结构 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;架构 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;后端与 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;并发 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;数据与存储 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;前端 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理位置 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;网络 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;性能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;产品行为 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;可靠性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;安全 (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;测试 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;工程标准 (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -598,15 +600,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>安全 (8)</summary>
+<summary>安全 (12)</summary>
 
 - [单条记录的访问权限](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — 怎样确认用户有权读取或编辑请求的那一条记录？
 - [浏览器内容限制](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — 怎样限制页面可以加载的资源，同时放行确实需要的资源？
 - [安全的随机性](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — 什么时候随机值必须无法预测，什么时候分布公平就够了？
 - [防范跨站请求](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — 怎样防止其他网站在已登录的浏览器中触发操作？
+- [MFA 恢复与验证因素管理](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — 如何在不削弱账户安全的情况下更换或移除丢失的验证因素？
 - [参数化查询](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — 怎样把用户输入作为值传给数据库，而不让它变成查询语句的一部分？
+- [Passkey 与抗网络钓鱼身份验证](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — 如何防止仿冒网站窃取登录凭据，并正确验证 Passkey？
 - [安全接收上传文件](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — 怎样安全地校验、存储和提供用户上传的文件？
 - [凭据生命周期](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — 怎样保存和更新凭据，同时避免泄露或中断服务？
+- [敏感操作的再次验证与会话保障](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — 已登录用户在执行敏感操作前，何时需要再次证明身份？
+- [TOTP 注册与验证](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — 如何安全绑定身份验证器代码，并防止猜测或重复使用？
 - [验证 Webhook](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — 怎样验证事件的发送方，并处理重复投递？
 
 </details>

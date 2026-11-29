@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.150 --> 00:00:02.110
+Why can random shuffle still feel wrong?
+
+2
+00:00:02.800 --> 00:00:07.184
+The same six tracks go through three methods. This random order repeats one artist once.
+
+3
+00:00:08.400 --> 00:00:10.216
+Fairness is not the whole story.
+
+4
+00:00:11.000 --> 00:00:14.784
+Fisher–Yates shows two repeats in this sample; artist-aware avoids both.
+
+5
+00:00:15.500 --> 00:00:20.124
+Play every track once. Avoid repeats when possible. Explain impossible playlists.
+
+6
+00:00:20.300 --> 00:00:23.100
+SeniorMode helps coding agents verify those decisions.
+
+7
+00:00:23.100 --> 00:00:25.252
+Explore the interactive demo on GitHub.
+

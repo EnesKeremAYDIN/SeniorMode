@@ -43,6 +43,22 @@
       </section>
     </section>
 
+    <section class="walkthrough" id="walkthrough-video" aria-labelledby="walkthrough-title">
+      <div class="walkthrough-copy">
+        <h2 id="walkthrough-title">Why can random shuffle still feel wrong?</h2>
+        <p>A short narrated example shows how the same playlist can meet different expectations.</p>
+      </div>
+      <video controls playsinline preload="none" poster="./media/shuffle-walkthrough-poster.png" aria-describedby="walkthrough-transcript">
+        <source src="./media/shuffle-walkthrough.mp4" type="video/mp4">
+        <track kind="captions" src="./media/shuffle-walkthrough.en.vtt" srclang="en" label="English">
+        Your browser does not support embedded video. <a href="./media/shuffle-walkthrough.mp4">Download the walkthrough</a>.
+      </video>
+      <details class="transcript" id="walkthrough-transcript">
+        <summary>Read the narration transcript</summary>
+        <p>Why can random shuffle still feel wrong? In this six-track demo, a simple random sort repeats the same artist three times. Fisher–Yates repeats once. An artist-aware shuffle gets zero repeats in this sample. But “add shuffle” hides real product rules: play every track once, spread artists when possible, and handle impossible playlists. SeniorMode helps your coding agent make and verify those decisions. Explore the interactive example on GitHub.</p>
+      </details>
+    </section>
+
     <section class="results" aria-labelledby="results-heading">
       <div class="results-top">
         <div>

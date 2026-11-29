@@ -16,7 +16,7 @@
 
 원하는 결과부터 시작하세요. SeniorMode는 에이전트가 일반적인 요청을 프로젝트에 적합하고 중요한 사항을 보호하며 확인할 수 있는 결정으로 바꾸는 데 도움이 됩니다. 지식은 귀하와 귀하의 대리인이 검사할 수 있도록 로컬에서 계속 사용할 수 있습니다.
 
-**103** 엔지니어링 결정 · **13** 카테고리 · **16** 엔지니어링 표준 · **5** 지원되는 에이전트
+**107** 엔지니어링 결정 · **13** 카테고리 · **16** 엔지니어링 표준 · **5** 지원되는 에이전트
 
 ## 셔플이 깨지는 느낌이 드는 이유는 무엇입니까?
 
@@ -31,6 +31,8 @@
 동일한 6개 노래를 세 번 셔플하면 무작위 재생이 여전히 반복적으로 느껴질 수 있는 이유를 알 수 있습니다. 모든 노래는 대기열에 유지되며 동일한 아티스트의 트랙은 재생 목록에서 허용하는 경우 간격을 두고 표시됩니다. [음악 셔플](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;라이브 데모를 사용해 보세요</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;짧은 설명 보기</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 아래에서 직면한 문제를 찾아보세요. 각 항목은 옵션, 장단점, 결과 확인 방법이 포함된 영어 가이드로 연결됩니다.
 
-**103** 엔지니어링 결정 · **13** 카테고리 · **16** 엔지니어링 표준
+**107** 엔지니어링 결정 · **13** 카테고리 · **16** 엔지니어링 표준
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;알고리즘 및 데이터 구조 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;건축 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;백엔드 및 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;동시성 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;데이터 및 스토리지 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;프런트엔드 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;지리공간 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;네트워킹 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;성능 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;제품 동작 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;신뢰성 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;보안 (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;테스트 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;엔지니어링 표준 (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;알고리즘 및 데이터 구조 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;건축 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;백엔드 및 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;동시성 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;데이터 및 스토리지 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;프런트엔드 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;지리공간 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;네트워킹 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;성능 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;제품 동작 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;신뢰성 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;보안 (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;테스트 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;엔지니어링 표준 (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>보안 (8)</summary>
+<summary>보안 (12)</summary>
 
 - [개별 기록에 대한 접근](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — 사용자가 요청한 특정 기록을 읽거나 편집할 수 있는지 어떻게 확인합니까?
 - [브라우저 콘텐츠 제한](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — 실제로 필요한 리소스를 허용하면서 페이지가 로드하는 내용을 어떻게 제한합니까?
 - [안전한 무작위성](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — 임의의 값을 추측할 수 없어야 하는 경우는 언제이며, 공정한 결과가 충분한 경우는 언제입니까?
 - [사이트 간 요청 보호](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — 로그인된 브라우저에서 다른 사이트가 작업을 시작하지 못하도록 하려면 어떻게 해야 합니까?
+- [MFA 복구 및 인증 요소 관리](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — 분실한 로그인 요소를 계정 보안을 약화하지 않고 어떻게 교체하거나 제거할까요?
 - [매개변수화된 쿼리](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — 실행 가능한 쿼리 텍스트 대신 사용자 입력을 데이터베이스에 값으로 전달하려면 어떻게 해야 합니까?
+- [패스키 및 피싱 방지 인증](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — 가짜 사이트로부터 로그인을 보호하고 패스키를 올바르게 검증하려면 어떻게 해야 할까요?
 - [안전한 파일 업로드](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — 사용자 업로드를 어떻게 안전하게 검증, 저장 및 제공합니까?
 - [자격 증명 수명주기](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — 자격 증명을 유출하거나 서비스를 중단하지 않고 자격 증명을 어떻게 저장하고 교체합니까?
+- [추가 인증 및 세션 보증](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — 민감한 작업 전에 로그인한 사용자의 신원을 언제 다시 확인해야 할까요?
+- [TOTP 등록 및 검증](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — 인증 앱 코드를 안전하게 등록하고 추측이나 재사용을 어떻게 막을까요?
 - [웹훅 확인](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — 이벤트가 요청된 발신자로부터 전송되었는지 확인하고 반복 전송을 처리하려면 어떻게 해야 합니까?
 
 </details>

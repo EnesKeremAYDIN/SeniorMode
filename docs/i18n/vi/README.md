@@ -16,7 +16,7 @@
 
 Bắt đầu với kết quả bạn muốn. SeniorMode giúp đại lý của bạn biến một yêu cầu thông thường thành các quyết định phù hợp với dự án của bạn, bảo vệ những gì quan trọng và có thể được xác minh. Kiến thức luôn có sẵn tại địa phương để bạn và đại lý của bạn kiểm tra.
 
-**103** Quyết định kỹ thuật · **13** Danh mục · **16** Tiêu chuẩn kỹ thuật · **5** Đại lý được hỗ trợ
+**107** Quyết định kỹ thuật · **13** Danh mục · **16** Tiêu chuẩn kỹ thuật · **5** Đại lý được hỗ trợ
 
 ## Tại sao shuffle cảm thấy bị hỏng?
 
@@ -31,6 +31,8 @@ Bắt đầu với kết quả bạn muốn. SeniorMode giúp đại lý của b
 Ba lần xáo trộn của sáu bài hát giống nhau cho thấy lý do tại sao việc phát lại ngẫu nhiên vẫn có thể mang lại cảm giác lặp đi lặp lại. Mọi bài hát vẫn ở trong hàng đợi và các bản nhạc của cùng một nghệ sĩ sẽ được đặt cách nhau khi danh sách phát cho phép. [Trộn nhạc](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Hãy thử bản demo trực tiếp</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Xem phần giải thích ngắn</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Tìm vấn đề bạn đang gặp phải bên dưới. Mỗi mục liên kết đến một hướng dẫn bằng tiếng Anh với các tùy chọn, sự đánh đổi và cách kiểm tra kết quả.
 
-**103** Quyết định kỹ thuật · **13** Danh mục · **16** Tiêu chuẩn kỹ thuật
+**107** Quyết định kỹ thuật · **13** Danh mục · **16** Tiêu chuẩn kỹ thuật
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Thuật toán và cấu trúc dữ liệu (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Kiến trúc (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Phần cuối và API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Đồng thời (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Dữ liệu và lưu trữ (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Giao diện người dùng (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Không gian địa lý (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Mạng (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Hiệu suất (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Hành vi sản phẩm (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Độ tin cậy (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Bảo mật (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Kiểm tra (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Tiêu chuẩn kỹ thuật (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Thuật toán và cấu trúc dữ liệu (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Kiến trúc (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Phần cuối và API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Đồng thời (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Dữ liệu và lưu trữ (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Giao diện người dùng (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Không gian địa lý (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Mạng (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Hiệu suất (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Hành vi sản phẩm (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Độ tin cậy (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Bảo mật (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Kiểm tra (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Tiêu chuẩn kỹ thuật (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Tìm vấn đề bạn đang gặp phải bên dưới. Mỗi mục liên kết 
 <a id="category-security"></a>
 
 <details>
-<summary>Bảo mật (8)</summary>
+<summary>Bảo mật (12)</summary>
 
 - [Truy cập vào hồ sơ cá nhân](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Làm cách nào để bạn kiểm tra xem một người có thể đọc hoặc chỉnh sửa bản ghi cụ thể mà họ yêu cầu hay không?
 - [Hạn chế nội dung trình duyệt](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Làm cách nào để bạn hạn chế nội dung trang tải trong khi vẫn cho phép các tài nguyên mà nó thực sự cần?
 - [Tính ngẫu nhiên an toàn](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Khi nào các giá trị ngẫu nhiên cần phải không thể đoán được và khi nào một kết quả hợp lý là đủ?
 - [Bảo vệ yêu cầu chéo trang](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Làm cách nào để ngăn trang web khác bắt đầu hành động trong trình duyệt đã đăng nhập?
+- [Khôi phục MFA và quản lý vòng đời yếu tố](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Làm sao thay thế hoặc xóa yếu tố đăng nhập bị mất mà không làm yếu bảo mật tài khoản?
 - [Truy vấn được tham số hóa](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Làm cách nào để chuyển thông tin đầu vào của người dùng vào cơ sở dữ liệu dưới dạng giá trị thay vì văn bản truy vấn thực thi?
+- [Passkey và xác thực chống lừa đảo](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Làm sao bảo vệ đăng nhập khỏi trang giả mạo và xác minh Passkey đúng cách?
 - [Tải lên tập tin an toàn](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Làm cách nào để xác thực, lưu trữ và cung cấp nội dung tải lên của người dùng một cách an toàn?
 - [Vòng đời chứng chỉ](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Làm cách nào để lưu trữ và luân chuyển thông tin xác thực mà không làm rò rỉ chúng hoặc làm gián đoạn dịch vụ?
+- [Xác thực bổ sung và mức bảo đảm phiên](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Khi nào người đã đăng nhập cần xác minh lại danh tính trước thao tác nhạy cảm?
+- [Đăng ký và xác minh TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Làm thế nào để thiết lập mã từ ứng dụng xác thực an toàn và ngăn đoán hoặc dùng lại mã?
 - [Xác minh webhook](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Làm cách nào để bạn xác minh rằng một sự kiện đến từ người gửi được xác nhận và xử lý việc gửi lặp lại?
 
 </details>

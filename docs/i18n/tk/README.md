@@ -16,7 +16,7 @@
 
 Isleýän netijäňizden başlaň. SeniorMode agentiňize adaty haýyşy taslamaňyza laýyk gelýän, möhüm zatlary goraýan we tassyklap boljak kararlara öwürmäge kömek edýär. Bilim, siziň we wekiliňiziň barlamagy üçin ýerli derejede saklanýar.
 
-**103** In Engineeringenerçilik kararlary · **13** Kategoriýalar · **16** In Engineeringenerçilik standartlary · **5** Goldaw berýän agentler
+**107** In Engineeringenerçilik kararlary · **13** Kategoriýalar · **16** In Engineeringenerçilik standartlary · **5** Goldaw berýän agentler
 
 ## Näme üçin çalyşmak döwülýär?
 
@@ -31,6 +31,8 @@ Isleýän netijäňizden başlaň. SeniorMode agentiňize adaty haýyşy taslama
 Şol bir alty aýdymyň üç çalşygy, tötänleýin oýnamagyň näme üçin gaýtalanyp biljekdigini görkezýär. Her aýdym nobatda durýar we pleýlistiň rugsat bermegi bilen şol bir aýdymçynyň aýdymlary aýrylýar. [Aýdym-saz çalşygy](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Göni demony synap görüň</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Gysga düşündirişi gör</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Aşakda durýan meseläňizi tapyň. Her ýazgy, opsiýalar, söwdalar we netijäni barlamagyň usullary bilen iňlis gollanmasyna baglanyşýar.
 
-**103** In Engineeringenerçilik kararlary · **13** Kategoriýalar · **16** In Engineeringenerçilik standartlary
+**107** In Engineeringenerçilik kararlary · **13** Kategoriýalar · **16** In Engineeringenerçilik standartlary
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmler we maglumatlar gurluşlary (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Binagärlik (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Yzky we API-ler (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Gabat gelmek (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Maglumat we ammar (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Öň tarapy (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geosfera (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Torlaýyn aragatnaşyk (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Çykyş (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Önümiň özüni alyp barşy (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ygtybarlylyk (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Howpsuzlyk (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Synag (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;In Engineeringenerçilik standartlary (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmler we maglumatlar gurluşlary (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Binagärlik (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Yzky we API-ler (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Gabat gelmek (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Maglumat we ammar (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Öň tarapy (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geosfera (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Torlaýyn aragatnaşyk (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Çykyş (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Önümiň özüni alyp barşy (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ygtybarlylyk (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Howpsuzlyk (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Synag (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;In Engineeringenerçilik standartlary (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Aşakda durýan meseläňizi tapyň. Her ýazgy, opsiýalar, söwdalar we netij�
 <a id="category-security"></a>
 
 <details>
-<summary>Howpsuzlyk (8)</summary>
+<summary>Howpsuzlyk (12)</summary>
 
 - [Aýry-aýry ýazgylara girmek](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Adamyň haýyş eden anyk ýazgysyny okap ýa-da redaktirläp biljekdigini nädip barlamaly?
 - [Brauzer mazmuny çäklendirmeleri](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Hakyky zerur çeşmelere rugsat bermek bilen sahypanyň ýükleýän zatlaryny nädip çäklendirip bilersiňiz?
 - [Ygtybarly tötänlik](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Haçan tötänleýin bahalary çaklamak mümkin däl bolmaly we adalatly netije haçan ýeterlik?
 - [Sahypalardan gorag haýyşy](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Başga bir sahypa giren brauzerde hereketleriň başlamagynyň öňüni nädip alyp bilersiňiz?
+- [MFA hasabyny dikeltmek we faktorlary dolandyrmak](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Ýitirilen giriş faktoryny hasabyň howpsuzlygyny peseltmezden nädip çalyşmaly ýa aýyrmaly?
 - [Parametrlenen talaplar](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Ulanyjy girişini ýerine ýetirip boljak talap tekstiniň ýerine baha hökmünde nädip geçirip bilersiňiz?
+- [Passkey we fişinge durnukly autentifikasiýa](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Galp saýtlardan girişi nädip goramaly we Passkey-i dogry barlamaly?
 - [Ygtybarly faýl ýüklemeleri](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Ulanyjy ýüklemelerini nädip ygtybarly tassyklamaly, saklamaly we hyzmat etmeli?
 - [Ygtyýarnamanyň ömri](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Şahadatnamalary syzdyrmazdan ýa-da hyzmaty kesmezden nädip saklamaly we aýlamaly?
+- [Goşmaça autentifikasiýa we sessiýanyň ygtybarlylygy](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Möhüm hereketden öň giren ulanyjy haçan şahsyýetini täzeden tassyklamaly?
+- [TOTP hasaba almak we barlamak](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Authenticator kodlaryny howpsuz birikdirip, çaklamagy we gaýtadan ulanmagy nädip öňlemeli?
 - [Webhook barlamak](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Bir hadysanyň talap edilýän iberijiden gelendigini nädip tassyklamaly we gaýta-gaýta eltip bermeli?
 
 </details>

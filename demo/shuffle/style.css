@@ -190,6 +190,36 @@ h1 em { color: var(--lime); font-style: normal; }
 .artist-dot.blue { background: var(--blue); }
 
 .results { padding-bottom: 42px; }
+.walkthrough {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr);
+  align-items: start;
+  gap: 14px 28px;
+  padding: 20px;
+  margin-bottom: 42px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #142238, var(--panel));
+}
+.walkthrough-copy { align-self: center; }
+.walkthrough h2 { font-size: clamp(1.35rem, 2.6vw, 1.8rem); letter-spacing: -.035em; }
+.walkthrough-copy p, .transcript p {
+  margin-top: 9px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.walkthrough video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #34465e;
+  border-radius: 12px;
+  background: #070c13;
+}
+.transcript { grid-column: 1 / -1; color: var(--text); }
+.transcript summary { width: fit-content; color: var(--blue); cursor: pointer; }
+.transcript p { max-width: 850px; }
 .results h2, .takeaway h2 {
   font-size: clamp(1.5rem, 3vw, 2.125rem);
   letter-spacing: -.035em;
@@ -366,6 +396,8 @@ h1 em { color: var(--lime); font-style: normal; }
   .lab-name { padding-left: 9px; }
   .intro { grid-template-columns: 1fr; gap: 25px; padding-block: 38px 33px; }
   .intro-copy { margin-top: 16px; }
+  .walkthrough { grid-template-columns: 1fr; gap: 14px; padding: 15px; }
+  .transcript { grid-column: auto; }
   .results-top { align-items: flex-start; flex-wrap: wrap; }
   .takeaway { grid-template-columns: 1fr; }
   .takeaway-links { display: flex; flex-wrap: wrap; }

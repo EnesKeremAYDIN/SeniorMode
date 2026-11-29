@@ -13,5 +13,5 @@ Find a category, then open the record that matches the concrete problem.
 - [Performance and capacity](performance.md) (6)
 - [Product behavior](product.md) (6)
 - [Reliability and recovery](reliability.md) (12)
-- [Defensive software security](security.md) (8)
+- [Defensive software security](security.md) (12)
 - [Testing and verification](testing.md) (7)

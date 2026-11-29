@@ -16,7 +16,7 @@
 
 用平常的話說出你想實現的結果。 SeniorMode 幫助助理找出適合專案的工程決策，並驗證結果。相關知識儲存在本地，隨時可以查閱。
 
-**103** 筆工程記錄 · **13** 個類別 · **16** 工程標準 · **5** 支援的助理
+**107** 筆工程記錄 · **13** 個類別 · **16** 工程標準 · **5** 支援的助理
 
 ## 隨機播放為什麼有時感覺不對
 
@@ -31,6 +31,8 @@
 同樣六首歌排成三種順序，展示了隨機播放為什麼聽起來也可能重複。 每首歌都保留在佇列中。列表允許時，會錯開同一歌手的歌曲。 [音樂隨機播放](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;體驗互動演示（英語）</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;觀看簡短解說</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 你可以在下面找到遇到的問題。每項都連結到英文指南，介紹選用方案、取捨和驗證結果的方法。
 
-**103** 筆工程記錄 · **13** 個類別 · **16** 工程標準
+**107** 筆工程記錄 · **13** 個類別 · **16** 工程標準
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;演演算法與資料結構 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;架構 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;後端與 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;並行 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;資料與儲存 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;前端 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理位置 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;網路 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;效能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;產品行為 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;可靠性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;安全 (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;測試 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;工程標準 (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;演演算法與資料結構 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;架構 (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;後端與 API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;並行 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;資料與儲存 (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;前端 (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理位置 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;網路 (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;效能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;產品行為 (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;可靠性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;安全 (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;測試 (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;工程標準 (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>安全 (8)</summary>
+<summary>安全 (12)</summary>
 
 - [單一記錄的存取許可權](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — 怎樣確認使用者有權讀取或編輯請求的那一筆記錄？
 - [瀏覽器內容限制](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — 怎麼限制頁面可以載入的資源，同時放行確實需要的資源？
 - [安全的隨機性](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — 什麼時候隨機值必須無法預測，什麼時候分佈公平就夠了？
 - [防範跨站請求](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — 如何防止其他網站在已登入的瀏覽器中觸發操作？
+- [MFA 復原與驗證因素管理](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — 如何在不降低帳戶安全性的情況下更換或移除遺失的登入因素？
 - [引數化查詢](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — 怎樣把使用者輸入當作值傳給資料庫，而不讓它變成查詢語句的一部分？
+- [Passkey 與抗網路釣魚驗證](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — 如何防範仿冒網站並正確驗證 Passkey？
 - [安全接收上傳檔案](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — 怎樣安全地校驗、儲存和提供使用者上傳的檔案？
 - [憑證生命週期](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — 怎麼儲存和更新憑證，同時避免洩漏或中斷服務？
+- [敏感操作的再次驗證與工作階段保障](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — 已登入的使用者在執行敏感操作前，何時需要再次證明身分？
+- [TOTP 註冊與驗證](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — 如何安全綁定驗證器代碼，並防止猜測或重複使用？
 - [驗證 Webhook](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — 怎樣驗證事件的傳送方，並處理重複投遞？
 
 </details>

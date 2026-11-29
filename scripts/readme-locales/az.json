@@ -203,7 +203,8 @@
       "Yalnız bir qonaq, hətta sorğular birlikdə gəlsə belə, sonuncu otağı sifariş edə bilər.",
       "Müştərilər itirilmiş cavabdan sonra iki dəfə ödəniş etmədən yenidən cəhd edə bilərlər.",
       "Əvvəlki yazılar lentdə iki dəfə görünmədən yeni yazılar gələ bilər."
-    ]
+    ],
+    "shuffleVideo": "Qısa izahlı nümunəyə bax"
   },
   "sections": {
     "accessibility": "Əlçatanlıq",

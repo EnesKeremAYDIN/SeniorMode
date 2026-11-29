@@ -16,7 +16,7 @@
 
 Почніть з бажаного результату. SeniorMode допомагає вашому агенту перетворити звичайний запит на рішення, які відповідають вашому проекту, захищають те, що має значення, і можуть бути перевірені. Знання залишаються доступними локально для перевірки вами та вашим агентом.
 
-**103** Інженерні рішення · **13** Категорії · **16** Інженерні стандарти · **5** Підтримувані агенти
+**107** Інженерні рішення · **13** Категорії · **16** Інженерні стандарти · **5** Підтримувані агенти
 
 ## Чому shuffle здається зламаним?
 
@@ -31,6 +31,8 @@
 Три перемішування тих самих шести пісень показують, чому довільне відтворення все ще може повторюватися. Кожна пісня залишається в черзі, а треки того самого виконавця розміщуються, коли це дозволяє список відтворення. [Перемішування музики](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Спробуйте живу демонстрацію</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Переглянути коротке пояснення</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Знайдіть проблему, з якою ви зіткнулися, нижче. Кожен запис містить посилання на посібник англійською мовою з варіантами, компромісами та способами перевірки результату.
 
-**103** Інженерні рішення · **13** Категорії · **16** Інженерні стандарти
+**107** Інженерні рішення · **13** Категорії · **16** Інженерні стандарти
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритми та структури даних (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архітектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Бекенд і API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Паралелізм (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Дані та зберігання (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Інтерфейс (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;геопросторовий (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Мережа (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Продуктивність (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Поведінка продукту (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Надійність (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Безпека (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тестування (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Інженерні стандарти (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритми та структури даних (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архітектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Бекенд і API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Паралелізм (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Дані та зберігання (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Інтерфейс (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;геопросторовий (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Мережа (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Продуктивність (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Поведінка продукту (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Надійність (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Безпека (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тестування (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Інженерні стандарти (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>Безпека (8)</summary>
+<summary>Безпека (12)</summary>
 
 - [Доступ до індивідуальних записів](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Як перевірити, чи може особа читати або редагувати певний запис, який вона запитувала?
 - [Обмеження вмісту браузера](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Як обмежити завантаження сторінки, дозволяючи ресурси, які їй справді потрібні?
 - [Безпечна випадковість](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Коли випадкові значення неможливо вгадати, а коли достатньо справедливого результату?
 - [Захист міжсайтових запитів](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Як запобігти запуску дій з іншого сайту у веб-переглядачі, у якому ви ввійшли?
+- [Відновлення MFA та життєвий цикл факторів](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Як замінити або видалити втрачений фактор входу, не послаблюючи захист облікового запису?
 - [Параметризовані запити](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Як передати дані користувача в базу даних як значення замість виконуваного тексту запиту?
+- [Passkey та стійка до фішингу автентифікація](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Як захистити вхід від підроблених сайтів і правильно перевірити Passkey?
 - [Безпечне завантаження файлів](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Як ви перевіряєте, зберігаєте та безпечно обслуговуєте завантаження користувачів?
 - [Життєвий цикл облікових даних](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Як зберігати та змінювати облікові дані без їх витоку чи переривання обслуговування?
+- [Повторна автентифікація та надійність сеансу](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Коли користувачеві потрібно повторно підтвердити особу перед важливою дією?
+- [Налаштування та перевірка TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Як безпечно підключити коди автентифікатора й захистити їх від підбору та повторного використання?
 - [Перевірка вебхука](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Як перевірити, що подія надійшла від заявленого відправника, і як виконати повторну доставку?
 
 </details>

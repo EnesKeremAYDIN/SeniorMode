@@ -16,7 +16,7 @@
 
 Начните с желаемого результата. SeniorMode помогает вашему агенту превратить обычный запрос в решения, соответствующие вашему проекту, защитить то, что важно, и их можно проверить. Знания остаются доступными локально для проверки вами и вашим агентом.
 
-**103** Инженерные решения · **13** Категории · **16** Инженерные стандарты · **5** Поддерживаемые агенты
+**107** Инженерные решения · **13** Категории · **16** Инженерные стандарты · **5** Поддерживаемые агенты
 
 ## Почему перемешивание кажется сломанным?
 
@@ -31,6 +31,8 @@
 Три перемешивания одних и тех же шести песен показывают, почему случайное воспроизведение все еще может показаться повторяющимся. Каждая песня остается в очереди, а треки одного и того же исполнителя располагаются отдельно, если это позволяет плейлист. [Музыка в случайном порядке](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Попробуйте живую демо-версию</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Посмотреть короткое объяснение</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Найдите проблему, с которой вы столкнулись, ниже. Каждая запись содержит ссылку на руководство на английском языке с вариантами, компромиссами и способами проверки результата.
 
-**103** Инженерные решения · **13** Категории · **16** Инженерные стандарты
+**107** Инженерные решения · **13** Категории · **16** Инженерные стандарты
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмы и структуры данных (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Бэкэнд и API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Параллелизм (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Данные и хранение (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Фронтенд (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геопространственный (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;сеть (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Производительность (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Поведение продукта (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Надежность (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Безопасность (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тестирование (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Инженерные стандарты (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмы и структуры данных (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Бэкэнд и API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Параллелизм (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Данные и хранение (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Фронтенд (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геопространственный (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;сеть (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Производительность (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Поведение продукта (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Надежность (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Безопасность (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тестирование (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Инженерные стандарты (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>Безопасность (8)</summary>
+<summary>Безопасность (12)</summary>
 
 - [Доступ к отдельным записям](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Как вы проверяете, что человек может читать или редактировать конкретную запрошенную запись?
 - [Ограничения содержимого браузера](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Как ограничить объем загрузки страницы, сохранив при этом ресурсы, которые ей действительно необходимы?
 - [Безопасная случайность](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Когда случайные значения невозможно угадать, а когда достаточно справедливого результата?
 - [Защита межсайтовых запросов](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Как запретить другому сайту запускать действия в браузере, в котором выполнен вход?
+- [Восстановление MFA и жизненный цикл факторов](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Как заменить или удалить потерянный фактор входа, не ослабляя защиту аккаунта?
 - [Параметризованные запросы](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Как передать пользовательский ввод в базу данных в виде значений вместо текста исполняемого запроса?
+- [Passkey и защита от фишинга](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Как защитить вход от поддельных сайтов и правильно проверить Passkey?
 - [Безопасная загрузка файлов](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Как безопасно проверять, хранить и обслуживать пользовательские загрузки?
 - [Жизненный цикл учетных данных](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Как хранить и менять учетные данные, не допуская их утечки или прерывания обслуживания?
+- [Повторная аутентификация и надёжность сессии](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Когда вошедшему пользователю нужно подтвердить личность перед важным действием?
+- [Подключение и проверка TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Как безопасно подключить коды приложения-аутентификатора и защитить их от подбора и повтора?
 - [Проверка вебхука](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Как проверить, что событие пришло от заявленного отправителя, и обеспечить повторную доставку?
 
 </details>

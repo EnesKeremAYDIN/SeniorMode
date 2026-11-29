@@ -16,7 +16,7 @@
 
 अपने इच्छित परिणाम से शुरुआत करें. SeniorMode आपके एजेंट को एक सामान्य अनुरोध को ऐसे निर्णयों में बदलने में मदद करता है जो आपके प्रोजेक्ट में फिट बैठते हैं, जो मायने रखता है उसकी रक्षा करते हैं और सत्यापित किया जा सकता है। यह जानकारी आपके और आपके एजेंट के निरीक्षण के लिए स्थानीय स्तर पर उपलब्ध रहती है।
 
-**103** इंजीनियरिंग निर्णय · **13** श्रेणियाँ · **16** इंजीनियरिंग मानक · **5** समर्थित एजेंट
+**107** इंजीनियरिंग निर्णय · **13** श्रेणियाँ · **16** इंजीनियरिंग मानक · **5** समर्थित एजेंट
 
 ## शफ़ल टूटा हुआ क्यों महसूस होता है?
 
@@ -31,6 +31,8 @@
 उन्हीं छह गानों के तीन फेरबदल से पता चलता है कि यादृच्छिक प्लेबैक अभी भी दोहरावदार क्यों महसूस हो सकता है। प्रत्येक गीत कतार में रहता है, और जब प्लेलिस्ट अनुमति देती है तो उसी कलाकार के ट्रैक को स्थान दिया जाता है। [संगीत फेरबदल](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;लाइव डेमो आज़माएं</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;संक्षिप्त वर्णन देखें</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 आप जिस समस्या का सामना कर रहे हैं उसे नीचे खोजें। प्रत्येक प्रविष्टि विकल्पों, ट्रेड-ऑफ़ और परिणाम की जांच करने के तरीकों के साथ एक अंग्रेजी गाइड से लिंक करती है।
 
-**103** इंजीनियरिंग निर्णय · **13** श्रेणियाँ · **16** इंजीनियरिंग मानक
+**107** इंजीनियरिंग निर्णय · **13** श्रेणियाँ · **16** इंजीनियरिंग मानक
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;एल्गोरिदम और डेटा संरचनाएं (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;वास्तुकला (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;बैकएंड और एपीआई (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;समवर्ती (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;डेटा और भंडारण (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;अग्रभाग (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;भू-स्थानिक (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;नेटवर्किंग (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;प्रदर्शन (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;उत्पाद व्यवहार (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;विश्वसनीयता (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;सुरक्षा (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;परीक्षण (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;इंजीनियरिंग मानक (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;एल्गोरिदम और डेटा संरचनाएं (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;वास्तुकला (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;बैकएंड और एपीआई (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;समवर्ती (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;डेटा और भंडारण (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;अग्रभाग (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;भू-स्थानिक (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;नेटवर्किंग (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;प्रदर्शन (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;उत्पाद व्यवहार (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;विश्वसनीयता (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;सुरक्षा (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;परीक्षण (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;इंजीनियरिंग मानक (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>सुरक्षा (8)</summary>
+<summary>सुरक्षा (12)</summary>
 
 - [व्यक्तिगत रिकॉर्ड तक पहुंच](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — आप यह कैसे जांचते हैं कि कोई व्यक्ति अपने द्वारा अनुरोधित विशिष्ट रिकॉर्ड को पढ़ या संपादित कर सकता है?
 - [ब्राउज़र सामग्री प्रतिबंध](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — आप किसी पेज द्वारा वास्तविक रूप से आवश्यक संसाधनों की अनुमति देते हुए लोड होने वाली सामग्री को कैसे प्रतिबंधित करते हैं?
 - [सुरक्षित यादृच्छिकता](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — कब यादृच्छिक मानों का अनुमान लगाना असंभव हो जाता है, और कब उचित परिणाम पर्याप्त होता है?
 - [क्रॉस-साइट अनुरोध सुरक्षा](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — आप किसी अन्य साइट को साइन-इन ब्राउज़र में कार्रवाई शुरू करने से कैसे रोकते हैं?
+- [MFA रिकवरी और फ़ैक्टर प्रबंधन](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — खोए हुए साइन-इन फ़ैक्टर को खाते की सुरक्षा कम किए बिना कैसे बदलें या हटाएँ?
 - [पैरामीटरयुक्त प्रश्न](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — आप निष्पादन योग्य क्वेरी टेक्स्ट के बजाय उपयोगकर्ता इनपुट को डेटाबेस में मान के रूप में कैसे पास करते हैं?
+- [Passkey और फ़िशिंग-रोधी प्रमाणीकरण](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — नकली वेबसाइटों से साइन-इन को कैसे बचाएँ और Passkey का सही सत्यापन कैसे करें?
 - [सुरक्षित फ़ाइल अपलोड](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — आप उपयोगकर्ता अपलोड को सुरक्षित रूप से मान्य, संग्रहीत और सेवा कैसे करते हैं?
 - [क्रेडेंशियल जीवनचक्र](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — आप क्रेडेंशियल्स को लीक किए बिना या सेवा में बाधा डाले बिना कैसे संग्रहीत और घुमाते हैं?
+- [संवेदनशील कार्रवाई के लिए अतिरिक्त प्रमाणीकरण](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — किस संवेदनशील कार्रवाई से पहले साइन-इन किए व्यक्ति को फिर से पहचान क्यों साबित करनी चाहिए?
+- [TOTP सेटअप और सत्यापन](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — ऑथेंटिकेटर ऐप के कोड सुरक्षित रूप से कैसे जोड़ें और अनुमान या दोबारा उपयोग कैसे रोकें?
 - [वेबहुक सत्यापन](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — आप कैसे सत्यापित करते हैं कि कोई ईवेंट उसके दावा किए गए प्रेषक से आया है और दोबारा डिलीवरी को संभालता है?
 
 </details>

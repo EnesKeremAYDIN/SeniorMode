@@ -4,7 +4,11 @@
 - [Content Security Policy for browser applications](../knowledge/security/content-security-policy.md) · Roll out browser content restrictions that reflect real dependencies and expose blocked resource usage.
 - [Random sources for tokens and product choices](../knowledge/security/cryptographic-randomness.md) · Select randomness according to whether predictability or bias creates a material requirement.
 - [CSRF protection for browser sessions](../knowledge/security/csrf-protection.md) · Protect browser-authenticated state mutations against requests initiated by another origin.
+- [MFA recovery and factor lifecycle](../knowledge/security/mfa-recovery-and-factor-lifecycle.md) · Keep lost-factor recovery, replacement, and removal from becoming a weaker route into an account.
 - [Parameterized database queries](../knowledge/security/parameterized-queries.md) · Preserve the separation between executable query structure and untrusted data.
+- [Passkeys and phishing-resistant authentication](../knowledge/security/passkeys-and-phishing-resistant-authentication.md) · Choose authentication methods that bind proof to the intended service when code-entry phishing is in scope.
 - [Defensive file ingest for user uploads](../knowledge/security/safe-file-ingest.md) · Treat uploaded files as untrusted data throughout storage, validation and serving.
 - [Secret storage, rotation and observability](../knowledge/security/secret-lifecycle.md) · Limit exposure of credentials and practice safe rotation without avoidable downtime.
+- [Step-up authentication and session assurance](../knowledge/security/step-up-authentication-and-session-assurance.md) · Require fresh, suitable authentication before sensitive actions without treating an old login as current proof.
+- [TOTP enrollment and verification](../knowledge/security/totp-enrollment-and-verification.md) · Bind authenticator apps safely and verify time-based codes without accepting easy guessing or replay.
 - [Authenticating and processing webhooks](../knowledge/security/webhook-verification.md) · Accept external events only after verifying source authenticity and preserving idempotent delivery semantics.

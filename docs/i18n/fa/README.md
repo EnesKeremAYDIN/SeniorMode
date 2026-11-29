@@ -16,7 +16,7 @@
 
 با نتیجه ای که می خواهید شروع کنید. SeniorMode به نماینده شما کمک می کند تا یک درخواست معمولی را به تصمیماتی تبدیل کند که متناسب با پروژه شما باشد، از آنچه مهم است محافظت کند و قابل تأیید باشد. دانش به صورت محلی برای بازرسی شما و نماینده شما در دسترس می ماند.
 
-**103** تصمیمات مهندسی · **13** دسته بندی ها · **16** استانداردهای مهندسی · **5** عوامل پشتیبانی شده
+**107** تصمیمات مهندسی · **13** دسته بندی ها · **16** استانداردهای مهندسی · **5** عوامل پشتیبانی شده
 
 ## چرا shuffle احساس شکستگی می کند؟
 
@@ -31,6 +31,8 @@
 سه تکرار از همان شش آهنگ نشان می دهد که چرا پخش تصادفی همچنان تکراری است. هر آهنگ در صف می ماند و آهنگ های همان هنرمند در زمانی که لیست پخش اجازه می دهد با هم فاصله می گیرند. [پخش موسیقی](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;نسخه ی نمایشی زنده را امتحان کنید</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;تماشای راهنمای کوتاه</a>
 
 <a id="install"></a>
 
@@ -485,9 +487,9 @@ node --test test/pagination.test.js
 
 مشکلی که با آن روبرو هستید را در زیر پیدا کنید. هر ورودی به یک راهنمای انگلیسی با گزینه‌ها، معاوضه‌ها و راه‌هایی برای بررسی نتیجه پیوند دارد.
 
-**103** تصمیمات مهندسی · **13** دسته بندی ها · **16** استانداردهای مهندسی
+**107** تصمیمات مهندسی · **13** دسته بندی ها · **16** استانداردهای مهندسی
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;الگوریتم ها و ساختارهای داده (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;معماری (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend و API ها (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;همزمانی (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;داده ها و ذخیره سازی (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;جغرافیایی (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;شبکه سازی (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;عملکرد (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;رفتار محصول (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;قابلیت اطمینان (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;امنیت (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;تست کردن (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;استانداردهای مهندسی (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;الگوریتم ها و ساختارهای داده (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;معماری (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend و API ها (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;همزمانی (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;داده ها و ذخیره سازی (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;جغرافیایی (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;شبکه سازی (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;عملکرد (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;رفتار محصول (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;قابلیت اطمینان (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;امنیت (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;تست کردن (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;استانداردهای مهندسی (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -668,15 +670,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>امنیت (8)</summary>
+<summary>امنیت (12)</summary>
 
 - [دسترسی به سوابق فردی](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — چگونه بررسی می کنید که یک شخص بتواند رکورد خاصی را که درخواست کرده است بخواند یا ویرایش کند؟
 - [محدودیت محتوای مرورگر](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — چگونه می‌توانید چیزی را که صفحه بارگیری می‌کند محدود کنید و در عین حال به منابعی که واقعاً به آن نیاز دارد اجازه دهید؟
 - [تصادفی ایمن](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — چه زمانی باید مقادیر تصادفی را غیرممکن حدس زد و چه زمانی یک نتیجه منصفانه کافی است؟
 - [حفاظت از درخواست بین سایتی](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — چگونه از شروع فعالیت سایت دیگری در یک مرورگر وارد شده به سیستم جلوگیری می کنید؟
+- [بازیابی MFA و چرخهٔ عامل‌ها](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — چگونه عامل ورود گم‌شده را بدون تضعیف امنیت حساب جایگزین یا حذف کنیم؟
 - [پرس و جوهای پارامتری شده](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — چگونه ورودی کاربر را به جای متن پرس و جو اجرایی به عنوان مقادیر به پایگاه داده ارسال می کنید؟
+- [Passkey و احراز هویت مقاوم در برابر فیشینگ](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — چگونه ورود را در برابر سایت‌های جعلی محافظت و Passkey را درست اعتبارسنجی کنیم؟
 - [آپلود فایل ایمن](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — چگونه آپلودهای کاربر را به صورت ایمن تأیید، ذخیره و ارائه می کنید؟
 - [چرخه عمر اعتبارنامه](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — چگونه می‌توانید اعتبارنامه‌ها را بدون افشای آن‌ها یا وقفه در سرویس ذخیره کرده و بچرخانید؟
+- [احراز هویت دوباره و اطمینان از نشست](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — کاربر واردشده چه زمانی باید پیش از اقدام حساس هویت خود را دوباره تأیید کند؟
+- [ثبت‌نام و بررسی TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — چگونه کدهای برنامهٔ احراز هویت را ایمن فعال کنیم و جلوی حدس یا استفادهٔ مجدد را بگیریم؟
 - [تأیید وب هوک](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — چگونه تأیید می کنید که یک رویداد از فرستنده ادعا شده آن آمده است و تحویل مجدد را مدیریت می کنید؟
 
 </details>

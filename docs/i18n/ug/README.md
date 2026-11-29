@@ -16,7 +16,7 @@
 
 ئۆزىڭىز ئارزۇ قىلغان نەتىجىدىن باشلاڭ. SeniorMode ۋاكالەتچىڭىزنىڭ ئادەتتىكى تەلەپنى تۈرىڭىزگە ماس كېلىدىغان ، مۇھىم ئىشلارنى قوغدايدىغان ۋە دەلىللىيەلەيدىغان قارارغا ئايلاندۇرۇشىغا ياردەم بېرىدۇ. بىلىم سىز ۋە ۋاكالەتچىڭىزنىڭ تەكشۈرۈشى ئۈچۈن يەرلىكتە تۇرىدۇ.
 
-**103** قۇرۇلۇش قارارى · **13** سەھىپىلەر · **16** قۇرۇلۇش ئۆلچىمى · **5** قوللايدىغان ۋاكالەتچىلەر
+**107** قۇرۇلۇش قارارى · **13** سەھىپىلەر · **16** قۇرۇلۇش ئۆلچىمى · **5** قوللايدىغان ۋاكالەتچىلەر
 
 ## نېمە ئۈچۈن تەۋرىنىش بۇزۇلغاندەك ھېس قىلىدۇ؟
 
@@ -31,6 +31,8 @@
 ئوخشاش ئالتە ناخشىنىڭ ئۈچ خىل ئۆزگىرىشى نېمىشقا ئىختىيارى ئويناشنىڭ يەنىلا تەكرارلىنىدىغانلىقىنى كۆرسىتىپ بېرىدۇ. ھەر بىر ناخشا ئۆچىرەتتە تۇرىدۇ ، قويۇش تىزىملىكى يول قويغاندا ئوخشاش سەنئەتكارنىڭ ئىزلىرى ئورۇنلىنىدۇ. [مۇزىكىنى ئارىلاشتۇرۇپ قويۇش](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;نەق مەيدان كۆرسەتمىسىنى سىناپ بېقىڭ</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;قىسقا چۈشەندۈرۈشنى كۆرۈش</a>
 
 <a id="install"></a>
 
@@ -485,9 +487,9 @@ node --test test/pagination.test.js
 
 تۆۋەندە يولۇققان مەسىلىنى تېپىڭ. ھەر بىر كىرگۈزۈش تاللاش ، سودا-سېتىق ۋە نەتىجىنى تەكشۈرۈش ئۇسۇللىرى بىلەن ئىنگلىزچە يېتەكچىگە ئۇلىنىدۇ.
 
-**103** قۇرۇلۇش قارارى · **13** سەھىپىلەر · **16** قۇرۇلۇش ئۆلچىمى
+**107** قۇرۇلۇش قارارى · **13** سەھىپىلەر · **16** قۇرۇلۇش ئۆلچىمى
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;ئالگورىزىم ۋە سانلىق مەلۇمات قۇرۇلمىسى (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;بىناكارلىق (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;مۇلازىمېتىر قىسمى ۋە API لار (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;تەڭگە (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;سانلىق مەلۇمات ۋە ساقلاش (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;ئالدى تەرەپ (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;جۇغراپىيە ۋە ئورۇن (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;تور (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;ئىقتىدار (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;مەھسۇلات ھەرىكىتى (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;ئىشەنچلىك (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;بىخەتەرلىك (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;سىناق (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;قۇرۇلۇش ئۆلچىمى (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;ئالگورىزىم ۋە سانلىق مەلۇمات قۇرۇلمىسى (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;بىناكارلىق (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;مۇلازىمېتىر قىسمى ۋە API لار (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;تەڭگە (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;سانلىق مەلۇمات ۋە ساقلاش (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;ئالدى تەرەپ (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;جۇغراپىيە ۋە ئورۇن (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;تور (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;ئىقتىدار (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;مەھسۇلات ھەرىكىتى (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;ئىشەنچلىك (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;بىخەتەرلىك (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;سىناق (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;قۇرۇلۇش ئۆلچىمى (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -668,15 +670,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>بىخەتەرلىك (8)</summary>
+<summary>بىخەتەرلىك (12)</summary>
 
 - [يەككە خاتىرىلەرگە ئېرىشىش](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — بىر ئادەم تەلەپ قىلغان كونكرېت خاتىرىلەرنى ئوقۇيالايدۇ ياكى تەھرىرلىيەلەيدۇ؟
 - [توركۆرگۈ مەزمۇن چەكلىمىسى](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — سىز ئېھتىياجلىق بولغان مەنبەلەرگە يول قويغاندا ، بىر بەتنىڭ يۈكلىنىشىنى قانداق چەكلەيسىز؟
 - [بىخەتەر تاسادىپىيلىق](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — تاسادىپىي قىممەتنى قاچان پەرەز قىلىش مۇمكىن ئەمەس ، ئادىل نەتىجە قاچان يېتەرلىك بولىدۇ؟
 - [بېكەت ھالقىغان قوغداشنى تەلەپ قىلىدۇ](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — باشقا تور بېكەتنىڭ تىزىملاتقان توركۆرگۈچتە ھەرىكەت باشلىشىنىڭ ئالدىنى قانداق ئالىسىز؟
+- [MFA نى ئەسلىگە كەلتۈرۈش ۋە ئامىللارنى باشقۇرۇش](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — يوقاپ كەتكەن كىرىش ئامىلىنى ھېسابات بىخەتەرلىكىنى ئاجىزلاتماي قانداق ئالماشتۇرۇش ياكى ئۆچۈرۈش كېرەك؟
 - [پارامېتىرلىق سوئاللار](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — قانداق قىلغاندا ئىشلەتكۈچى كىرگۈزۈشنى ساندانغا ئىجرا قىلىنىدىغان سوئال تېكىستىنىڭ ئورنىغا قىممەت سۈپىتىدە يەتكۈزەلەيسىز؟
+- [Passkey ۋە ئالدامچىلىققا چىداملىق دەلىللەش](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — كىرىشنى ساختا تور بېكەتلەردىن قانداق قوغداپ، Passkey نى توغرا تەكشۈرگىلى بولىدۇ؟
 - [بىخەتەر ھۆججەت يوللاش](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — ئابونتلارنىڭ يۈكلىنىشىنى قانداق دەلىللەيسىز ، ساقلايسىز ۋە مۇلازىمەت قىلالايسىز؟
 - [ئىشەنچلىك ھايات دەۋرى](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — كىملىكنى ئاشكارىلىماي ياكى مۇلازىمەتنى ئۈزمەي تۇرۇپ قانداق ساقلايسىز ۋە ئايلاندۇرىسىز؟
+- [قوشۇمچە دەلىللەش ۋە ئولتۇرۇش ئىشەنچ دەرىجىسى](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — سەزگۈر مەشغۇلاتتىن بۇرۇن كىرگەن ئىشلەتكۈچى قاچان كىملىكىنى قايتا ئىسپاتلىشى كېرەك؟
+- [TOTP نى تىزىملاش ۋە تەكشۈرۈش](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — دەلىللىگۈچ ئەپ كودلىرىنى قانداق بىخەتەر قوشۇپ، پەرەز قىلىش ۋە قايتا ئىشلىتىشتىن ساقلايدۇ؟
 - [Webhook دەلىللەش](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — بىر پائالىيەتنىڭ تەلەپ قىلىنغان ئەۋەتكۈچىدىن كەلگەنلىكىنى ۋە قايتا-قايتا يەتكۈزۈشنى قانداق بىر تەرەپ قىلىسىز؟
 
 </details>

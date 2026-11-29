@@ -16,7 +16,7 @@
 
 ابدأ بالنتيجة التي تريدها. يساعد SeniorMode وكيلك على تحويل الطلب العادي إلى قرارات تناسب مشروعك، وتحمي الأمور المهمة، ويمكن التحقق منها. تظل المعرفة متاحة محليًا لك ولوكيلك لفحصها.
 
-**103** القرارات الهندسية · **13** الفئات · **16** المعايير الهندسية · **5** الوكلاء المعتمدون
+**107** القرارات الهندسية · **13** الفئات · **16** المعايير الهندسية · **5** الوكلاء المعتمدون
 
 ## لماذا يشعر خلط ورق اللعب بالكسر؟
 
@@ -31,6 +31,8 @@
 توضح ثلاث عمليات تشغيل عشوائي للأغاني الست نفسها سبب استمرار الشعور بالتكرار في التشغيل العشوائي. تظل كل أغنية في قائمة الانتظار، ويتم تباعد المسارات لنفس الفنان عندما تسمح قائمة التشغيل بذلك. [خلط الموسيقى](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;جرب العرض المباشر</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;شاهد الشرح القصير</a>
 
 <a id="install"></a>
 
@@ -485,9 +487,9 @@ node --test test/pagination.test.js
 
 ابحث عن المشكلة التي تواجهها أدناه. يرتبط كل إدخال بدليل اللغة الإنجليزية الذي يحتوي على الخيارات والمقايضات وطرق التحقق من النتيجة.
 
-**103** القرارات الهندسية · **13** الفئات · **16** المعايير الهندسية
+**107** القرارات الهندسية · **13** الفئات · **16** المعايير الهندسية
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;الخوارزميات وهياكل البيانات (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;الهندسة المعمارية (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;الواجهة الخلفية وواجهات برمجة التطبيقات (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;التزامن (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;البيانات والتخزين (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;الواجهة الأمامية (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;الجغرافية المكانية (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;الشبكات (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;الأداء (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;سلوك المنتج (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;الموثوقية (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;الأمن (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;اختبار (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;المعايير الهندسية (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;الخوارزميات وهياكل البيانات (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;الهندسة المعمارية (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;الواجهة الخلفية وواجهات برمجة التطبيقات (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;التزامن (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;البيانات والتخزين (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;الواجهة الأمامية (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;الجغرافية المكانية (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;الشبكات (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;الأداء (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;سلوك المنتج (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;الموثوقية (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;الأمن (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;اختبار (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;المعايير الهندسية (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -668,15 +670,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>الأمن (8)</summary>
+<summary>الأمن (12)</summary>
 
 - [الوصول إلى السجلات الفردية](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — كيف يمكنك التحقق من أن الشخص يمكنه قراءة أو تحرير السجل المحدد الذي طلبه؟
 - [قيود محتوى المتصفح](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — كيف يمكنك تقييد ما تقوم بتحميله الصفحة مع السماح بالموارد التي تحتاجها حقًا؟
 - [العشوائية الآمنة](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — متى يجب أن يكون من المستحيل تخمين القيم العشوائية، ومتى تكون النتيجة العادلة كافية؟
 - [حماية الطلب عبر المواقع](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — كيف تمنع موقعًا آخر من بدء الإجراءات في متصفح تم تسجيل الدخول إليه؟
+- [استرداد MFA وإدارة عوامل المصادقة](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — كيف تستبدل عامل تسجيل دخول مفقودًا أو تزيله دون إضعاف أمان الحساب؟
 - [استعلامات المعلمات](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — كيف يمكنك تمرير إدخال المستخدم إلى قاعدة البيانات كقيم بدلاً من نص استعلام قابل للتنفيذ؟
+- [مفاتيح المرور والمصادقة المقاومة للتصيد](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — كيف تحمي تسجيل الدخول من المواقع المزيفة وتتحقق من مفتاح المرور؟
 - [تحميل الملفات بشكل آمن](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — كيف يمكنك التحقق من صحة تحميلات المستخدم وتخزينها وتقديمها بأمان؟
 - [دورة حياة الاعتماد](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — كيف يمكنك تخزين بيانات الاعتماد وتدويرها دون تسريبها أو مقاطعة الخدمة؟
+- [المصادقة الإضافية وضمان الجلسة](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — متى يجب أن يثبت المستخدم المسجل دخوله هويته مجددًا قبل إجراء حساس؟
+- [إعداد TOTP والتحقق منه](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — كيف تربط رموز تطبيق المصادقة بأمان وتمنع تخمينها أو إعادة استخدامها؟
 - [التحقق من خطاف الويب](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — كيف يمكنك التحقق من أن الحدث جاء من المرسل المطالب به والتعامل مع التسليم المتكرر؟
 
 </details>

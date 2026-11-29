@@ -203,7 +203,8 @@
       "Hanya satu tamu yang dapat memesan kamar terakhir, meskipun permintaan datang bersamaan.",
       "Pelanggan dapat mencoba kembali setelah respons hilang tanpa dikenakan biaya dua kali.",
       "Postingan baru dapat muncul tanpa membuat postingan sebelumnya muncul dua kali di feed."
-    ]
+    ],
+    "shuffleVideo": "Tonton contoh dengan narasi"
   },
   "sections": {
     "accessibility": "Aksesibilitas",

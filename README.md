@@ -16,7 +16,7 @@
 
 Start with the result you want. SeniorMode helps your agent turn an ordinary request into decisions that fit your project, protect what matters, and can be verified. The knowledge stays available locally for you and your agent to inspect.
 
-**103** Engineering Decisions · **13** Categories · **16** Engineering standards · **5** Supported agents
+**107** Engineering Decisions · **13** Categories · **16** Engineering standards · **5** Supported agents
 
 ## Why does shuffle feel broken?
 
@@ -31,6 +31,8 @@ Start with the result you want. SeniorMode helps your agent turn an ordinary req
 Three shuffles of the same six songs show why random playback can still feel repetitive. Every song stays in the queue, and tracks by the same artist are spaced out when the playlist allows. [Music shuffle](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Try the live demo</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Watch the narrated example</a>
 
 ## Install
 
@@ -411,9 +413,9 @@ node --test test/pagination.test.js
 
 Find the problem you’re facing below. Each entry links to an English guide with options, trade-offs, and ways to check the result.
 
-**103** Engineering Decisions · **13** Categories · **16** Engineering standards
+**107** Engineering Decisions · **13** Categories · **16** Engineering standards
 
-<a href="#category-algorithms"><img src="assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algorithms and data structures (8)</a> · <a href="#category-architecture"><img src="assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Architecture (8)</a> · <a href="#category-backend"><img src="assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend and APIs (8)</a> · <a href="#category-concurrency"><img src="assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Concurrency (9)</a> · <a href="#category-data"><img src="assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Data and storage (12)</a> · <a href="#category-frontend"><img src="assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospatial (5)</a> · <a href="#category-networking"><img src="assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Networking (7)</a> · <a href="#category-performance"><img src="assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Performance (6)</a> · <a href="#category-product"><img src="assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Product behavior (6)</a> · <a href="#category-reliability"><img src="assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Reliability (12)</a> · <a href="#category-security"><img src="assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Security (8)</a> · <a href="#category-testing"><img src="assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Testing (7)</a> · <a href="#engineering-standards"><img src="assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Engineering standards (16)</a>
+<a href="#category-algorithms"><img src="assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algorithms and data structures (8)</a> · <a href="#category-architecture"><img src="assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Architecture (8)</a> · <a href="#category-backend"><img src="assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend and APIs (8)</a> · <a href="#category-concurrency"><img src="assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Concurrency (9)</a> · <a href="#category-data"><img src="assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Data and storage (12)</a> · <a href="#category-frontend"><img src="assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospatial (5)</a> · <a href="#category-networking"><img src="assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Networking (7)</a> · <a href="#category-performance"><img src="assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Performance (6)</a> · <a href="#category-product"><img src="assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Product behavior (6)</a> · <a href="#category-reliability"><img src="assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Reliability (12)</a> · <a href="#category-security"><img src="assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Security (12)</a> · <a href="#category-testing"><img src="assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Testing (7)</a> · <a href="#engineering-standards"><img src="assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Engineering standards (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -594,15 +596,19 @@ Find the problem you’re facing below. Each entry links to an English guide wit
 <a id="category-security"></a>
 
 <details>
-<summary>Security (8)</summary>
+<summary>Security (12)</summary>
 
 - [Access to individual records](skills/seniormode/references/knowledge/security/authorization-object-scope.md) — How do you check that a person can read or edit the specific record they requested?
 - [Browser content restrictions](skills/seniormode/references/knowledge/security/content-security-policy.md) — How do you restrict what a page loads while allowing the resources it genuinely needs?
 - [Safe randomness](skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — When do random values need to be impossible to guess, and when is a fair result enough?
 - [Cross-site request protection](skills/seniormode/references/knowledge/security/csrf-protection.md) — How do you prevent another site from starting actions in a signed-in browser?
+- [MFA recovery and factor lifecycle](skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — How can someone recover, replace, or remove a lost sign-in factor without weakening account security?
 - [Parameterized queries](skills/seniormode/references/knowledge/security/parameterized-queries.md) — How do you pass user input to the database as values instead of executable query text?
+- [Passkeys and phishing-resistant authentication](skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — How do you protect sign-in from lookalike sites and validate a passkey correctly?
 - [Safe file uploads](skills/seniormode/references/knowledge/security/safe-file-ingest.md) — How do you validate, store, and serve user uploads safely?
 - [Credential lifecycle](skills/seniormode/references/knowledge/security/secret-lifecycle.md) — How do you store and rotate credentials without leaking them or interrupting service?
+- [Step-up authentication and session assurance](skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — When should a signed-in person prove who they are again before a sensitive action?
+- [TOTP enrollment and verification](skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — How do you add authenticator-app codes safely and prevent guessing or replay?
 - [Webhook verification](skills/seniormode/references/knowledge/security/webhook-verification.md) — How do you verify that an event came from its claimed sender and handle repeat delivery?
 
 </details>

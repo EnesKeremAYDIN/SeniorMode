@@ -1599,6 +1599,25 @@
     "path": "security/csrf-protection.md"
   },
   {
+    "id": "mfa-recovery-and-factor-lifecycle",
+    "title": "MFA recovery and factor lifecycle",
+    "category": "security",
+    "summary": "Keep lost-factor recovery, replacement, and removal from becoming a weaker route into an account.",
+    "aliases": [
+      "lost phone MFA recovery",
+      "2FA backup codes",
+      "replace authenticator",
+      "remove MFA",
+      "account recovery after phone loss",
+      "kayıp telefon iki adımlı doğrulama",
+      "telefonumu kaybettim",
+      "kayıp telefonla hesap kurtarma",
+      "yedek kodlar",
+      "MFA kurtarma"
+    ],
+    "path": "security/mfa-recovery-and-factor-lifecycle.md"
+  },
+  {
     "id": "parameterized-queries",
     "title": "Parameterized database queries",
     "category": "security",
@@ -1614,6 +1633,23 @@
       "kullanıcıdan gelen sıralama alanı"
     ],
     "path": "security/parameterized-queries.md"
+  },
+  {
+    "id": "passkeys-and-phishing-resistant-authentication",
+    "title": "Passkeys and phishing-resistant authentication",
+    "category": "security",
+    "summary": "Choose authentication methods that bind proof to the intended service when code-entry phishing is in scope.",
+    "aliases": [
+      "passkeys",
+      "WebAuthn",
+      "FIDO2",
+      "phishing-resistant login",
+      "security key sign-in",
+      "passkey sign in",
+      "passkey ile giriş",
+      "oltalamaya dayanıklı kimlik doğrulama"
+    ],
+    "path": "security/passkeys-and-phishing-resistant-authentication.md"
   },
   {
     "id": "safe-file-ingest",
@@ -1648,6 +1684,42 @@
       "erişim anahtarını loglama"
     ],
     "path": "security/secret-lifecycle.md"
+  },
+  {
+    "id": "step-up-authentication-and-session-assurance",
+    "title": "Step-up authentication and session assurance",
+    "category": "security",
+    "summary": "Require fresh, suitable authentication before sensitive actions without treating an old login as current proof.",
+    "aliases": [
+      "step-up authentication",
+      "reauthenticate before payment",
+      "fresh authentication for sensitive action",
+      "session assurance",
+      "recent login",
+      "ek doğrulama",
+      "hassas işlemde yeniden doğrulama",
+      "oturum güven seviyesi"
+    ],
+    "path": "security/step-up-authentication-and-session-assurance.md"
+  },
+  {
+    "id": "totp-enrollment-and-verification",
+    "title": "TOTP enrollment and verification",
+    "category": "security",
+    "summary": "Bind authenticator apps safely and verify time-based codes without accepting easy guessing or replay.",
+    "aliases": [
+      "TOTP",
+      "time-based one-time password",
+      "authenticator app code",
+      "authenticator app codes",
+      "Google Authenticator setup",
+      "MFA code",
+      "2FA code",
+      "TOTP kurulumu",
+      "authenticator kodu",
+      "tek kullanımlık kod doğrulama"
+    ],
+    "path": "security/totp-enrollment-and-verification.md"
   },
   {
     "id": "webhook-verification",

@@ -203,7 +203,8 @@
       "Solo un ospite può prenotare l'ultima camera, anche quando le richieste arrivano insieme.",
       "I clienti possono riprovare dopo una risposta persa senza essere addebitati due volte.",
       "I nuovi post possono arrivare senza che i post precedenti vengano visualizzati due volte nel feed."
-    ]
+    ],
+    "shuffleVideo": "Guarda la breve spiegazione"
   },
   "sections": {
     "accessibility": "Accessibilità",

@@ -16,7 +16,7 @@
 
 O'zingiz xohlagan natijadan boshlang. SeniorMode agentingizga oddiy so‘rovni loyihangizga mos keladigan, muhim narsalarni himoya qiladigan va tekshirilishi mumkin bo‘lgan qarorlarga aylantirishga yordam beradi. Bilim siz va agentingiz tekshirishi uchun mahalliy bo'lib qoladi.
 
-**103** Muhandislik qarorlari · **13** Kategoriyalar · **16** Muhandislik standartlari · **5** Qo'llab-quvvatlanadigan agentlar
+**107** Muhandislik qarorlari · **13** Kategoriyalar · **16** Muhandislik standartlari · **5** Qo'llab-quvvatlanadigan agentlar
 
 ## Nima uchun aralashish buzilgandek tuyuladi?
 
@@ -31,6 +31,8 @@ O'zingiz xohlagan natijadan boshlang. SeniorMode agentingizga oddiy so‘rovni l
 Xuddi shu oltita qo'shiqning uchta aralashishi tasodifiy ijro etish nima uchun hali ham takrorlanishi mumkinligini ko'rsatadi. Har bir qo'shiq navbatda qoladi va pleylist ruxsat berganida bir xil ijrochining treklari bir-biridan ajratiladi. [Musiqa aralash](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Jonli demoni sinab ko'ring</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Qisqa tushuntirishni ko‘rish</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Quyida duch kelgan muammoni toping. Har bir yozuv variantlari, kelishuvlari va natijani tekshirish usullari bilan ingliz qo'llanmasiga havola qiladi.
 
-**103** Muhandislik qarorlari · **13** Kategoriyalar · **16** Muhandislik standartlari
+**107** Muhandislik qarorlari · **13** Kategoriyalar · **16** Muhandislik standartlari
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmlar va ma'lumotlar tuzilmalari (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Arxitektura (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend va API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Bir vaqtning o'zida (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Ma'lumotlar va saqlash (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geofazoviy (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Tarmoqqa ulanish (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Ishlash (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Mahsulot harakati (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ishonchlilik (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Xavfsizlik (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Sinov (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Muhandislik standartlari (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmlar va ma'lumotlar tuzilmalari (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Arxitektura (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend va API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Bir vaqtning o'zida (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Ma'lumotlar va saqlash (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geofazoviy (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Tarmoqqa ulanish (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Ishlash (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Mahsulot harakati (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ishonchlilik (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Xavfsizlik (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Sinov (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Muhandislik standartlari (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Quyida duch kelgan muammoni toping. Har bir yozuv variantlari, kelishuvlari va n
 <a id="category-security"></a>
 
 <details>
-<summary>Xavfsizlik (8)</summary>
+<summary>Xavfsizlik (12)</summary>
 
 - [Shaxsiy yozuvlarga kirish](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Biror kishi o'zi so'ragan maxsus yozuvni o'qishi yoki tahrirlashi mumkinligini qanday tekshirish mumkin?
 - [Brauzer tarkibidagi cheklovlar](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Haqiqiy zarur bo'lgan resurslarga ruxsat bergan holda, sahifa yuklanishini qanday cheklaysiz?
 - [Xavfsiz tasodifiylik](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Qachon tasodifiy qiymatlarni taxmin qilish imkonsiz bo'lishi kerak va qachon adolatli natija etarli?
 - [Saytlararo so'rovni himoya qilish](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Boshqa saytga kirgan brauzerda amallarni boshlashini qanday oldini olasiz?
+- [MFA tiklash va omillarni boshqarish](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Yoʻqolgan kirish omilini hisob xavfsizligini susaytirmasdan qanday almashtirish yoki olib tashlash mumkin?
 - [Parametrlangan so'rovlar](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Qanday qilib foydalanuvchi ma'lumotlarini bajariladigan so'rov matni o'rniga qiymat sifatida ma'lumotlar bazasiga o'tkazasiz?
+- [Passkey va fishingga chidamli autentifikatsiya](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Soxta saytlardan kirishni qanday himoyalab, Passkeyni toʻgʻri tekshirish mumkin?
 - [Fayllarni xavfsiz yuklash](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Qanday qilib foydalanuvchi yuklamalarini xavfsiz tarzda tasdiqlaysiz, saqlaysiz va xizmat ko'rsatasiz?
 - [Hisob ma'lumotlarining hayot aylanishi](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Hisob ma'lumotlarini sizib chiqmasdan yoki xizmatni to'xtatmasdan qanday saqlashingiz va aylantirishingiz mumkin?
+- [Qoʻshimcha autentifikatsiya va sessiya ishonchliligi](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Muhim amal oldidan kirgan foydalanuvchi qachon shaxsini yana tasdiqlashi kerak?
+- [TOTP ni roʻyxatdan oʻtkazish va tekshirish](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Authenticator kodlarini xavfsiz ulab, taxmin qilish yoki qayta ishlatishni qanday oldini olish mumkin?
 - [Webhook tekshiruvi](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Hodisa daʼvo qilingan joʻnatuvchidan kelganini qanday tekshirish va takroriy yetkazib berishni boshqarish mumkin?
 
 </details>

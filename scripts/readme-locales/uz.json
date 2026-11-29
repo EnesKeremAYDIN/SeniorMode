@@ -203,7 +203,8 @@
       "So'rovlar birga kelgan taqdirda ham oxirgi xonani faqat bitta mehmon bron qilishi mumkin.",
       "Mijozlar javob yoʻqolganidan keyin ikki marta toʻlov olinmasdan qayta urinib koʻrishlari mumkin.",
       "Yangi xabarlar oldingi postlar tasmada ikki marta ko'rsatilmasdan kelishi mumkin."
-    ]
+    ],
+    "shuffleVideo": "Qisqa tushuntirishni ko‘rish"
   },
   "sections": {
     "accessibility": "Foydalanish imkoniyati",

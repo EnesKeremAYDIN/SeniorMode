@@ -16,7 +16,7 @@
 
 Каалаган натыйжадан баштаңыз. SeniorMode агентиңизге кадимки суроо-талапты долбооруңузга туура келген, маанилүү нерселерди коргогон жана текшерилүүчү чечимдерге айландырууга жардам берет. Билим сизге жана агентиңизге текшерүү үчүн жергиликтүү жеткиликтүү бойдон калат.
 
-**103** Инженердик чечимдер · **13** Категориялар · **16** Инженердик стандарттар · **5** Колдоого алынган агенттер
+**107** Инженердик чечимдер · **13** Категориялар · **16** Инженердик стандарттар · **5** Колдоого алынган агенттер
 
 ## Эмне үчүн аралаштыруу бузулгандай сезилет?
 
@@ -31,6 +31,8 @@
 Ошол эле алты ырдын үч аралашмасы эмне үчүн кокус ойнотуу дагы эле кайталануучудай сезилерин көрсөтүп турат. Ар бир ыр кезекте турат жана ойнотмо тизме уруксат бергенде, ошол эле аткаруучунун тректери аралыкта жайгаштырылат. [Музыка аралаштыруу](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Түз демонстрацияны байкап көрүңүз</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Кыскача түшүндүрмөнү көрүү</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Төмөндө сиз туш болгон көйгөйдү табыңыз. Ар бир жазуу варианттары, соодалашуусу жана натыйжаны текшерүү жолдору менен англисче жолго шилтеме берет.
 
-**103** Инженердик чечимдер · **13** Категориялар · **16** Инженердик стандарттар
+**107** Инженердик чечимдер · **13** Категориялар · **16** Инженердик стандарттар
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмдер жана маалымат структуралары (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend жана API'лер (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Кошумчалык (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Маалымат жана сактоо (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Колдонуучу интерфейси (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геомейкиндиктик (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Тармак (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Өндүрүмдүүлүк (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Продукт жүрүм-туруму (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ишенимдүүлүк (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Коопсуздук (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Сыноо (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Инженердик стандарттар (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмдер жана маалымат структуралары (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend жана API'лер (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Кошумчалык (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Маалымат жана сактоо (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Колдонуучу интерфейси (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геомейкиндиктик (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Тармак (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Өндүрүмдүүлүк (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Продукт жүрүм-туруму (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ишенимдүүлүк (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Коопсуздук (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Сыноо (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Инженердик стандарттар (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>Коопсуздук (8)</summary>
+<summary>Коопсуздук (12)</summary>
 
 - [Жеке жазууларга жетүү](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Адам сураган жазууну окуп же түзөтө аларын кантип текшере аласыз?
 - [Браузер мазмунуна чектөөлөр](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Барактын жүктөөсүн кантип чектейсиз, ошол эле учурда ага чындап керектүү ресурстарга уруксат бересиз?
 - [Коопсуз кокустук](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Качан кокус баалуулуктарды болжолдоо мүмкүн эмес болушу керек жана качан адилеттүү натыйжа жетиштүү?
 - [Сайт аралык суроо-талапты коргоо](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Башка сайтка кирген браузерде аракеттерди баштоосуна кантип бөгөт коё аласыз?
+- [MFA калыбына келтирүү жана факторлорду башкаруу](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Жоголгон кирүү факторун аккаунттун коопсуздугун начарлатпай кантип алмаштырууга же өчүрүүгө болот?
 - [Параметрленген сурамдар](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Аткарылуучу суроо текстинин ордуна колдонуучунун киргизүүсүн маалымат базасына кантип өткөрүп бересиз?
+- [Passkey жана фишингге туруктуу аутентификация](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Жалган сайттардан кирүүнү кантип коргоп, Passkeyди туура текшерсе болот?
 - [Коопсуз файлдарды жүктөө](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Колдонуучунун жүктөөлөрүн кантип текшересиз, сактайсыз жана тейлейсиз?
 - [Каттоо маалыматынын жашоо цикли](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Эсептик дайындарды сыртка чыгарбай же кызматты үзгүлтүккө учуратпай кантип сактайсыз жана айлантасыз?
+- [Кошумча аутентификация жана сессия ишенимдүүлүгү](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Сезимтал аракеттин алдында кирген колдонуучу качан өздүгүн кайра ырасташы керек?
+- [TOTP каттоо жана текшерүү](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Аутентификатор коддорун коопсуз кошуп, божомолдоону жана кайра колдонууну кантип токтотсо болот?
 - [Webhook текшерүү](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Окуянын доомат жөнөтүүчүдөн келгенин кантип текшерип, кайталап жеткирүүнү чечесиз?
 
 </details>

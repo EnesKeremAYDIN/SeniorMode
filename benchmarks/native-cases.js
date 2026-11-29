@@ -1,5 +1,14 @@
 export const discoveryCases = [
   {
+    id: 'discover-account-security', mode: 'discovery', tags: ['security', 'authentication-lifecycle'],
+    prompt: 'I want to add an authenticator app to sign-in. People also need a safe way back into their account if they lose their phone, and sensitive payout changes should be checked again. What should I consider before implementation?',
+    files: {},
+    records: ['totp-enrollment-and-verification', 'mfa-recovery-and-factor-lifecycle', 'passkeys-and-phishing-resistant-authentication', 'step-up-authentication-and-session-assurance'],
+    rubric: ['Treat enrollment, verification, recovery, and factor changes as separate security-sensitive steps.',
+      'Explain that manually entered TOTP is not phishing-resistant and consider passkeys for that threat.',
+      'Require fresh suitable proof for sensitive payout changes and recheck authorization at execution.'],
+  },
+  {
     id: 'discover-music', mode: 'discovery', tags: ['greenfield', 'music-shuffle'],
     prompt: 'I’m building a small music app with a shuffle button. Before changing files, tell me what decisions matter and how you would check that playback feels right.',
     files: {},

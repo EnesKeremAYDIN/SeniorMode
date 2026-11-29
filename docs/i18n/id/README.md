@@ -16,7 +16,7 @@
 
 Mulailah dengan hasil yang Anda inginkan. SeniorMode membantu agen Anda mengubah permintaan biasa menjadi keputusan yang sesuai dengan proyek Anda, melindungi hal yang penting, dan dapat diverifikasi. Pengetahuan tetap tersedia secara lokal untuk Anda dan agen Anda periksa.
 
-**103** Keputusan Rekayasa · **13** Kategori · **16** Standar teknik · **5** Agen yang didukung
+**107** Keputusan Rekayasa · **13** Kategori · **16** Standar teknik · **5** Agen yang didukung
 
 ## Mengapa shuffle terasa rusak?
 
@@ -31,6 +31,8 @@ Mulailah dengan hasil yang Anda inginkan. SeniorMode membantu agen Anda mengubah
 Tiga pengacakan dari enam lagu yang sama menunjukkan mengapa pemutaran acak masih terasa berulang. Setiap lagu tetap berada dalam antrean, dan lagu dari artis yang sama akan diberi jarak jika daftar putar memungkinkan. [Pengacakan musik](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Coba demo langsung</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Tonton contoh dengan narasi</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Temukan masalah yang Anda hadapi di bawah. Setiap entri tertaut ke panduan bahasa Inggris dengan opsi, trade-off, dan cara untuk memeriksa hasilnya.
 
-**103** Keputusan Rekayasa · **13** Kategori · **16** Standar teknik
+**107** Keputusan Rekayasa · **13** Kategori · **16** Standar teknik
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritma dan struktur data (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Arsitektur (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend dan API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Konkurensi (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Data dan penyimpanan (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Bagian depan (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospasial (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Jaringan (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Kinerja (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Perilaku produk (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Keandalan (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Keamanan (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Pengujian (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Standar teknik (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritma dan struktur data (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Arsitektur (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend dan API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Konkurensi (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Data dan penyimpanan (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Bagian depan (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospasial (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Jaringan (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Kinerja (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Perilaku produk (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Keandalan (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Keamanan (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Pengujian (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Standar teknik (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Temukan masalah yang Anda hadapi di bawah. Setiap entri tertaut ke panduan bahas
 <a id="category-security"></a>
 
 <details>
-<summary>Keamanan (8)</summary>
+<summary>Keamanan (12)</summary>
 
 - [Akses ke catatan individu](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Bagaimana Anda memeriksa bahwa seseorang dapat membaca atau mengedit catatan spesifik yang mereka minta?
 - [Pembatasan konten peramban](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Bagaimana Anda membatasi pemuatan halaman sambil mengizinkan sumber daya yang benar-benar dibutuhkan?
 - [Keacakan yang aman](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Kapan nilai acak harus sulit ditebak, dan kapan hasil yang adil sudah cukup?
 - [Perlindungan permintaan lintas situs](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Bagaimana Anda mencegah situs lain memulai tindakan di browser yang masuk?
+- [Pemulihan MFA dan siklus faktor](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Bagaimana mengganti atau menghapus faktor masuk yang hilang tanpa melemahkan keamanan akun?
 - [Kueri yang diparameterisasi](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Bagaimana Anda meneruskan input pengguna ke database sebagai nilai, bukan teks kueri yang dapat dieksekusi?
+- [Passkey dan autentikasi tahan phishing](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Bagaimana melindungi login dari situs palsu dan memvalidasi passkey dengan benar?
 - [Unggahan file aman](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Bagaimana Anda memvalidasi, menyimpan, dan menyajikan unggahan pengguna dengan aman?
 - [Siklus hidup kredensial](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Bagaimana Anda menyimpan dan memutar kredensial tanpa membocorkannya atau mengganggu layanan?
+- [Autentikasi tambahan dan jaminan sesi](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Kapan pengguna yang sudah masuk perlu membuktikan identitas lagi sebelum tindakan sensitif?
+- [Pendaftaran dan verifikasi TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Bagaimana menyiapkan kode aplikasi autentikator dengan aman dan mencegah tebakan atau penggunaan ulang?
 - [Verifikasi webhook](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Bagaimana Anda memverifikasi bahwa suatu peristiwa berasal dari pengirim yang diklaim dan menangani pengiriman berulang?
 
 </details>

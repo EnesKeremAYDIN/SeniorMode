@@ -10,8 +10,12 @@ if (!output) throw new Error('Usage: node scripts/build-shuffle-lab.js <output-d
 const site = resolve(output);
 const demo = join(site, 'shuffle');
 mkdirSync(demo, { recursive: true });
+mkdirSync(join(demo, 'media'), { recursive: true });
 for (const file of ['index.html', 'style.css', 'lab.js']) {
   copyFileSync(join(root, 'demo', 'shuffle', file), join(demo, file));
+}
+for (const file of ['shuffle-walkthrough.mp4', 'shuffle-walkthrough-poster.png', 'shuffle-walkthrough.en.vtt']) {
+  copyFileSync(join(root, 'demo', 'shuffle', 'media', file), join(demo, 'media', file));
 }
 copyFileSync(join(root, 'assets', 'brand', 'logo.svg'), join(demo, 'logo.svg'));
 copyFileSync(join(root, 'examples', 'shuffle-algorithms.mjs'), join(demo, 'shuffle-algorithms.js'));

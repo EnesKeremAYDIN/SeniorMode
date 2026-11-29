@@ -6,5 +6,13 @@
   {"id":"natural-payment-tr","pattern":"payment-idempotency","query":"Ödeme alan bir sepet yap."},
   {"id":"natural-payment-en","pattern":"payment-idempotency","query":"Build a shopping cart that accepts payments."},
   {"id":"natural-pagination-tr","pattern":"cursor-pagination","query":"Bu akışta bazı öğeler iki kez görünüyor. Sebebini bul."},
-  {"id":"natural-pagination-en","pattern":"cursor-pagination","query":"Some items in this feed show up twice. Find out why."}
+  {"id":"natural-pagination-en","pattern":"cursor-pagination","query":"Some items in this feed show up twice. Find out why."},
+  {"id":"natural-totp-tr","pattern":"totp-enrollment-and-verification","query":"Authenticator uygulamasındaki kodu güvenli şekilde doğrula."},
+  {"id":"natural-totp-en","pattern":"totp-enrollment-and-verification","query":"Verify authenticator app codes safely."},
+  {"id":"natural-mfa-recovery-tr","pattern":"mfa-recovery-and-factor-lifecycle","query":"Telefonumu kaybettim, hesabıma güvenli şekilde nasıl girerim?"},
+  {"id":"natural-mfa-recovery-en","pattern":"mfa-recovery-and-factor-lifecycle","query":"I lost my phone. How do I get back into my account safely?"},
+  {"id":"natural-passkey-tr","pattern":"passkeys-and-phishing-resistant-authentication","query":"Sahte giriş sayfalarına karşı passkey kullan."},
+  {"id":"natural-passkey-en","pattern":"passkeys-and-phishing-resistant-authentication","query":"Protect sign-in from fake websites with passkeys."},
+  {"id":"natural-stepup-tr","pattern":"step-up-authentication-and-session-assurance","query":"Hassas işlemde ek doğrulama yap."},
+  {"id":"natural-stepup-en","pattern":"step-up-authentication-and-session-assurance","query":"Ask me to authenticate again before changing payout details."}
 ]

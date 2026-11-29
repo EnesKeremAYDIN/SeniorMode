@@ -16,7 +16,7 @@
 
 Сез теләгән нәтиҗәдән башлап җибәрегез. SeniorMode сезнең агентка гади сорау сезнең проектка туры килгән, мөһим нәрсәләрне яклаган һәм раслана торган карарларга әйләндерергә ярдәм итә. Белем сезнең һәм агентның тикшерү өчен җирле булып кала.
 
-**103** Техник карарлар · **13** Төркемнәр · **16** Техник стандартлар · **5** Ярдәмче агентлар
+**107** Техник карарлар · **13** Төркемнәр · **16** Техник стандартлар · **5** Ярдәмче агентлар
 
 ## Нигә алыш-биреш өзелгән?
 
@@ -31,6 +31,8 @@
 Бер үк алты җырның өч алышынуы ни өчен очраклы уйнауның кабатлану хисен күрсәтә. Everyәрбер җыр чиратта тора, һәм плейлист рөхсәт иткәндә бер үк рәссамның треклары аерылып тора. [Музыка](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Тере демоны карагыз</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Кыска аңлатманы карау</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Түбәндә торган проблеманы табыгыз. Eachәрбер керү инглизчә кулланмага вариантлар, сәүдә-сатулар, нәтиҗәләрне тикшерү ысуллары белән бәйләнә.
 
-**103** Техник карарлар · **13** Төркемнәр · **16** Техник стандартлар
+**107** Техник карарлар · **13** Төркемнәр · **16** Техник стандартлар
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмнар һәм мәгълүмат структуралары (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Арткы һәм API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Килешү (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Мәгълүматлар һәм саклау (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Фронтенд (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геоспаталь (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Челтәр челтәре (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Спектакль (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Продукция тәртибе (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ышаныч (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Куркынычсызлык (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тест (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Техник стандартлар (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Алгоритмнар һәм мәгълүмат структуралары (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Архитектура (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Арткы һәм API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Килешү (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Мәгълүматлар һәм саклау (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Фронтенд (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Геоспаталь (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Челтәр челтәре (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Спектакль (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Продукция тәртибе (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Ышаныч (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Куркынычсызлык (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Тест (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Техник стандартлар (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>Куркынычсызлык (8)</summary>
+<summary>Куркынычсызлык (12)</summary>
 
 - [Аерым язмаларга керү](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Кеше сораган конкрет язманы укый яки үзгәртә ала икәнен сез ничек тикшерәсез?
 - [Браузер эчтәлеге чикләүләре](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Чын кирәк булган ресурсларга рөхсәт биргәндә, битнең нинди йөкләнүен чикләргә?
 - [Куркынычсызлык](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Кайчан очраклы кыйммәтләрне чамалау мөмкин түгел, һәм гадел нәтиҗә кайчан җитә?
 - [Сайттан саклану соравы](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Башка сайтка кертелгән браузерда эшне башларга ничек комачаулыйсыз?
+- [MFA торгызу һәм факторлар белән идарә итү](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Югалган керү факторын аккаунт иминлеген киметмичә ничек алыштырырга яки бетерергә?
 - [Параметрлаштырылган сораулар](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Ничек сез кулланучының мәгълүмат базасына башкарыла торган сорау тексты урынына кыйммәтләр итеп бирәсез?
+- [Passkey һәм фишингтан сакланган аутентификация](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Ялган сайтлардан керүне ничек сакларга һәм Passkey-ны дөрес тикшерергә?
 - [Куркынычсыз файл йөкләү](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Кулланучының йөкләүләрен ничек раслыйсыз, саклыйсыз һәм хезмәт итәсез?
 - [Ышанычлы яшәү циклы](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Сез таныклыкны ничек саклыйсыз һәм әйләндерәсез, хезмәтне өзмичә?
+- [Өстәмә аутентификация һәм сессия ышанычлылыгы](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Мөһим гамәл алдыннан кергән кулланучы кайчан шәхесен яңадан расларга тиеш?
+- [TOTP теркәү һәм тикшерү](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Аутентификатор кодларын куркынычсыз кушып, фаразлауны һәм кабат куллануны ничек булдырмаска?
 - [Вебхок тикшерү](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Вакыйга аның җибәрелгәненнән килеп чыкканын һәм кабат-кабат тапшыруны ничек раслыйсыз?
 
 </details>

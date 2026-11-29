@@ -203,7 +203,8 @@
       "Chỉ một khách có thể đặt phòng cuối cùng, ngay cả khi có yêu cầu cùng nhau.",
       "Khách hàng có thể thử lại sau khi mất phản hồi mà không bị tính phí hai lần.",
       "Các bài đăng mới có thể xuất hiện mà không làm cho các bài đăng trước đó hiển thị hai lần trong nguồn cấp dữ liệu."
-    ]
+    ],
+    "shuffleVideo": "Xem phần giải thích ngắn"
   },
   "sections": {
     "accessibility": "Khả năng tiếp cận",

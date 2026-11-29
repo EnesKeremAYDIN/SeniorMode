@@ -16,7 +16,7 @@
 
 作りたいものを普段の言葉で伝えられます。SeniorMode は、プロジェクトに合う判断を見つけ、結果を確かめるために役立ちます。判断の根拠となる知識はローカルで確認できます。
 
-**103** 件の設計記録 · **13** カテゴリ · **16** エンジニアリング基準 · **5** 対応エージェント
+**107** 件の設計記録 · **13** カテゴリ · **16** エンジニアリング基準 · **5** 対応エージェント
 
 ## なぜシャッフルが不自然に感じるのか
 
@@ -31,6 +31,8 @@
 同じ6曲を3通りに並べると、シャッフル再生でも同じアーティストが続く理由が見えてきます。 全曲を再生キューに残し、プレイリストが許す範囲で同じアーティストの曲が続かないようにします。 [音楽シャッフル](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;ライブデモを試す（英語）</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;短い解説を見る</a>
 
 ## インストール
 
@@ -415,9 +417,9 @@ node --test test/pagination.test.js
 
 直面している課題を以下から探せます。各項目は、解決方法、それぞれの利点と制約、結果の確認方法をまとめた英語のガイドにつながります。
 
-**103** 件の設計記録 · **13** カテゴリ · **16** エンジニアリング基準
+**107** 件の設計記録 · **13** カテゴリ · **16** エンジニアリング基準
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;アルゴリズムとデータ構造 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;アーキテクチャ (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;バックエンドとAPI (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;並行処理 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;データとストレージ (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;フロントエンド (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理情報 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;ネットワーク (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;性能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;製品の振る舞い (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;信頼性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;セキュリティ (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;テスト (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;エンジニアリング基準 (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;アルゴリズムとデータ構造 (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;アーキテクチャ (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;バックエンドとAPI (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;並行処理 (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;データとストレージ (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;フロントエンド (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;地理情報 (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;ネットワーク (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;性能 (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;製品の振る舞い (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;信頼性 (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;セキュリティ (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;テスト (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;エンジニアリング基準 (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -598,15 +600,19 @@ node --test test/pagination.test.js
 <a id="category-security"></a>
 
 <details>
-<summary>セキュリティ (8)</summary>
+<summary>セキュリティ (12)</summary>
 
 - [レコード単位のアクセス権](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — 利用者が要求した個別のレコードを読み書きできるか、どう確かめるか？
 - [ブラウザーでのコンテンツ制限](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — 必要なコンテンツを残しながら、ページが読み込めるものをどう制限するか？
 - [安全な乱数](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — 値を予測できないことが必要なのはいつか。偏りを抑えるだけで十分なのはいつか？
 - [別のサイトからの要求への対策](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — 別のサイトがログイン済みブラウザーで勝手に操作を始めるのをどう防ぐか？
+- [MFA の復旧と認証要素の管理](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — 紛失した認証要素をアカウントの安全性を損なわずに交換・削除するには？
 - [パラメーター化クエリ](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — 利用者の入力をクエリの構造に混ぜず、値としてデータベースへ渡すには？
+- [パスキーとフィッシング耐性のある認証](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — 偽サイトからのログインを防ぎ、パスキーを正しく検証するには？
 - [安全なファイルアップロード](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — アップロードされたファイルをどう安全に検証、保管、配信するか？
 - [認証情報の管理](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — 認証情報を漏えいさせたりサービスを止めたりせずに、どう保管して更新するか？
+- [追加認証とセッションの信頼性](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — 重要な操作の前に、ログイン済みの利用者へいつ再認証を求めるか？
+- [TOTP の登録と検証](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — 認証アプリのコードを安全に登録し、推測や再利用をどう防ぐか？
 - [Webhookの検証](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — イベントの送信元をどう確かめ、再配信をどう扱うか？
 
 </details>

@@ -66,7 +66,7 @@ test('all README pages include onboarding, examples, Directory and FAQ', () => {
     const verification = workflow.match(/^4\. .+/m)?.[0];
     assert(verification?.includes('`200`') && /\*\*[^*]*\b1\b[^*]*\*\*/u.test(verification), locale);
     assert.match(workflow, /\]\(#example-payment-idempotency\)/, locale);
-    assert.match(readme, /\*\*103\*\* .+ · \*\*13\*\* .+ · \*\*16\*\* .+ · \*\*5\*\* .+/, locale);
+    assert.match(readme, new RegExp('\\*\\*' + readPatterns().length + '\\*\\* .+ · \\*\\*13\\*\\* .+ · \\*\\*16\\*\\* .+ · \\*\\*5\\*\\* .+'), locale);
     for (const metric of ['stars', 'forks', 'v/release']) {
       assert(readme.includes('https://img.shields.io/github/' + metric + '/' + slug), locale);
     }
@@ -182,7 +182,7 @@ test('right-to-left READMEs keep shell commands and JSON in left-to-right blocks
 test('all embedded Skill Directories match canonical record IDs, category counts, anchors, and standards', () => {
   const generated = generatedDocuments();
   const records = readPatterns();
-  assert.equal(records.length, 103);
+  assert.equal(records.length, 107);
   assert.equal(categories.length, 13);
   const standards = readdirSync(join(skillRoot, 'references/standards')).filter(name => name.endsWith('.md')).sort();
   assert.equal(standards.length, 16);

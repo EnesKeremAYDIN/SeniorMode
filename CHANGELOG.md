@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Expanded the engineering library to 107 records, including guidance for TOTP enrollment, MFA recovery, passkeys, and step-up authentication.
+- Added the security records to every localized Skill Directory and refreshed all generated READMEs and catalog indexes.
+- Added natural-language security discovery cases and queries to the retrieval regression suite.
+- Added a narrated 26-second shuffle walkthrough with optional captions and a readable transcript to the existing Shuffle Lab.
+- Updated the package, Gemini CLI manifest, and documentation for the new release.
+
 ## 1.0.0
 
 - 103 engineering decision records in 13 categories, with implementation guidance, verification checks and source references.

@@ -16,7 +16,7 @@
 
 İstədiyiniz nəticə ilə başlayın. SeniorMode agentinizə adi sorğunu layihənizə uyğun qərarlara çevirməyə kömək edir, vacib olanı qoruyur və yoxlanıla bilər. Bilik sizin və agentinizin yoxlaması üçün yerli olaraq mövcuddur.
 
-**103** Mühəndislik Qərarları · **13** Kateqoriyalar · **16** Mühəndislik standartları · **5** Dəstəklənən agentlər
+**107** Mühəndislik Qərarları · **13** Kateqoriyalar · **16** Mühəndislik standartları · **5** Dəstəklənən agentlər
 
 ## Niyə qarışdırma pozulduğunu hiss edir?
 
@@ -31,6 +31,8 @@
 Eyni altı mahnının üç qarışdırılması təsadüfi səsləndirmənin niyə hələ də təkrarlanan olduğunu göstərir. Hər mahnı növbədə qalır və pleylist imkan verdikdə eyni ifaçının trekləri aralanır. [Musiqi qarışığı](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Canlı demonu sınayın</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Qısa izahlı nümunəyə bax</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Aşağıda qarşılaşdığınız problemi tapın. Hər bir giriş variantları, güzəştlər və nəticəni yoxlamaq yolları ilə İngilis bələdçisinə keçid verir.
 
-**103** Mühəndislik Qərarları · **13** Kateqoriyalar · **16** Mühəndislik standartları
+**107** Mühəndislik Qərarları · **13** Kateqoriyalar · **16** Mühəndislik standartları
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Alqoritmlər və məlumat strukturları (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Memarlıq (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend və API-lər (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Paralellik (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Məlumat və saxlama (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geoməkan (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Şəbəkə (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Performans (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Məhsulun davranışı (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Etibarlılıq (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Təhlükəsizlik (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Test (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Mühəndislik standartları (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Alqoritmlər və məlumat strukturları (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Memarlıq (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend və API-lər (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Paralellik (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Məlumat və saxlama (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geoməkan (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Şəbəkə (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Performans (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Məhsulun davranışı (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Etibarlılıq (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Təhlükəsizlik (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Test (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Mühəndislik standartları (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Aşağıda qarşılaşdığınız problemi tapın. Hər bir giriş variantları,
 <a id="category-security"></a>
 
 <details>
-<summary>Təhlükəsizlik (8)</summary>
+<summary>Təhlükəsizlik (12)</summary>
 
 - [Fərdi qeydlərə giriş](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Bir insanın tələb etdiyi xüsusi qeydi oxuya və ya redaktə edə biləcəyini necə yoxlaya bilərsiniz?
 - [Brauzer məzmunu məhdudiyyətləri](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Səhifənin həqiqətən ehtiyac duyduğu resurslara icazə verərkən nə yüklədiyini necə məhdudlaşdırırsınız?
 - [Təhlükəsiz təsadüfilik](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Təsadüfi dəyərləri təxmin etmək nə vaxt qeyri-mümkün olmalıdır və ədalətli nəticə nə vaxt kifayətdir?
 - [Saytlararası sorğunun qorunması](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Başqa saytın daxil olmuş brauzerdə fəaliyyətə başlamasının qarşısını necə ala bilərsiniz?
+- [MFA bərpası və faktorların idarəsi](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — İtirilmiş giriş faktorunu hesab təhlükəsizliyini zəiflətmədən necə dəyişmək və ya silmək olar?
 - [Parametrləşdirilmiş sorğular](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — İstifadəçi daxiletməsini icra edilə bilən sorğu mətni əvəzinə dəyərlər kimi verilənlər bazasına necə ötürmək olar?
+- [Passkey və fişinqə davamlı autentifikasiya](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Saxta saytlardan girişi necə qorumaq və passkey-i düzgün yoxlamaq olar?
 - [Təhlükəsiz fayl yükləmələri](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — İstifadəçi yükləmələrini təhlükəsiz şəkildə necə doğrulayır, saxlayır və onlara xidmət göstərirsiniz?
 - [Etibarnamənin həyat dövrü](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Siz etimadnamələri sızdırmadan və ya xidməti dayandırmadan necə saxlayırsınız və fırlanırsınız?
+- [Həssas əməliyyatlarda əlavə autentifikasiya](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Həssas əməliyyatdan əvvəl daxil olmuş istifadəçi nə vaxt kimliyini yenidən təsdiqləməlidir?
+- [TOTP qeydiyyatı və yoxlanması](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Authenticator tətbiqinin kodlarını necə təhlükəsiz qurub təxmin və təkrar istifadədən qorumaq olar?
 - [Webhook yoxlanışı](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Tədbirin iddia edilən göndəricidən gəldiyini necə təsdiqləyirsiniz və təkrar çatdırılma ilə məşğul olursunuz?
 
 </details>

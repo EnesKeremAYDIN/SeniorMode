@@ -16,7 +16,7 @@
 
 Inizia con il risultato che desideri. SeniorMode aiuta il tuo agente a trasformare una richiesta ordinaria in decisioni che si adattano al tuo progetto, proteggono ciò che conta e possono essere verificate. Le informazioni rimangono disponibili localmente affinché tu e il tuo agente possiate verificarle.
 
-**103** Decisioni di ingegneria · **13** Categorie · **16** Standard ingegneristici · **5** Agenti supportati
+**107** Decisioni di ingegneria · **13** Categorie · **16** Standard ingegneristici · **5** Agenti supportati
 
 ## Perché lo shuffle sembra rotto?
 
@@ -31,6 +31,8 @@ Inizia con il risultato che desideri. SeniorMode aiuta il tuo agente a trasforma
 Tre mescolamenti degli stessi sei brani mostrano perché la riproduzione casuale può ancora sembrare ripetitiva. Ogni brano rimane in coda e i brani dello stesso artista vengono distanziati quando la playlist lo consente. [Musica casuale](#example-music-shuffle)
 
 <a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Prova la demo dal vivo</a>
+
+<a href="https://eneskeremaydin.github.io/SeniorMode/shuffle/#walkthrough-video"><img src="../../../assets/docs-icons/material/play_circle.svg" width="16" height="16" alt="">&nbsp;Guarda la breve spiegazione</a>
 
 <a id="install"></a>
 
@@ -417,9 +419,9 @@ node --test test/pagination.test.js
 
 Trova il problema che stai riscontrando di seguito. Ogni voce si collega a una guida inglese con opzioni, compromessi e modi per verificare il risultato.
 
-**103** Decisioni di ingegneria · **13** Categorie · **16** Standard ingegneristici
+**107** Decisioni di ingegneria · **13** Categorie · **16** Standard ingegneristici
 
-<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmi e strutture dati (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Architettura (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend e API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Concorrenza (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Dati e archiviazione (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospaziale (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Rete (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Prestazioni (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Comportamento del prodotto (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Affidabilità (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Sicurezza (8)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Test (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Standard ingegneristici (16)</a>
+<a href="#category-algorithms"><img src="../../../assets/docs-icons/material/account_tree.svg" width="16" height="16" alt="">&nbsp;Algoritmi e strutture dati (8)</a> · <a href="#category-architecture"><img src="../../../assets/docs-icons/material/architecture.svg" width="16" height="16" alt="">&nbsp;Architettura (8)</a> · <a href="#category-backend"><img src="../../../assets/docs-icons/material/dns.svg" width="16" height="16" alt="">&nbsp;Backend e API (8)</a> · <a href="#category-concurrency"><img src="../../../assets/docs-icons/material/sync_alt.svg" width="16" height="16" alt="">&nbsp;Concorrenza (9)</a> · <a href="#category-data"><img src="../../../assets/docs-icons/material/database.svg" width="16" height="16" alt="">&nbsp;Dati e archiviazione (12)</a> · <a href="#category-frontend"><img src="../../../assets/docs-icons/material/web.svg" width="16" height="16" alt="">&nbsp;Frontend (7)</a> · <a href="#category-geospatial"><img src="../../../assets/docs-icons/material/map.svg" width="16" height="16" alt="">&nbsp;Geospaziale (5)</a> · <a href="#category-networking"><img src="../../../assets/docs-icons/material/lan.svg" width="16" height="16" alt="">&nbsp;Rete (7)</a> · <a href="#category-performance"><img src="../../../assets/docs-icons/material/speed.svg" width="16" height="16" alt="">&nbsp;Prestazioni (6)</a> · <a href="#category-product"><img src="../../../assets/docs-icons/material/tune.svg" width="16" height="16" alt="">&nbsp;Comportamento del prodotto (6)</a> · <a href="#category-reliability"><img src="../../../assets/docs-icons/material/verified.svg" width="16" height="16" alt="">&nbsp;Affidabilità (12)</a> · <a href="#category-security"><img src="../../../assets/docs-icons/material/shield.svg" width="16" height="16" alt="">&nbsp;Sicurezza (12)</a> · <a href="#category-testing"><img src="../../../assets/docs-icons/material/science.svg" width="16" height="16" alt="">&nbsp;Test (7)</a> · <a href="#engineering-standards"><img src="../../../assets/docs-icons/material/fact_check.svg" width="16" height="16" alt="">&nbsp;Standard ingegneristici (16)</a>
 
 <a id="category-algorithms"></a>
 
@@ -600,15 +602,19 @@ Trova il problema che stai riscontrando di seguito. Ogni voce si collega a una g
 <a id="category-security"></a>
 
 <details>
-<summary>Sicurezza (8)</summary>
+<summary>Sicurezza (12)</summary>
 
 - [Accesso ai singoli record](../../../skills/seniormode/references/knowledge/security/authorization-object-scope.md) — Come si verifica che una persona possa leggere o modificare il record specifico richiesto?
 - [Restrizioni sui contenuti del browser](../../../skills/seniormode/references/knowledge/security/content-security-policy.md) — Come si limita il caricamento di una pagina consentendo allo stesso tempo le risorse di cui ha realmente bisogno?
 - [Casualità sicura](../../../skills/seniormode/references/knowledge/security/cryptographic-randomness.md) — Quando è necessario che i valori casuali siano impossibili da indovinare e quando è sufficiente un risultato corretto?
 - [Protezione delle richieste intersito](../../../skills/seniormode/references/knowledge/security/csrf-protection.md) — Come si impedisce a un altro sito di avviare azioni in un browser su cui è stato effettuato l'accesso?
+- [Recupero MFA e ciclo dei fattori](../../../skills/seniormode/references/knowledge/security/mfa-recovery-and-factor-lifecycle.md) — Come sostituire o rimuovere un fattore smarrito senza indebolire la sicurezza dell’account?
 - [Query parametrizzate](../../../skills/seniormode/references/knowledge/security/parameterized-queries.md) — Come si passa l'input dell'utente al database come valori anziché come testo di query eseguibile?
+- [Passkey e autenticazione resistente al phishing](../../../skills/seniormode/references/knowledge/security/passkeys-and-phishing-resistant-authentication.md) — Come proteggere l’accesso dai siti contraffatti e verificare correttamente una passkey?
 - [Caricamenti di file sicuri](../../../skills/seniormode/references/knowledge/security/safe-file-ingest.md) — Come convalidi, archivi e pubblichi i caricamenti degli utenti in modo sicuro?
 - [Ciclo di vita delle credenziali](../../../skills/seniormode/references/knowledge/security/secret-lifecycle.md) — Come archiviare e ruotare le credenziali senza perderle o interrompere il servizio?
+- [Autenticazione aggiuntiva e garanzia della sessione](../../../skills/seniormode/references/knowledge/security/step-up-authentication-and-session-assurance.md) — Quando chi ha già effettuato l’accesso deve confermare di nuovo la propria identità?
+- [Registrazione e verifica TOTP](../../../skills/seniormode/references/knowledge/security/totp-enrollment-and-verification.md) — Come configurare i codici dell’app di autenticazione e proteggerli da tentativi e riutilizzo?
 - [Verifica del webhook](../../../skills/seniormode/references/knowledge/security/webhook-verification.md) — Come si verifica che un evento provenga dal mittente dichiarato e si gestisce la consegna ripetuta?
 
 </details>
