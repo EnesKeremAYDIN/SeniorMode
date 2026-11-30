@@ -3,6 +3,7 @@ id: "readiness-liveness"
 title: "Readiness, liveness and startup checks"
 category: "reliability"
 summary: "Route traffic only to ready instances without restarting healthy processes during dependency incidents."
+discoveryDecision: 0
 aliases: ["readiness probe","liveness probe","startup probe","health check","graceful draining","hazır olma ve canlılık kontrolü","veritabanı yokken yeniden başlatma döngüsü","sağlık kontrolü"]
 decisions: [{"when":"A long startup and recoverable readiness failures are normal","use":"Use distinct startup, liveness and readiness checks tied to real capabilities.","tradeoff":"Thresholds and dependency criteria must be observed under load."},{"when":"A simple process reliably starts and serves immediately","use":"Use a minimal health strategy with a bounded shutdown and a test of the real route.","tradeoff":"Simpler probes provide fewer diagnostic distinctions."}]
 checks: ["Delay startup and verify no traffic arrives before readiness.","Simulate a dependency outage and verify the chosen restart and drain behavior."]

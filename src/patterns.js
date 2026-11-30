@@ -53,6 +53,9 @@ export function parsePattern(raw, source = 'pattern') {
     const problems = validator.errors.map(error => `${error.instancePath || '/'} ${error.message}`);
     throw new Error(`${source}: ${problems.join('; ')}`);
   }
+  if (metadata.discoveryDecision >= metadata.decisions.length) {
+    throw new Error(`${source}: discoveryDecision must identify an existing decision`);
+  }
   const body = markdown.trim().replace(generatedTitle, '').replace(generatedDetails, '');
   const headings = bodyHeadings(body);
   const names = headings.map(heading => heading.name);

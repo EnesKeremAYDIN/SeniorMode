@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Added a canonical discovery decision selector to all 107 engineering records. MCP search now returns the selected applicability and trade-off with a bounded heuristic relevance score, while full record content stays on demand.
+- Kept the existing MCP tools and CLI search result contract. Clarified that search results are a shortlist and the score is not a confidence probability.
+- Added applicability and trade-off metadata to the Skill catalog index, documented the field in the record template and contribution guide, and refreshed MCP result descriptions in all 26 README languages.
+
 ## 1.1.0
 
 - Expanded the engineering library to 107 records, including guidance for TOTP enrollment, MFA recovery, passkeys, and step-up authentication.

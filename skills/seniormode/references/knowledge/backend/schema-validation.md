@@ -3,6 +3,7 @@ id: "schema-validation"
 title: "Schema validation at integration boundaries"
 category: "backend"
 summary: "Validate data received across trust and ownership boundaries before it changes state or reaches downstream code."
+discoveryDecision: 0
 aliases: ["json schema","boundary validation","payload validation","strict decoding","schema evolution","gelen verinin şemasını doğrulama","mesaj alanları doğrulama","eski yeni veri biçimi"]
 decisions: [{"when":"The input contract is versioned and intentionally extensible","use":"Validate required structure, bound sizes and validate business rules after safe parsing.","tradeoff":"Forward compatibility needs a consistent policy for unknown fields."},{"when":"Commands cross a closed or security-sensitive boundary","use":"Use strict allowed fields and explicit conversions, report stable validation codes.","tradeoff":"Changes require coordinated schema evolution."}]
 checks: ["Test malformed, oversized and unexpected input without creating state.","Run representative old and new payloads across mixed deployments."]

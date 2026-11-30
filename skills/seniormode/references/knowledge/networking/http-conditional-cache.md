@@ -3,6 +3,7 @@ id: "http-conditional-cache"
 title: "HTTP validators and cache freshness"
 category: "networking"
 summary: "Let clients validate cached representations while preserving authorization and variant boundaries."
+discoveryDecision: 0
 aliases: ["etag","if none match","304 not modified","cache control","http cache","değişmediyse tekrar indirme","ETag ile HTTP önbellek","koşullu HTTP isteği"]
 decisions: [{"when":"The response can be publicly shared","use":"Declare Cache-Control policy, vary by representation inputs and issue stable validators.","tradeoff":"Long freshness can delay changes unless versioned URLs or invalidation are available."},{"when":"The response is sensitive or user-specific","use":"Choose private caching or no-store according to policy and verify intermediaries match it.","tradeoff":"Fresh requests can cost additional bytes and work."}]
 checks: ["Verify 304, 200 after change and the expected headers for two content variants.","Ensure separately authorized users never share a cached private response."]

@@ -202,7 +202,7 @@ Agentingizni CLI va `mcp` argumentiga mutlaq yo'l bilan tugunni ishga tushirish 
 
 | Asbob | Kirish | Natija |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Reytingli mos yozuvlar |
+| `search_patterns` | `query`, `category?`, `limit?` | Sarlavha, qo‘llanish holati, asosiy murosa va taxminiy aloqadorlik bahosi |
 | `get_pattern` | `id` | Yozuv, variantlar, tekshiruvlar va manbalar |
 | `compare_approaches` | `id` | Qaror qabul qilish qoidalari va kelishuvlar |
 | `get_checklist` | `id` | Tekshirish ro'yxati |

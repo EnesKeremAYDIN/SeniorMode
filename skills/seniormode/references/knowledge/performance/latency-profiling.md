@@ -3,6 +3,7 @@ id: "latency-profiling"
 title: "Profiling before performance optimization"
 category: "performance"
 summary: "Use a reproducible profile to select optimizations that matter to a real bottleneck."
+discoveryDecision: 0
 aliases: ["profiling","performance measurement","flamegraph","latency regression","cpu hotspot","performans sorununu ölçerek bulma","gecikmenin kaynağını ölç","işlemci profili"]
 decisions: [{"when":"A representative slow workload can be reproduced","use":"Measure an end-to-end baseline, then profile CPU, allocation or blocked time as appropriate.","tradeoff":"Profiles have overhead and need representative data."},{"when":"The issue occurs only intermittently in a running service","use":"Add narrowly scoped latency and dependency signals before high-overhead profiling.","tradeoff":"The first measurements may reveal only where to investigate next."}]
 checks: ["Compare before and after under the same dataset and environment.","Verify correctness, tail latency and resource trade-offs did not regress."]

@@ -3,6 +3,7 @@ id: "zero-downtime-migrations"
 title: "Expand-and-contract schema changes"
 category: "data"
 summary: "Evolve persistent schemas while applications and backfills continue to work."
+discoveryDecision: 0
 aliases: ["schema migration","zero downtime migration","backfill","expand contract","database rollout","veritabanı şemasını kesintisiz değiştirme","eski kolon yeni kolon geçişi","canlı veriyi geriye dönük doldurma","legacy app still running during column migration","old reader new database column","eski sürüm çalışırken yeni sütuna geçiş"]
 decisions: [{"when":"Persistent data must remain live across a mixed rollout","use":"Add compatible fields, deploy compatible readers and writers, backfill in restartable batches and verify before contract.","tradeoff":"Temporary complexity buys a reversible migration phase."},{"when":"The table is small and downtime is explicitly acceptable","use":"Use a short planned maintenance migration with a tested snapshot and rollback.","tradeoff":"Users need clear outage expectations and operational timing."}]
 checks: ["Trigger concurrent writes during a resumed backfill and verify newer values survive.","Run read and write paths for old data and new data before destructive cleanup."]

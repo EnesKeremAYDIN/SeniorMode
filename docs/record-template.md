@@ -20,6 +20,7 @@ decisions:
   - when: A different observable constraint applies
     use: Describe an alternative with a different useful guarantee.
     tradeoff: Explain what the alternative makes harder or more expensive.
+discoveryDecision: 0
 checks:
   - Describe an observable normal case.
   - Describe a test that reproduces the important failure.
@@ -28,6 +29,8 @@ sources:
     url: https://example.com/primary-source
 ---
 ```
+
+`discoveryDecision` is the zero-based index of the decision whose `when` and `tradeoff` best represent the record in a compact search result. Choose the most useful entry for discovery; the full record still contains every decision.
 
 Start the body with three level-two headers in order.
 

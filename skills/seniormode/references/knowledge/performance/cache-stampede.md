@@ -3,6 +3,7 @@ id: "cache-stampede"
 title: "Cache stampede and prewarming"
 category: "performance"
 summary: "Protect an expensive origin when a popular cache entry is missing or expires."
+discoveryDecision: 0
 aliases: ["cache warming","request coalescing","flash sale","önbellek yığılması","cache stampede","önbellek boşaldığında bütün istekler veri tabanına gidiyor","önbellek aynı anda doluyor","indirimden önce önbelleği ısıt","önbellek boşalınca yoğun veritabanı trafiği"]
 decisions: [{"when":"A predictable event and safe public data","use":"Prewarm versioned content before the surge and set expiry according to staleness policy.","tradeoff":"Operational timing matters and the final update may require a second warmup."},{"when":"Misses recur unpredictably and stale data has defined bounds","use":"Coalesce refreshes, jitter expiries and serve bounded stale content where acceptable.","tradeoff":"Adds coordination and stale data must remain visibly within its contract."}]
 checks: ["Send a burst at expiration and assert origin requests stay under the intended bound.","Simulate a failed refresh and verify timeouts, fallback behavior and maximum staleness."]

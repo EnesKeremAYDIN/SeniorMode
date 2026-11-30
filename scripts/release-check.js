@@ -72,6 +72,14 @@ try {
   try {
     await client.connect(new StdioClientTransport({ command: process.execPath, args: [cli, 'mcp'], cwd: consumer }));
     assert.equal((await client.listTools()).tools.length, 7);
+    const search = await client.callTool({ name: 'search_patterns', arguments: { query: 'artist aware shuffle', limit: 1 } });
+    const candidate = search.structuredContent.patterns[0];
+    assert.equal(candidate.id, 'music-shuffle');
+    assert(candidate.appliesWhen && candidate.keyTradeoff);
+    assert(Number.isInteger(candidate.relevanceScore) && candidate.relevanceScore >= 0 && candidate.relevanceScore <= 100);
+    assert(!Object.hasOwn(candidate, 'body'));
+    const pattern = await client.callTool({ name: 'get_pattern', arguments: { id: candidate.id } });
+    assert(pattern.structuredContent.body.includes('## Failure modes'));
     const standards = await client.callTool({ name: 'list_standards' });
     assert.equal(standards.structuredContent.standards.length, 16);
     const standard = await client.callTool({ name: 'get_standard', arguments: { id: 'greenfield' } });

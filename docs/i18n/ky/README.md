@@ -202,7 +202,7 @@ node bin/seniormode.js show payment-idempotency
 
 | Курал | Киргизүү | Жыйынтык |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Рекорддор дал келген |
+| `search_patterns` | `query`, `category?`, `limit?` | Аталышы, колдонулуучу жагдайы, негизги компромисс жана эвристикалык тиешелүүлүк упайы |
 | `get_pattern` | `id` | Жазуу, параметрлер, текшерүүлөр жана булактар |
 | `compare_approaches` | `id` | Чечим кабыл алуу эрежелери жана алмашуу |
 | `get_checklist` | `id` | Текшерүүнүн текшерүү тизмеси |

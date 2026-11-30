@@ -3,6 +3,7 @@ id: "dns-time-to-live"
 title: "DNS TTL and service cutover"
 category: "networking"
 summary: "Plan a DNS change around resolver caches, connection reuse and reversible origin transitions."
+discoveryDecision: 0
 aliases: ["dns ttl","dns migration","record propagation","negative caching","service cutover","DNS kaydı değişikliği yayılma süresi","eski IP adresi önbellekte","alan adı geçişi"]
 decisions: [{"when":"A migration can be planned and both origins can operate","use":"Lower TTL well ahead, keep both endpoints compatible and compare traffic before retiring the old one.","tradeoff":"Operating two origins adds temporary cost and synchronization needs."},{"when":"Endpoint ownership and routing can be controlled without DNS churn","use":"Change traffic behind a stable load balancer and use DNS for the stable boundary.","tradeoff":"The load balancer becomes an operational dependency."}]
 checks: ["Measure resolver behavior from representative locations during a dry run.","Test failback with stale records and preexisting connections."]

@@ -36,9 +36,14 @@ test('metadata index links to the canonical records', () => {
   const catalog = new URL('../skills/seniormode/references/catalog/index.json', import.meta.url);
   const index = JSON.parse(readFileSync(catalog, 'utf8'));
   assert.deepEqual(index.map(r => r.id), readPatterns().map(r => r.id));
+  const canonical = new Map(readPatterns().map(record => [record.id, record]));
   for (const row of index) {
     const file = new URL(`../knowledge/${row.path}`, catalog);
-    assert.equal(parsePattern(readFileSync(file, 'utf8')).id, row.id);
+    const record = parsePattern(readFileSync(file, 'utf8'));
+    assert.equal(record.id, row.id);
+    const selected = canonical.get(row.id).decisions[canonical.get(row.id).discoveryDecision];
+    assert.equal(row.appliesWhen, selected.when);
+    assert.equal(row.keyTradeoff, selected.tradeoff);
   }
 });
 
@@ -50,4 +55,21 @@ test('full metadata phrases preserve focus while broad discovery remains availab
   assert.equal(focused[0].id, 'music-shuffle');
   assert(!focused.some(record => record.id === 'geometry-coordinate-systems'));
   assert(index.search('cache', { limit: 6 }).length > 1);
+});
+
+test('MCP discovery returns the selected canonical decision and a bounded heuristic score', t => {
+  const index = createKnowledge();
+  t.after(() => index.close());
+  const result = index.searchForMcp('artist aware shuffle', { limit: 1 })[0];
+  assert.equal(result.id, 'music-shuffle');
+  assert.equal(result.appliesWhen, 'The product prioritizes perceived variety');
+  assert.equal(result.keyTradeoff, 'Constrained schedules sacrifice permutation uniformity.');
+  assert.equal(result.relevanceScore, 100);
+  assert.deepEqual(Object.keys(index.search('artist aware shuffle', { limit: 1 })[0]),
+    ['id', 'title', 'category', 'summary', 'path']);
+  for (const row of index.searchForMcp('shuffle', { limit: 5 })) {
+    assert(Number.isInteger(row.relevanceScore) && row.relevanceScore >= 0 && row.relevanceScore <= 100);
+    assert(row.appliesWhen && row.keyTradeoff);
+  }
+  assert.deepEqual(index.searchForMcp('unmatchablezzxy123'), []);
 });

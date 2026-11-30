@@ -98,7 +98,10 @@ test('Discovery trace distinguishes MCP candidates from the records, standards a
     item: { type: 'mcp_tool_call', server, tool, arguments: { id: structured_content.id },
       status, result: { structured_content } },
   });
-  const search = call('search_patterns', { patterns: [{ id: 'music-shuffle' }, { id: 'payment-idempotency' }] });
+  const search = call('search_patterns', { patterns: [
+    { id: 'music-shuffle', appliesWhen: 'Perceived variety matters', keyTradeoff: 'Uniform odds change.', relevanceScore: 92 },
+    { id: 'payment-idempotency', appliesWhen: 'Retries may repeat', keyTradeoff: 'Retention has a cost.', relevanceScore: 51 },
+  ] });
   const opened = call('get_pattern', { id: 'music-shuffle', body: 'A complete record.' });
   const failed = call('get_pattern', { id: 'payment-idempotency', body: 'ignored' }, 'failed');
   const unrelated = call('get_pattern', { id: 'cursor-pagination', body: 'ignored' }, 'completed', 'another-server');

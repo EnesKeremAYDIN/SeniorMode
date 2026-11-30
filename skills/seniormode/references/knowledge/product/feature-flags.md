@@ -3,6 +3,7 @@ id: "feature-flags"
 title: "Feature flags and safe rollout"
 category: "product"
 summary: "Release behavior gradually with stable assignment, fallback defaults and an end-of-life plan."
+discoveryDecision: 0
 aliases: ["feature flag","rollout cohort","kill switch","experiment exposure","flag cleanup","özellik bayrağı","gruplara aşamalı yayına alma","özelliği hızlı kapatma"]
 decisions: [{"when":"Behavior is safe to gate and effects are reversible","use":"Use deterministic targeting, documented fallback, rollout metrics and a removal owner.","tradeoff":"Both branches need coverage while the flag exists."},{"when":"State changes are irreversible or schema-dependent","use":"Plan compatibility and explicit data transitions before enabling flags that select writers.","tradeoff":"A flag rollback may not revert data already written."}]
 checks: ["Verify stable assignment across restarts and flag-provider outages.","Test disabling after real writes and confirm the rollback contract."]

@@ -3,6 +3,7 @@ id: "snapshot-test-scope"
 title: "Focused snapshots for stable outputs"
 category: "testing"
 summary: "Use snapshot tests where reviewing the full stable output adds value and keep updates intentional."
+discoveryDecision: 0
 aliases: ["snapshot test","golden file","approved output","snapshot drift","deterministic serialization","anlık görüntü testi","beklenen çıktı dosyası","testte değişken zaman damgası"]
 decisions: [{"when":"The serialized output is a meaningful, stable interface","use":"Normalize incidental environment data and approve small, reviewed snapshots.","tradeoff":"A format change requires updating and reviewing the stored output."},{"when":"Only a few assertions describe the contract","use":"Use focused structural and behavioral assertions instead of storing an entire output.","tradeoff":"Unexpected layout changes outside those assertions require separate checks."}]
 checks: ["Run on multiple working directories and assert deterministic normalized output.","Make a deliberate breaking change and confirm the test highlights it."]

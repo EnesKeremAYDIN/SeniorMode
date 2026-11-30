@@ -200,7 +200,7 @@ node bin/seniormode.js show payment-idempotency
 
 | 工具 | 输入 | 结果 |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | 按相关性排列的记录 |
+| `search_patterns` | `query`, `category?`, `limit?` | 标题、适用场景、主要取舍和启发式相关度评分 |
 | `get_pattern` | `id` | 记录、方案、验证与来源 |
 | `compare_approaches` | `id` | 决策规则与取舍 |
 | `get_checklist` | `id` | 验证清单 |

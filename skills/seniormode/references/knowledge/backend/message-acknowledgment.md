@@ -3,6 +3,7 @@ id: "message-acknowledgment"
 title: "Durable message delivery and acknowledgments"
 category: "backend"
 summary: "Track durable messages across disconnection, acknowledgement loss and repeated delivery."
+discoveryDecision: 0
 aliases: ["ack","message queue","offline message delivery","teslim onayı","redelivery","telefon kapalı mesaj nerede bekler","mesaj teslim onayı","kuyrukta tekrar teslim"]
 decisions: [{"when":"A durable update must survive disconnection","use":"Store pending messages and acknowledge only after the consumer records the effect.","tradeoff":"State must be retained, and redelivery is a normal case."},{"when":"Updates are replaceable snapshots with latest-state semantics","use":"Use a versioned snapshot or a coalesced notification plus readback.","tradeoff":"Intermediate events may be skipped by design."}]
 checks: ["Lose an acknowledgement and verify the consumer effect still occurs once.","Reorder deliveries across a reconnect and verify documented ordering semantics."]

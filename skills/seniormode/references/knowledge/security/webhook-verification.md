@@ -3,6 +3,7 @@ id: "webhook-verification"
 title: "Authenticating and processing webhooks"
 category: "security"
 summary: "Accept external events only after verifying source authenticity and preserving idempotent delivery semantics."
+discoveryDecision: 0
 aliases: ["verify webhook signature","signed webhook","replay protection","raw request body","webhook authenticity","webhook imzasını doğrula","ham istek gövdesi","bildirim tekrarını önleme"]
 decisions: [{"when":"Provider signing supports timestamped signatures","use":"Use the provider's official verifier on raw bytes and enforce documented replay bounds.","tradeoff":"Clock drift and secret rotation must remain compatible."},{"when":"A provider lacks acceptable signing","use":"Use a trusted restricted integration channel or reconcile through authenticated polling.","tradeoff":"Polling increases latency and cannot rely on immediate push delivery."}]
 checks: ["Test valid delivery, changed body, expired signature and repeated authenticated event.","Rotate the signing secret and verify the documented overlap and unfamiliar-key behavior."]

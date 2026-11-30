@@ -3,6 +3,7 @@ id: "transaction-isolation"
 title: "Transaction isolation for cross-row invariants"
 category: "data"
 summary: "Pick isolation or explicit locking based on the anomaly that would break a business invariant."
+discoveryDecision: 0
 aliases: ["transaction isolation","write skew","serializable","snapshot isolation","database invariants","veritabanı işlem yalıtımı","eşzamanlı işlemlerde veri kuralı","seri hale getirilebilir işlem"]
 decisions: [{"when":"A clear row or unique constraint represents the invariant","use":"Use a constraint or a short transaction with the specific guarded row.","tradeoff":"Hot coordination rows can cause contention."},{"when":"The invariant spans rows without a stable lock key","use":"Use serializable isolation and retry the full transaction on serialization failure.","tradeoff":"Aborts become expected and hooks must not duplicate external effects."}]
 checks: ["Reproduce write skew with two connections and verify the invariant stays true.","Exercise transaction retry after a serialization abort and check effect boundaries."]

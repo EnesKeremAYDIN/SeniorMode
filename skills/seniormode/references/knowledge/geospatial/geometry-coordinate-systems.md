@@ -3,6 +3,7 @@ id: "geometry-coordinate-systems"
 title: "Coordinate systems and distance correctness"
 category: "geospatial"
 summary: "Choose units and coordinate models appropriate to spatial predicates, display and distance."
+discoveryDecision: 0
 aliases: ["coordinate reference system","crs","geographic coordinates","great circle","lat lon","enlem boylamdan mesafe","koordinat sistemi","kilometre cinsinden uzaklık"]
 decisions: [{"when":"Data spans broad geographic regions","use":"Use geography-aware distance or a geodesic calculation with explicit axis order and units.","tradeoff":"Some operations are more expensive and projections still matter for display."},{"when":"Data is limited to a known local area","use":"Use an appropriate projected coordinate system for planar analysis.","tradeoff":"Results depend on the projection's region and distortion characteristics."}]
 checks: ["Verify distances with known reference points at multiple latitudes.","Cover longitude wrap and reject swapped or out-of-range coordinates."]

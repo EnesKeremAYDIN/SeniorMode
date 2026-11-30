@@ -202,7 +202,7 @@ node bin/seniormode.js show payment-idempotency
 
 | เครื่องมือ | อินพุต | ผลลัพธ์ |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | จัดอันดับบันทึกการจับคู่ |
+| `search_patterns` | `query`, `category?`, `limit?` | ชื่อเรื่อง เงื่อนไขการใช้งาน ข้อแลกเปลี่ยนหลัก และคะแนนความเกี่ยวข้องโดยประมาณ |
 | `get_pattern` | `id` | บันทึก ทางเลือก การตรวจสอบ และแหล่งที่มา |
 | `compare_approaches` | `id` | กฎการตัดสินใจและการแลกเปลี่ยน |
 | `get_checklist` | `id` | รายการตรวจสอบการยืนยัน |

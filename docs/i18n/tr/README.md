@@ -200,7 +200,7 @@ Asistanını, CLI dosyasının tam yolunu ve `mcp` argümanını kullanarak Node
 
 | Araç | Girdi | Sonuç |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | İlgili kayıtların sıralı özeti |
+| `search_patterns` | `query`, `category?`, `limit?` | Başlık, geçerlilik koşulu, temel ödünleşim ve yaklaşık alaka puanı |
 | `get_pattern` | `id` | Kayıt, seçenekler, testler ve kaynaklar |
 | `compare_approaches` | `id` | Karar kuralları ve ödünleşimler |
 | `get_checklist` | `id` | Doğrulama listesi |

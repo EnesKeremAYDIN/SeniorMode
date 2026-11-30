@@ -3,6 +3,7 @@ id: "contract-testing"
 title: "Consumer contracts for API compatibility"
 category: "testing"
 summary: "Catch provider changes that break a real consumer's expectations before independent deployment."
+discoveryDecision: 0
 aliases: ["consumer driven contract","pact","api compatibility test","provider verification","contract testing","tüketici sözleşme testi","eski istemci alanı kaldırılınca bozuluyor","sağlayıcı uyumluluğu"]
 decisions: [{"when":"Consumers and providers deploy independently","use":"Publish consumer expectations and verify them in provider CI with controlled states.","tradeoff":"Contracts need stale-consumer retirement and representative provider fixtures."},{"when":"The entire call graph ships together","use":"Use a small number of integration tests through public boundaries and schema checks.","tradeoff":"Integration checks are more expensive but require less cross-team infrastructure."}]
 checks: ["Enforce a consumer dependency with a failing compatibility change.","Verify adding irrelevant fields does not fail an existing contract."]

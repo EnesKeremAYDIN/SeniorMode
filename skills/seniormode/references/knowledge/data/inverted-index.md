@@ -3,6 +3,7 @@ id: "inverted-index"
 title: "Inverted index for text search"
 category: "data"
 summary: "Build text retrieval around term postings, query semantics and the freshness of the index."
+discoveryDecision: 0
 aliases: ["inverted index","document search","email search","ters indeks","full text search","metin aramada kelime listesi","e-postalarda kelime arama","anahtar kelime belge eşleştirme"]
 decisions: [{"when":"General term search needs ranking and tokenization","use":"Use a text index with documented analyzers, postings intersections and scoring.","tradeoff":"Index size and update lag must be monitored."},{"when":"Only exact small identifier lookups are required","use":"Use a keyed index or simple prefix lookup matching the stated contract.","tradeoff":"This preserves exact semantics but provides no relevance ranking."}]
 checks: ["Test phrase, spelling and multi-term fixtures with known correct results.","Update and delete source records, then verify search freshness and rebuild semantics."]

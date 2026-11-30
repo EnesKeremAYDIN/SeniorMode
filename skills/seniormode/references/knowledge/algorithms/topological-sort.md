@@ -3,6 +3,7 @@ id: "topological-sort"
 title: "Topological sort and cycle detection"
 category: "algorithms"
 summary: "Schedule directed dependencies and produce a clear diagnostic when no valid order exists."
+discoveryDecision: 0
 aliases: ["topological sort","kahn algorithm","course prerequisites","topolojik sıralama","dependency order","önkoşula göre ders sırası","bağımlılık döngüsü","işleri bağımlılıklarına göre sırala"]
 decisions: [{"when":"A complete explicit dependency graph is available","use":"Use Kahn's queue and count incoming edges, with a stable priority if ties matter.","tradeoff":"It needs adjacency storage and an extra policy to report a concrete cycle."},{"when":"A diagnostic path is more important than stable scheduling","use":"Use depth-first search with color states and preserve the recursion stack or an explicit stack.","tradeoff":"Deep graphs must avoid overflowing the call stack."}]
 checks: ["Verify every directed prerequisite precedes its dependent in the result.","Test detached nodes, duplicate input edges and cycles."]

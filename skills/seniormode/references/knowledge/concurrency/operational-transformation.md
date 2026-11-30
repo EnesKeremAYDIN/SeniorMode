@@ -3,6 +3,7 @@ id: "operational-transformation"
 title: "Concurrent text editing and position transforms"
 category: "concurrency"
 summary: "Preserve concurrent editing intent by applying versioned positions and explicit conflict rules."
+discoveryDecision: 0
 aliases: ["operational transformation","ot","realtime editing","google docs","eşzamanlı belge düzenleme","eşzamanlı ortak metin düzenleme","aynı belgeye aynı anda yazma","metin ekleme konumunu kaydırma"]
 decisions: [{"when":"A central authority can sequence operations","use":"Adopt vetted operational transformation or a versioned operation model with defined rebasing.","tradeoff":"The algorithm and undo semantics are intricate across concurrent operations."},{"when":"Independent peers must converge after offline work","use":"Choose a tested sequence CRDT and define compaction and permission boundaries.","tradeoff":"Metadata, retention and migration typically require more storage."}]
 checks: ["Apply edits in permitted reorderings and compare final replicas.","Test overlapping deletes, duplicate operation IDs and reconnect with a stale revision."]

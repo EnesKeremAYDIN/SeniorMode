@@ -3,6 +3,7 @@ id: "road-traffic-estimation"
 title: "Traffic estimation from location samples"
 category: "geospatial"
 summary: "Estimate road-segment slowdown from noisy location measurements without overclaiming certainty."
+discoveryDecision: 0
 aliases: ["traffic estimation","gps probes","crowdsourced traffic","trafik tespiti","vehicle speed","trafik sıkışıklığını telefon konumlarından tahmin","araç hızı GPS"]
 decisions: [{"when":"Enough credible samples arrive for each segment","use":"Map-match samples, aggregate robust window statistics and compare with time-of-day baselines.","tradeoff":"Accuracy depends on coverage and careful control of correlated observations."},{"when":"Coverage is low or collection is unnecessary","use":"Use historic or public traffic estimates and mark the freshness and confidence.","tradeoff":"The result may miss incidents that have just started."}]
 checks: ["Simulate duplicate passengers, stationary points and a genuine traffic delay.","Verify sparse windows and retention limits produce the expected output."]

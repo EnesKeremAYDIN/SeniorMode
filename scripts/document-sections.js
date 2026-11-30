@@ -37,7 +37,7 @@ export const readmeSectionsByLocale = {
       "Result"
     ],
     "tools": [
-      "Ranked matching records",
+      "Title, applicability, key trade-off and heuristic relevance score",
       "Record, options, checks and sources",
       "Decision rules and trade-offs",
       "Verification checklist",
@@ -88,7 +88,7 @@ export const readmeSectionsByLocale = {
       "Sonuç"
     ],
     "tools": [
-      "İlgili kayıtların sıralı özeti",
+      "Başlık, geçerlilik koşulu, temel ödünleşim ve yaklaşık alaka puanı",
       "Kayıt, seçenekler, testler ve kaynaklar",
       "Karar kuralları ve ödünleşimler",
       "Doğrulama listesi",
@@ -139,7 +139,7 @@ export const readmeSectionsByLocale = {
       "Ergebnis"
     ],
     "tools": [
-      "Passende Einträge nach Relevanz",
+      "Titel, Anwendbarkeit, zentrale Abwägung und heuristischer Relevanzwert",
       "Eintrag, Optionen, Prüfungen und Quellen",
       "Entscheidungsregeln und Abwägungen",
       "Prüfliste",
@@ -190,7 +190,7 @@ export const readmeSectionsByLocale = {
       "Resultado"
     ],
     "tools": [
-      "Registros por relevancia",
+      "Título, aplicabilidad, principal contrapartida y puntuación heurística de relevancia",
       "Registro, opciones, comprobaciones y fuentes",
       "Reglas y ventajas e inconvenientes",
       "Lista de comprobación",
@@ -241,7 +241,7 @@ export const readmeSectionsByLocale = {
       "Résultat"
     ],
     "tools": [
-      "Fiches classées par pertinence",
+      "Titre, applicabilité, compromis principal et score indicatif de pertinence",
       "Fiche, options, vérifications et sources",
       "Règles et compromis",
       "Liste de vérification",
@@ -292,7 +292,7 @@ export const readmeSectionsByLocale = {
       "結果"
     ],
     "tools": [
-      "関連する記録の一覧",
+      "タイトル、適用条件、主なトレードオフ、参考関連度スコア",
       "記録、選択肢、確認方法、出典",
       "判断条件とトレードオフ",
       "確認項目",
@@ -343,7 +343,7 @@ export const readmeSectionsByLocale = {
       "Resultado"
     ],
     "tools": [
-      "Registros por relevância",
+      "Título, aplicabilidade, principal contrapartida e pontuação indicativa de relevância",
       "Registro, opções, verificações e fontes",
       "Regras de decisão e contrapartidas",
       "Lista de verificações",
@@ -394,7 +394,7 @@ export const readmeSectionsByLocale = {
       "结果"
     ],
     "tools": [
-      "按相关性排列的记录",
+      "标题、适用场景、主要取舍和启发式相关度评分",
       "记录、方案、验证与来源",
       "决策规则与取舍",
       "验证清单",

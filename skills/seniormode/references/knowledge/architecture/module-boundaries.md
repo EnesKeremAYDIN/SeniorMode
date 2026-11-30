@@ -3,6 +3,7 @@ id: "module-boundaries"
 title: "Module boundaries around business rules"
 category: "architecture"
 summary: "Put stable policies in testable modules where real responsibilities and callers justify the boundary."
+discoveryDecision: 0
 aliases: ["module design","separation of concerns","service extraction","business logic placement","modular monolith","iş kurallarını modüle ayırma","aynı iş kuralı iki yerde","servis çıkarmak","duplicated eligibility check","two routes share eligibility rules","iki rotada tekrarlanan uygunluk kuralı"]
 decisions: [{"when":"The policy is reused or needs independent tests","use":"Extract a focused module with explicit dependencies and preserve public entry points.","tradeoff":"The boundary needs a small stable contract and useful tests."},{"when":"Only one simple path uses the rule","use":"Keep the logic close to the caller or use a nearby pure function.","tradeoff":"A later second caller may justify extracting the policy."}]
 checks: ["Verify normal feature entry points maintain existing behavior after moving the rule.","Test independent policy choices without booting unrelated services."]

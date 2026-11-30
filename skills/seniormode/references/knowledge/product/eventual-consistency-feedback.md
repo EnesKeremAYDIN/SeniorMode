@@ -3,6 +3,7 @@ id: "eventual-consistency-feedback"
 title: "User feedback during asynchronous workflows"
 category: "product"
 summary: "Communicate the uncertainty of accepted-but-unfinished work without encouraging duplicate actions."
+discoveryDecision: 0
 aliases: ["eventual consistency ux","pending state","asynchronous confirmation","progress feedback","delayed status","süreç devam ediyor durum göstergesi","iş gecikince kullanıcıya geri bildirim","gönderim işleniyor durumu"]
 decisions: [{"when":"Completion is delayed but progress is observable","use":"Show a durable operation ID and stable pending, complete and failed states with bounded polling or notifications.","tradeoff":"Clients need consistent status and clear retry affordances."},{"when":"The user needs a final confirmation before proceeding","use":"Wait within a clear deadline and present pending or recoverable failure when the result is not yet known.","tradeoff":"The interaction can be slower, but uncertainty stays explicit."}]
 checks: ["Leave and reopen the screen while the job is pending and verify consistent status.","Test repeated clicks, long-running jobs and an actionable failed state."]

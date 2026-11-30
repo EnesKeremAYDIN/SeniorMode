@@ -49,7 +49,7 @@ Use a disposable environment without sensitive files or globally installed copie
 
 ### Read the results
 
-- Skill mode records successful commands that return recognizable skill or record content. MCP mode distinguishes search results and standards listed from the full records, standards, and workflows opened. Failed calls and other MCP servers do not count. Other access paths can be invisible to the trace.
+- Skill mode records successful commands that return recognizable skill or record content. MCP mode distinguishes compact search candidates and standards listed from the full records, standards, and workflows opened. Search results include canonical applicability and trade-off metadata plus a heuristic match score; the score is not a confidence probability. Failed calls and other MCP servers do not count. Other access paths can be invisible to the trace.
 - Agent-reported test activity is distinct from the independent implementation checks. Discovery is scored from the answer and traces. For each rubric item and reviewer dimension, use 0 for absent or incorrect, 1 for partial and 2 for supported by evidence. Cite the relevant answer or code.
 - Compare matched completed pairs and keep incomplete runs visible. Review decision quality, reuse, unnecessary complexity, regression safety and plain-language explanation. The runner reports token and elapsed-time deltas where observed and leaves human scores blank.
 - Use a source checkout to run the fixture and grader tests. [Benchmark sources](https://github.com/EnesKeremAYDIN/SeniorMode/tree/v1.0.0/benchmarks)

@@ -3,6 +3,7 @@ id: "embedded-database-choice"
 title: "SQLite or a database server"
 category: "data"
 summary: "Choose local embedded storage or a server according to writer coordination and deployment requirements."
+discoveryDecision: 0
 aliases: ["sqlite vs postgres","embedded database","local storage","single writer","database server","SQLite mı PostgreSQL mi","yerel gömülü veritabanı","uzak birden çok yazıcı"]
 decisions: [{"when":"A process owns a local file with modest write concurrency","use":"Use an embedded database and document file ownership, backups and transaction boundaries.","tradeoff":"Write contention and cross-host access still require care."},{"when":"Independent hosts routinely write shared state","use":"Use a database server with controlled access, concurrency and restore procedures.","tradeoff":"Deployment and operational complexity increase."}]
 checks: ["Exercise realistic concurrency and recovery on the intended filesystem.","Restore a representative backup and verify read/write access and migrations."]

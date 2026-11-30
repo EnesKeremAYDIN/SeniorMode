@@ -3,6 +3,7 @@ id: "transactional-outbox"
 title: "Transactional outbox and reliable delivery"
 category: "architecture"
 summary: "Publish domain changes without a race between a database transaction and a separate message broker."
+discoveryDecision: 0
 aliases: ["transactional outbox","dual write","database event publishing","outbox pattern","cdc","veritabanı işlemi sonrası olay bildirimi","işlem kaydedildi mesaj gönderilemedi","işlemsel outbox","missing order delivery notification","event lost after order save","sipariş kaydedildi bildirim gitmedi","commit succeeded event not emitted"]
 decisions: [{"when":"The primary database supports local transactions","use":"Store the domain change and an outbox row together; relay with a stable event ID.","tradeoff":"Delivery is typically at least once and cleanup needs retention limits."},{"when":"Consumer state and event already share a transactional log","use":"Use the existing transaction or observed change stream with documented replay offsets.","tradeoff":"The log's ordering and recovery guarantees become part of the design."}]
 checks: ["Crash between commit, publish and relay acknowledgement and assert eventual delivery.","Retry relay processing and verify a consumer applies the stable event ID once."]

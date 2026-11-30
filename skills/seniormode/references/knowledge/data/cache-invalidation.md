@@ -3,6 +3,7 @@ id: "cache-invalidation"
 title: "Cache invalidation and freshness budgets"
 category: "data"
 summary: "Define when derived cached data is safe to serve and how mutations become visible."
+discoveryDecision: 0
 aliases: ["cache invalidation","cache aside","ttl","stale reads","write through","önbellek geçersiz kılma","veri değişince önbelleği yenile","eski veriyi önbellekten okuma"]
 decisions: [{"when":"Data is low-risk and bounded staleness suffices","use":"Use cache-aside with an explicit TTL and a scoped key.","tradeoff":"TTL-based cleanup leaves an intentional stale window."},{"when":"A write must be immediately visible to its author","use":"Read the source for that path or use versioned cache keys after commit.","tradeoff":"Stronger freshness costs more source reads and lifecycle complexity."}]
 checks: ["Simulate overlapping read, write and refresh with a delayed reader.","Verify staleness bounds, fallback on cache failure and tenant separation."]

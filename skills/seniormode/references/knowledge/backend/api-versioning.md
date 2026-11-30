@@ -3,6 +3,7 @@ id: "api-versioning"
 title: "Evolving public API contracts"
 category: "backend"
 summary: "Preserve real client expectations as response schemas, validation and semantics evolve."
+discoveryDecision: 0
 aliases: ["api versioning","backward compatibility","deprecation","api evolution","versioned endpoint","API sürümleme","eski istemci uyumluluğu","API alanını kullanımdan kaldırma"]
 decisions: [{"when":"The change can be additive under current semantics","use":"Use a compatible optional field and verify service behavior with existing clients.","tradeoff":"Old fields need maintenance until deprecation criteria are met."},{"when":"Semantics must change incompatibly","use":"Publish an explicit version or new endpoint, migration guide and observed usage timeline.","tradeoff":"Running versions in parallel increases maintenance and verification."}]
 checks: ["Use prior published clients to exercise the new API.","Test new capabilities and deprecation paths against the published compatibility contract."]

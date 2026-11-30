@@ -3,6 +3,7 @@ id: "cryptographic-randomness"
 title: "Random sources for tokens and product choices"
 category: "security"
 summary: "Select randomness according to whether predictability or bias creates a material requirement."
+discoveryDecision: 0
 aliases: ["csprng","secure token generation","random integers","entropy","unpredictable identifiers","öngörülemez şifre sıfırlama kodu","kriptografik rastgele sayı","gizli anahtar için entropi"]
 decisions: [{"when":"A secret must resist guessing or prediction","use":"Use the platform cryptographic RNG, scoped lifetime and secure storage or verification.","tradeoff":"Stronger randomness does not replace rate limiting and authorization."},{"when":"Randomness is for a reproducible test or nonsecurity simulation","use":"Use an explicit seeded test generator and an unbiased selection scheme where needed.","tradeoff":"Deterministic sequences should remain isolated from security decisions."}]
 checks: ["Check token generation uses the intended primitive and expiry rules.","Use deterministic fixtures for distribution-related logic without claiming tests prove unpredictability."]

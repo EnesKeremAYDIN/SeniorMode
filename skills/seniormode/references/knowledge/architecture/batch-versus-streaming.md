@@ -3,6 +3,7 @@ id: "batch-versus-streaming"
 title: "Batch processing versus streaming"
 category: "architecture"
 summary: "Match processing cadence to business freshness, event order and recovery needs."
+discoveryDecision: 0
 aliases: ["batch vs streaming","streaming architecture","event time","watermarks","late arrivals","toplu işleme","akış işleme","geç gelen olay verisi"]
 decisions: [{"when":"Hourly or daily freshness meets the product need","use":"Use repeatable batches with source checkpoints and a bounded backfill process.","tradeoff":"Results lag and larger reruns can temporarily increase load."},{"when":"Timely incremental output is a requirement","use":"Use event-time windows and explicit late-event, checkpoint and replay semantics.","tradeoff":"Streaming state, ordering and operational cost increase."}]
 checks: ["Replay late and duplicate events and verify aggregates remain consistent.","Compare end-to-end freshness and recovery cost under an interruption."]

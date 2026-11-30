@@ -13,7 +13,9 @@
       "sıralı listede arananı bulma",
       "sıralı dizide ilk eşleşme"
     ],
-    "path": "algorithms/binary-search.md"
+    "path": "algorithms/binary-search.md",
+    "appliesWhen": "The input is ordered and random access is cheap",
+    "keyTradeoff": "The index must retain a compatible ordering and comparison rule."
   },
   {
     "id": "bloom-filter",
@@ -30,7 +32,9 @@
       "kullanıcı adı müsait mi",
       "varlığı hızlı kontrol etme"
     ],
-    "path": "algorithms/bloom-filter.md"
+    "path": "algorithms/bloom-filter.md",
+    "appliesWhen": "Negatives dominate and the filter is current",
+    "keyTradeoff": "Memory and false-positive rate trade off, and rollout must handle freshness."
   },
   {
     "id": "count-min-sketch",
@@ -47,7 +51,9 @@
       "yaklaşık frekans",
       "yükselen başlıklara sayaç"
     ],
-    "path": "algorithms/count-min-sketch.md"
+    "path": "algorithms/count-min-sketch.md",
+    "appliesWhen": "There are many keys and estimates are acceptable",
+    "keyTradeoff": "Counts can overestimate and windowing consumes additional memory."
   },
   {
     "id": "knapsack-dp",
@@ -64,7 +70,9 @@
       "çantaya en değerli eşyaları sığdırma",
       "kapasiteye göre seçim"
     ],
-    "path": "algorithms/knapsack-dp.md"
+    "path": "algorithms/knapsack-dp.md",
+    "appliesWhen": "Capacity is a manageable discrete integer",
+    "keyTradeoff": "Runtime depends on numeric capacity, so changing units can change cost substantially."
   },
   {
     "id": "mutual-friend-ranking",
@@ -81,7 +89,9 @@
       "ortak arkadaş sayısı",
       "arkadaşın arkadaşları"
     ],
-    "path": "algorithms/mutual-friend-ranking.md"
+    "path": "algorithms/mutual-friend-ranking.md",
+    "appliesWhen": "The local graph fits a bounded traversal",
+    "keyTradeoff": "High-degree neighbors can make latency variable."
   },
   {
     "id": "sliding-window-distance",
@@ -98,7 +108,9 @@
       "kayan pencereyle hız",
       "koşu verisinde en hızlı bölüm"
     ],
-    "path": "algorithms/sliding-window-distance.md"
+    "path": "algorithms/sliding-window-distance.md",
+    "appliesWhen": "Cumulative distance is monotone and segments follow one path",
+    "keyTradeoff": "Noisy data and a chosen interpolation model determine real accuracy."
   },
   {
     "id": "topological-sort",
@@ -115,7 +127,9 @@
       "bağımlılık döngüsü",
       "işleri bağımlılıklarına göre sırala"
     ],
-    "path": "algorithms/topological-sort.md"
+    "path": "algorithms/topological-sort.md",
+    "appliesWhen": "A complete explicit dependency graph is available",
+    "keyTradeoff": "It needs adjacency storage and an extra policy to report a concrete cycle."
   },
   {
     "id": "trie-autocomplete",
@@ -132,7 +146,9 @@
       "harf ön eki",
       "otomatik tamamlayan arama kutusu"
     ],
-    "path": "algorithms/trie-autocomplete.md"
+    "path": "algorithms/trie-autocomplete.md",
+    "appliesWhen": "Prefix queries dominate and rankings refresh predictably",
+    "keyTradeoff": "Precomputation increases memory and refresh work."
   },
   {
     "id": "batch-versus-streaming",
@@ -149,7 +165,9 @@
       "akış işleme",
       "geç gelen olay verisi"
     ],
-    "path": "architecture/batch-versus-streaming.md"
+    "path": "architecture/batch-versus-streaming.md",
+    "appliesWhen": "Hourly or daily freshness meets the product need",
+    "keyTradeoff": "Results lag and larger reruns can temporarily increase load."
   },
   {
     "id": "consistent-hashing",
@@ -166,7 +184,9 @@
       "tutarlı karma",
       "yeniden bölümleme"
     ],
-    "path": "architecture/consistent-hashing.md"
+    "path": "architecture/consistent-hashing.md",
+    "appliesWhen": "The worker set changes frequently",
+    "keyTradeoff": "Rebalancing still needs migration and monitoring for skew."
   },
   {
     "id": "dependency-injection-seam",
@@ -183,7 +203,9 @@
       "iş mantığına saat geçme",
       "test edilebilir bağımlılık"
     ],
-    "path": "architecture/dependency-injection-seam.md"
+    "path": "architecture/dependency-injection-seam.md",
+    "appliesWhen": "A policy needs multiple environments or deterministic tests",
+    "keyTradeoff": "The boundary has to remain narrow as callers evolve."
   },
   {
     "id": "feed-fanout",
@@ -203,7 +225,9 @@
       "gönderileri önceden hazırla",
       "çok takipçili hesapların akışı"
     ],
-    "path": "architecture/feed-fanout.md"
+    "path": "architecture/feed-fanout.md",
+    "appliesWhen": "Followers are moderate and read latency dominates",
+    "keyTradeoff": "Write cost scales with follower count and feeds can lag."
   },
   {
     "id": "modular-monolith",
@@ -220,7 +244,9 @@
       "mikroservise bölmek",
       "bağımsız dağıtım sınırı"
     ],
-    "path": "architecture/modular-monolith.md"
+    "path": "architecture/modular-monolith.md",
+    "appliesWhen": "One team and shared transactional logic dominate",
+    "keyTradeoff": "Deployments remain shared and independent scaling is limited."
   },
   {
     "id": "module-boundaries",
@@ -240,7 +266,9 @@
       "two routes share eligibility rules",
       "iki rotada tekrarlanan uygunluk kuralı"
     ],
-    "path": "architecture/module-boundaries.md"
+    "path": "architecture/module-boundaries.md",
+    "appliesWhen": "The policy is reused or needs independent tests",
+    "keyTradeoff": "The boundary needs a small stable contract and useful tests."
   },
   {
     "id": "offline-sync-conflicts",
@@ -257,7 +285,9 @@
       "senkronizasyon çatışması",
       "silinen kaydın geri gelmesi"
     ],
-    "path": "architecture/offline-sync-conflicts.md"
+    "path": "architecture/offline-sync-conflicts.md",
+    "appliesWhen": "A server can own synchronization and conflicts are rare",
+    "keyTradeoff": "Clients need an outbox, cursor recovery and visible conflict state."
   },
   {
     "id": "transactional-outbox",
@@ -278,7 +308,9 @@
       "sipariş kaydedildi bildirim gitmedi",
       "commit succeeded event not emitted"
     ],
-    "path": "architecture/transactional-outbox.md"
+    "path": "architecture/transactional-outbox.md",
+    "appliesWhen": "The primary database supports local transactions",
+    "keyTradeoff": "Delivery is typically at least once and cleanup needs retention limits."
   },
   {
     "id": "api-versioning",
@@ -295,7 +327,9 @@
       "eski istemci uyumluluğu",
       "API alanını kullanımdan kaldırma"
     ],
-    "path": "backend/api-versioning.md"
+    "path": "backend/api-versioning.md",
+    "appliesWhen": "The change can be additive under current semantics",
+    "keyTradeoff": "Old fields need maintenance until deprecation criteria are met."
   },
   {
     "id": "cursor-pagination",
@@ -316,7 +350,9 @@
       "akışta öğeler iki kez görünüyor",
       "feed items show up twice"
     ],
-    "path": "backend/cursor-pagination.md"
+    "path": "backend/cursor-pagination.md",
+    "appliesWhen": "New rows arrive while a chronological walk continues",
+    "keyTradeoff": "Jump-to-page and arbitrary sort patterns become less direct."
   },
   {
     "id": "durable-job-scheduling",
@@ -333,7 +369,9 @@
       "yeniden başlatmada kaçan görev",
       "gecelik görev bir kez çalışsın"
     ],
-    "path": "backend/durable-job-scheduling.md"
+    "path": "backend/durable-job-scheduling.md",
+    "appliesWhen": "A missed run has a real business impact",
+    "keyTradeoff": "Persistent state and clock behavior need monitoring."
   },
   {
     "id": "idempotent-consumer",
@@ -350,7 +388,9 @@
       "tüketicide tekrarları önleme",
       "işlenmiş olay kimliği"
     ],
-    "path": "backend/idempotent-consumer.md"
+    "path": "backend/idempotent-consumer.md",
+    "appliesWhen": "The effect and deduplication record share a database",
+    "keyTradeoff": "Deduplication state grows and needs retention tied to replay policy."
   },
   {
     "id": "message-acknowledgment",
@@ -367,7 +407,9 @@
       "mesaj teslim onayı",
       "kuyrukta tekrar teslim"
     ],
-    "path": "backend/message-acknowledgment.md"
+    "path": "backend/message-acknowledgment.md",
+    "appliesWhen": "A durable update must survive disconnection",
+    "keyTradeoff": "State must be retained, and redelivery is a normal case."
   },
   {
     "id": "resumable-uploads",
@@ -385,7 +427,9 @@
       "parçalı dosya yükleme",
       "yüklemeyi baştan yapmak"
     ],
-    "path": "backend/resumable-uploads.md"
+    "path": "backend/resumable-uploads.md",
+    "appliesWhen": "Uploads are large or links are unreliable",
+    "keyTradeoff": "Sessions, expiry and cleanup require additional state."
   },
   {
     "id": "schema-validation",
@@ -402,7 +446,9 @@
       "mesaj alanları doğrulama",
       "eski yeni veri biçimi"
     ],
-    "path": "backend/schema-validation.md"
+    "path": "backend/schema-validation.md",
+    "appliesWhen": "The input contract is versioned and intentionally extensible",
+    "keyTradeoff": "Forward compatibility needs a consistent policy for unknown fields."
   },
   {
     "id": "short-url-identifiers",
@@ -419,7 +465,9 @@
       "URL kısaltma",
       "benzersiz bağlantı kimliği"
     ],
-    "path": "backend/short-url-identifiers.md"
+    "path": "backend/short-url-identifiers.md",
+    "appliesWhen": "Predictability is acceptable for public links",
+    "keyTradeoff": "Block allocation trades throughput for gaps and preserves some ordering information."
   },
   {
     "id": "atomic-file-replacement",
@@ -436,7 +484,9 @@
       "yarım yazılan ayar dosyası",
       "geçici dosya kullanarak güvenli kayıt"
     ],
-    "path": "concurrency/atomic-file-replacement.md"
+    "path": "concurrency/atomic-file-replacement.md",
+    "appliesWhen": "Readers need either the old or the new complete file",
+    "keyTradeoff": "Writer coordination and filesystem behavior still need evaluation."
   },
   {
     "id": "bounded-concurrency",
@@ -454,7 +504,9 @@
       "paralel işlerin sınırı",
       "geri basınç"
     ],
-    "path": "concurrency/bounded-concurrency.md"
+    "path": "concurrency/bounded-concurrency.md",
+    "appliesWhen": "The workload can be slowed or rejected upstream",
+    "keyTradeoff": "Burst latency increases or requests must be retried by clients."
   },
   {
     "id": "event-ordering",
@@ -471,7 +523,9 @@
       "eski olay yeni kaydı eziyor",
       "varlık bazında olay sırası"
     ],
-    "path": "concurrency/event-ordering.md"
+    "path": "concurrency/event-ordering.md",
+    "appliesWhen": "Each event replaces the full state relevant to the consumer",
+    "keyTradeoff": "Intermediate versions may be skipped, so each accepted snapshot must carry complete replacement state."
   },
   {
     "id": "lease-fencing",
@@ -488,7 +542,9 @@
       "süreli kilit ve sıra numarası",
       "eski sahip yazmaya devam ediyor"
     ],
-    "path": "concurrency/lease-fencing.md"
+    "path": "concurrency/lease-fencing.md",
+    "appliesWhen": "The shared state can validate monotonic ownership",
+    "keyTradeoff": "Every relevant writer needs to preserve the epoch check."
   },
   {
     "id": "operational-transformation",
@@ -505,7 +561,9 @@
       "aynı belgeye aynı anda yazma",
       "metin ekleme konumunu kaydırma"
     ],
-    "path": "concurrency/operational-transformation.md"
+    "path": "concurrency/operational-transformation.md",
+    "appliesWhen": "A central authority can sequence operations",
+    "keyTradeoff": "The algorithm and undo semantics are intricate across concurrent operations."
   },
   {
     "id": "optimistic-concurrency",
@@ -525,7 +583,9 @@
       "concurrent forms stale edits",
       "iki düzenleme ekranı birbirinin kaydını eziyor"
     ],
-    "path": "concurrency/optimistic-concurrency.md"
+    "path": "concurrency/optimistic-concurrency.md",
+    "appliesWhen": "Uncontended changes are common and clients can reconcile",
+    "keyTradeoff": "Conflicts are visible and require an intentional UX."
   },
   {
     "id": "payment-idempotency",
@@ -543,7 +603,9 @@
       "aynı tahsilatı tekrar deneme",
       "çift tahsilat"
     ],
-    "path": "concurrency/payment-idempotency.md"
+    "path": "concurrency/payment-idempotency.md",
+    "appliesWhen": "The provider supports a durable idempotency key",
+    "keyTradeoff": "The record needs retention rules and a recovery path for unknown outcomes."
   },
   {
     "id": "reservation-concurrency",
@@ -561,7 +623,9 @@
       "süreli yer tutma",
       "son odayı aynı anda ayırtıyor"
     ],
-    "path": "concurrency/reservation-concurrency.md"
+    "path": "concurrency/reservation-concurrency.md",
+    "appliesWhen": "Inventory has a row with a predictable owner",
+    "keyTradeoff": "Hot slots can serialize and the expiry worker must be idempotent."
   },
   {
     "id": "sharded-counter",
@@ -578,7 +642,9 @@
       "yoğun yazmada sayaç satırı kilitleniyor",
       "dağıtık sayaç toplamı"
     ],
-    "path": "concurrency/sharded-counter.md"
+    "path": "concurrency/sharded-counter.md",
+    "appliesWhen": "Bursty writes dominate and approximate freshness is acceptable",
+    "keyTradeoff": "Reads become cheaper but the displayed total is temporarily stale."
   },
   {
     "id": "cache-invalidation",
@@ -595,7 +661,9 @@
       "veri değişince önbelleği yenile",
       "eski veriyi önbellekten okuma"
     ],
-    "path": "data/cache-invalidation.md"
+    "path": "data/cache-invalidation.md",
+    "appliesWhen": "Data is low-risk and bounded staleness suffices",
+    "keyTradeoff": "TTL-based cleanup leaves an intentional stale window."
   },
   {
     "id": "composite-indexes",
@@ -612,7 +680,9 @@
       "sorgu planı",
       "filtre sırasına göre birleşik indeks"
     ],
-    "path": "data/composite-indexes.md"
+    "path": "data/composite-indexes.md",
+    "appliesWhen": "Equality filters and a bounded ordered read dominate",
+    "keyTradeoff": "Index maintenance adds write and storage cost."
   },
   {
     "id": "data-retention",
@@ -629,7 +699,9 @@
       "veri saklama süresi",
       "silinen verinin yedekten dönmesi"
     ],
-    "path": "data/data-retention.md"
+    "path": "data/data-retention.md",
+    "appliesWhen": "Operational copies must stop serving deleted records",
+    "keyTradeoff": "Propagation takes time and failures require a clear reconciliation path."
   },
   {
     "id": "decimal-money",
@@ -646,7 +718,9 @@
       "ondalık para hesaplama",
       "kuruş kaybı"
     ],
-    "path": "data/decimal-money.md"
+    "path": "data/decimal-money.md",
+    "appliesWhen": "Currency uses well-defined minor units and rates are separate",
+    "keyTradeoff": "Conversions and percentage calculations still need a rounding policy."
   },
   {
     "id": "embedded-database-choice",
@@ -663,7 +737,9 @@
       "yerel gömülü veritabanı",
       "uzak birden çok yazıcı"
     ],
-    "path": "data/embedded-database-choice.md"
+    "path": "data/embedded-database-choice.md",
+    "appliesWhen": "A process owns a local file with modest write concurrency",
+    "keyTradeoff": "Write contention and cross-host access still require care."
   },
   {
     "id": "index-freshness",
@@ -680,7 +756,9 @@
       "arama indeksini yeniden oluşturma",
       "silinen içerik aramada görünüyor"
     ],
-    "path": "data/index-freshness.md"
+    "path": "data/index-freshness.md",
+    "appliesWhen": "Low lag is acceptable and changes can be replayed",
+    "keyTradeoff": "Additional lag, monitoring and storage are expected."
   },
   {
     "id": "inverted-index",
@@ -697,7 +775,9 @@
       "e-postalarda kelime arama",
       "anahtar kelime belge eşleştirme"
     ],
-    "path": "data/inverted-index.md"
+    "path": "data/inverted-index.md",
+    "appliesWhen": "General term search needs ranking and tokenization",
+    "keyTradeoff": "Index size and update lag must be monitored."
   },
   {
     "id": "lru-cache",
@@ -713,7 +793,9 @@
       "en uzun süredir kullanılmayanı sil",
       "kapasite dolunca hangi kayıt silinir"
     ],
-    "path": "data/lru-cache.md"
+    "path": "data/lru-cache.md",
+    "appliesWhen": "Recent use predicts reuse and bounds are simple",
+    "keyTradeoff": "A one-time scan can still evict frequently used entries."
   },
   {
     "id": "object-storage-lifecycle",
@@ -730,7 +812,9 @@
       "dosya sürümlerinin süresi dolması",
       "silme işaretçisi"
     ],
-    "path": "data/object-storage-lifecycle.md"
+    "path": "data/object-storage-lifecycle.md",
+    "appliesWhen": "Normal recovery and cost control dominate",
+    "keyTradeoff": "Lifecycle changes are asynchronous and need monitoring."
   },
   {
     "id": "read-your-writes",
@@ -748,7 +832,9 @@
       "kendi yazdığını okuma",
       "profil güncellendi eski fotoğraf"
     ],
-    "path": "data/read-your-writes.md"
+    "path": "data/read-your-writes.md",
+    "appliesWhen": "A subset of reads needs guaranteed freshness",
+    "keyTradeoff": "Primary load or waiting time increases only for gated reads."
   },
   {
     "id": "transaction-isolation",
@@ -765,7 +851,9 @@
       "eşzamanlı işlemlerde veri kuralı",
       "seri hale getirilebilir işlem"
     ],
-    "path": "data/transaction-isolation.md"
+    "path": "data/transaction-isolation.md",
+    "appliesWhen": "A clear row or unique constraint represents the invariant",
+    "keyTradeoff": "Hot coordination rows can cause contention."
   },
   {
     "id": "zero-downtime-migrations",
@@ -785,7 +873,9 @@
       "old reader new database column",
       "eski sürüm çalışırken yeni sütuna geçiş"
     ],
-    "path": "data/zero-downtime-migrations.md"
+    "path": "data/zero-downtime-migrations.md",
+    "appliesWhen": "Persistent data must remain live across a mixed rollout",
+    "keyTradeoff": "Temporary complexity buys a reversible migration phase."
   },
   {
     "id": "accessibility-keyboard",
@@ -802,7 +892,9 @@
       "odak yönetimi",
       "pencere kapanınca odağı geri ver"
     ],
-    "path": "frontend/accessibility-keyboard.md"
+    "path": "frontend/accessibility-keyboard.md",
+    "appliesWhen": "Native HTML elements match the intended behavior",
+    "keyTradeoff": "Native defaults reduce complexity but design and browser behavior need testing."
   },
   {
     "id": "critical-rendering-path",
@@ -819,7 +911,9 @@
       "sayfa görünmeden önce yüklenen kaynaklar",
       "geç görüntülenen büyük görsel"
     ],
-    "path": "frontend/critical-rendering-path.md"
+    "path": "frontend/critical-rendering-path.md",
+    "appliesWhen": "A small above-the-fold artifact determines perceived load time",
+    "keyTradeoff": "Priority hints must remain selective and responsive to changes."
   },
   {
     "id": "form-validation-boundaries",
@@ -836,7 +930,9 @@
       "aynı kullanıcı adı form hatası",
       "sunucuda alan doğrulama"
     ],
-    "path": "frontend/form-validation-boundaries.md"
+    "path": "frontend/form-validation-boundaries.md",
+    "appliesWhen": "Input mistakes are local and cheaply detectable",
+    "keyTradeoff": "Client feedback is a convenience and must agree with server semantics."
   },
   {
     "id": "optimistic-ui",
@@ -853,7 +949,9 @@
       "başarısız ekleme ekrandan geri alınsın",
       "eski tıklama yeni durumu geri aldı"
     ],
-    "path": "frontend/optimistic-ui.md"
+    "path": "frontend/optimistic-ui.md",
+    "appliesWhen": "The action is reversible and succeeds most of the time",
+    "keyTradeoff": "Failure and later mutations need explicit recovery semantics."
   },
   {
     "id": "progressive-enhancement",
@@ -870,7 +968,9 @@
       "temel işlev önce çalışsın",
       "istemci kodu yüklenmeden işlem"
     ],
-    "path": "frontend/progressive-enhancement.md"
+    "path": "frontend/progressive-enhancement.md",
+    "appliesWhen": "A workflow can be expressed using native navigation or forms",
+    "keyTradeoff": "Some rich interactions need alternative, simpler flows."
   },
   {
     "id": "requests-race-cancellation",
@@ -887,7 +987,9 @@
       "önceki arama isteğini iptal et",
       "cevaplar ters sırada geliyor"
     ],
-    "path": "frontend/requests-race-cancellation.md"
+    "path": "frontend/requests-race-cancellation.md",
+    "appliesWhen": "A new request supersedes the previous display state",
+    "keyTradeoff": "The server may keep working after the browser cancels."
   },
   {
     "id": "responsive-table",
@@ -904,7 +1006,9 @@
       "tablo yatay kaydırma",
       "tablo başlıkları erişilebilirliği"
     ],
-    "path": "frontend/responsive-table.md"
+    "path": "frontend/responsive-table.md",
+    "appliesWhen": "Comparing columns is the main task",
+    "keyTradeoff": "A small viewport still limits simultaneous context."
   },
   {
     "id": "geo-privacy-minimization",
@@ -921,7 +1025,9 @@
       "hassas konum bilgisi saklama",
       "anonim konum yoğunluğu"
     ],
-    "path": "geospatial/geo-privacy-minimization.md"
+    "path": "geospatial/geo-privacy-minimization.md",
+    "appliesWhen": "Aggregate spatial patterns meet product requirements",
+    "keyTradeoff": "Precision decreases, and coarsening is not a proof of anonymity."
   },
   {
     "id": "geometry-coordinate-systems",
@@ -938,7 +1044,9 @@
       "koordinat sistemi",
       "kilometre cinsinden uzaklık"
     ],
-    "path": "geospatial/geometry-coordinate-systems.md"
+    "path": "geospatial/geometry-coordinate-systems.md",
+    "appliesWhen": "Data spans broad geographic regions",
+    "keyTradeoff": "Some operations are more expensive and projections still matter for display."
   },
   {
     "id": "road-traffic-estimation",
@@ -954,7 +1062,9 @@
       "trafik sıkışıklığını telefon konumlarından tahmin",
       "araç hızı GPS"
     ],
-    "path": "geospatial/road-traffic-estimation.md"
+    "path": "geospatial/road-traffic-estimation.md",
+    "appliesWhen": "Enough credible samples arrive for each segment",
+    "keyTradeoff": "Accuracy depends on coverage and careful control of correlated observations."
   },
   {
     "id": "route-preprocessing",
@@ -970,7 +1080,9 @@
       "yol grafiği kısayolları",
       "iki uçtan rota arama"
     ],
-    "path": "geospatial/route-preprocessing.md"
+    "path": "geospatial/route-preprocessing.md",
+    "appliesWhen": "The graph is small or changes continuously",
+    "keyTradeoff": "Query work grows, but updates stay cheap and semantics remain explicit."
   },
   {
     "id": "spatial-dispatch",
@@ -987,7 +1099,9 @@
       "altıgen hücre koordinatları",
       "coğrafi indeks"
     ],
-    "path": "geospatial/spatial-dispatch.md"
+    "path": "geospatial/spatial-dispatch.md",
+    "appliesWhen": "Regular grid cells fit update and lookup patterns",
+    "keyTradeoff": "Resolution trades index churn for candidate volume."
   },
   {
     "id": "dns-time-to-live",
@@ -1004,7 +1118,9 @@
       "eski IP adresi önbellekte",
       "alan adı geçişi"
     ],
-    "path": "networking/dns-time-to-live.md"
+    "path": "networking/dns-time-to-live.md",
+    "appliesWhen": "A migration can be planned and both origins can operate",
+    "keyTradeoff": "Operating two origins adds temporary cost and synchronization needs."
   },
   {
     "id": "http-conditional-cache",
@@ -1021,7 +1137,9 @@
       "ETag ile HTTP önbellek",
       "koşullu HTTP isteği"
     ],
-    "path": "networking/http-conditional-cache.md"
+    "path": "networking/http-conditional-cache.md",
+    "appliesWhen": "The response can be publicly shared",
+    "keyTradeoff": "Long freshness can delay changes unless versioned URLs or invalidation are available."
   },
   {
     "id": "live-stream-latency",
@@ -1038,7 +1156,9 @@
       "canlı yayın geriden geliyor",
       "HLS parça tamponu"
     ],
-    "path": "networking/live-stream-latency.md"
+    "path": "networking/live-stream-latency.md",
+    "appliesWhen": "Stability and broad device support dominate",
+    "keyTradeoff": "Viewers can sit several segments behind capture."
   },
   {
     "id": "rate-limiting",
@@ -1055,7 +1175,9 @@
       "dakika değişince çok istek",
       "jeton kovası"
     ],
-    "path": "networking/rate-limiting.md"
+    "path": "networking/rate-limiting.md",
+    "appliesWhen": "Bursts are acceptable within a defined budget",
+    "keyTradeoff": "Distributed state adds latency and loss of the store needs a defined fallback."
   },
   {
     "id": "response-compression",
@@ -1072,7 +1194,9 @@
       "Brotli Gzip",
       "sıkıştırılmış önbellek varyantı"
     ],
-    "path": "networking/response-compression.md"
+    "path": "networking/response-compression.md",
+    "appliesWhen": "Mostly static text is large enough to benefit",
+    "keyTradeoff": "Build storage or runtime CPU is traded for transfer size."
   },
   {
     "id": "sse-notifications",
@@ -1089,7 +1213,9 @@
       "işlem ilerlemesini canlı göster",
       "sunucu olay akışı"
     ],
-    "path": "networking/sse-notifications.md"
+    "path": "networking/sse-notifications.md",
+    "appliesWhen": "Delivery is primarily server-to-client",
+    "keyTradeoff": "Browser and proxy timeout behavior needs practical testing."
   },
   {
     "id": "websocket-presence",
@@ -1107,7 +1233,9 @@
       "WebSocket bağlantısı koptu",
       "çevrimiçi durum gecikmesi"
     ],
-    "path": "networking/websocket-presence.md"
+    "path": "networking/websocket-presence.md",
+    "appliesWhen": "Updates are frequent or bidirectional",
+    "keyTradeoff": "Long-lived connections require backpressure, routing and capacity planning."
   },
   {
     "id": "bounded-memory-streaming",
@@ -1124,7 +1252,9 @@
       "parça parça kayıt dönüştürme",
       "bellek sınırında veri akışı"
     ],
-    "path": "performance/bounded-memory-streaming.md"
+    "path": "performance/bounded-memory-streaming.md",
+    "appliesWhen": "The transform can preserve limited state per chunk",
+    "keyTradeoff": "Chunk boundaries, resource cleanup and late errors need targeted tests."
   },
   {
     "id": "cache-stampede",
@@ -1142,7 +1272,9 @@
       "indirimden önce önbelleği ısıt",
       "önbellek boşalınca yoğun veritabanı trafiği"
     ],
-    "path": "performance/cache-stampede.md"
+    "path": "performance/cache-stampede.md",
+    "appliesWhen": "A predictable event and safe public data",
+    "keyTradeoff": "Operational timing matters and the final update may require a second warmup."
   },
   {
     "id": "latency-profiling",
@@ -1159,7 +1291,9 @@
       "gecikmenin kaynağını ölç",
       "işlemci profili"
     ],
-    "path": "performance/latency-profiling.md"
+    "path": "performance/latency-profiling.md",
+    "appliesWhen": "A representative slow workload can be reproduced",
+    "keyTradeoff": "Profiles have overhead and need representative data."
   },
   {
     "id": "n-plus-one-queries",
@@ -1179,7 +1313,9 @@
       "database query inside row loop",
       "liste satırı başına ayrı sorgu"
     ],
-    "path": "performance/n-plus-one-queries.md"
+    "path": "performance/n-plus-one-queries.md",
+    "appliesWhen": "A page needs a bounded set of related rows",
+    "keyTradeoff": "Result shape and payload size require verification."
   },
   {
     "id": "queue-capacity-planning",
@@ -1196,7 +1332,9 @@
       "iş gelme hızı ve işçi kapasitesi",
       "kuyruk bekleme süresi"
     ],
-    "path": "performance/queue-capacity-planning.md"
+    "path": "performance/queue-capacity-planning.md",
+    "appliesWhen": "Demand spikes are short and completion can lag briefly",
+    "keyTradeoff": "Users may wait, and queue growth needs admission limits."
   },
   {
     "id": "virtual-waiting-room",
@@ -1213,7 +1351,9 @@
       "konser bileti trafik artışı",
       "sayfayı yenileyince sıra korunuyor"
     ],
-    "path": "performance/virtual-waiting-room.md"
+    "path": "performance/virtual-waiting-room.md",
+    "appliesWhen": "Temporary arrival rate greatly exceeds safe capacity",
+    "keyTradeoff": "Users wait and operational fairness rules must be clearly defined."
   },
   {
     "id": "consent-derived-preferences",
@@ -1230,7 +1370,9 @@
       "abonelikten çıkanlara kuyruktaki epostayı gönderme",
       "gönderim öncesi tercih kontrolü"
     ],
-    "path": "product/consent-derived-preferences.md"
+    "path": "product/consent-derived-preferences.md",
+    "appliesWhen": "A preference forbids a later external action",
+    "keyTradeoff": "Each delivery may require a fresh read or a versioned revocation path."
   },
   {
     "id": "eventual-consistency-feedback",
@@ -1247,7 +1389,9 @@
       "iş gecikince kullanıcıya geri bildirim",
       "gönderim işleniyor durumu"
     ],
-    "path": "product/eventual-consistency-feedback.md"
+    "path": "product/eventual-consistency-feedback.md",
+    "appliesWhen": "Completion is delayed but progress is observable",
+    "keyTradeoff": "Clients need consistent status and clear retry affordances."
   },
   {
     "id": "feature-flags",
@@ -1264,7 +1408,9 @@
       "gruplara aşamalı yayına alma",
       "özelliği hızlı kapatma"
     ],
-    "path": "product/feature-flags.md"
+    "path": "product/feature-flags.md",
+    "appliesWhen": "Behavior is safe to gate and effects are reversible",
+    "keyTradeoff": "Both branches need coverage while the flag exists."
   },
   {
     "id": "music-shuffle",
@@ -1285,7 +1431,9 @@
       "müzik uygulamasına karışık çalma",
       "add shuffle to music app"
     ],
-    "path": "product/music-shuffle.md"
+    "path": "product/music-shuffle.md",
+    "appliesWhen": "The product prioritizes perceived variety",
+    "keyTradeoff": "Constrained schedules sacrifice permutation uniformity."
   },
   {
     "id": "persistent-playback-queue",
@@ -1302,7 +1450,9 @@
       "karışık çalma sırasını saklama",
       "cihaz kapanınca aynı sıra"
     ],
-    "path": "product/persistent-playback-queue.md"
+    "path": "product/persistent-playback-queue.md",
+    "appliesWhen": "Users expect the current sequence to survive app restart",
+    "keyTradeoff": "Snapshot state adds storage and requires a versioned format."
   },
   {
     "id": "time-zone-scheduling",
@@ -1319,7 +1469,9 @@
       "yaz saati geçişi",
       "yerel saatle zamanlama"
     ],
-    "path": "product/time-zone-scheduling.md"
+    "path": "product/time-zone-scheduling.md",
+    "appliesWhen": "The event recurs at a local wall time",
+    "keyTradeoff": "Timezone rule updates can change future occurrences."
   },
   {
     "id": "circuit-breaker",
@@ -1336,7 +1488,9 @@
       "devre kesici",
       "servis toparlanınca deneme isteği"
     ],
-    "path": "reliability/circuit-breaker.md"
+    "path": "reliability/circuit-breaker.md",
+    "appliesWhen": "Repeated dependency failure can exhaust caller resources",
+    "keyTradeoff": "Tuning is nontrivial and the fallback must preserve the product contract."
   },
   {
     "id": "dead-letter-queues",
@@ -1353,7 +1507,9 @@
       "başarısız mesajı tekrar işleme",
       "zehirli mesaj"
     ],
-    "path": "reliability/dead-letter-queues.md"
+    "path": "reliability/dead-letter-queues.md",
+    "appliesWhen": "A single message can block progress or exhaust retries",
+    "keyTradeoff": "Operators need a retention window and an intentional redrive workflow."
   },
   {
     "id": "disaster-recovery",
@@ -1370,7 +1526,9 @@
       "kabul edilebilir veri kaybı",
       "kurtarma süresi hedefi"
     ],
-    "path": "reliability/disaster-recovery.md"
+    "path": "reliability/disaster-recovery.md",
+    "appliesWhen": "The acceptable recovery point is similar to backup cadence",
+    "keyTradeoff": "Snapshots leave a gap between backups."
   },
   {
     "id": "distributed-tracing",
@@ -1387,7 +1545,9 @@
       "isteğin servisler arasında izini sürme",
       "gecikme hangi serviste başladı"
     ],
-    "path": "reliability/distributed-tracing.md"
+    "path": "reliability/distributed-tracing.md",
+    "appliesWhen": "Work spans independently observed components",
+    "keyTradeoff": "Span collection and sampling add overhead and require retention controls."
   },
   {
     "id": "graceful-shutdown",
@@ -1404,7 +1564,9 @@
       "zarif durdurma",
       "dağıtım sırasında işi bırakma"
     ],
-    "path": "reliability/graceful-shutdown.md"
+    "path": "reliability/graceful-shutdown.md",
+    "appliesWhen": "The platform gives a timed shutdown grace period",
+    "keyTradeoff": "Long operations may still need checkpoints and idempotency."
   },
   {
     "id": "outbound-timeouts",
@@ -1421,7 +1583,9 @@
       "dış servis çağrısı iptali",
       "çağrılar son süreyi aşıyor"
     ],
-    "path": "reliability/outbound-timeouts.md"
+    "path": "reliability/outbound-timeouts.md",
+    "appliesWhen": "Calls are synchronous and the caller needs a response",
+    "keyTradeoff": "Aggressive deadlines may increase retries or visible failures."
   },
   {
     "id": "primary-failover",
@@ -1438,7 +1602,9 @@
       "iki ana sunucu aynı anda yazıyor",
       "oyun sunucusu devralma"
     ],
-    "path": "reliability/primary-failover.md"
+    "path": "reliability/primary-failover.md",
+    "appliesWhen": "Recovery time and confirmed-state loss are tightly bounded",
+    "keyTradeoff": "Stronger guarantees add coordination and latency."
   },
   {
     "id": "readiness-liveness",
@@ -1455,7 +1621,9 @@
       "veritabanı yokken yeniden başlatma döngüsü",
       "sağlık kontrolü"
     ],
-    "path": "reliability/readiness-liveness.md"
+    "path": "reliability/readiness-liveness.md",
+    "appliesWhen": "A long startup and recoverable readiness failures are normal",
+    "keyTradeoff": "Thresholds and dependency criteria must be observed under load."
   },
   {
     "id": "retry-backoff",
@@ -1473,7 +1641,9 @@
       "rastgele bekleme",
       "tekrar deneme bütçesi"
     ],
-    "path": "reliability/retry-backoff.md"
+    "path": "reliability/retry-backoff.md",
+    "appliesWhen": "The operation is safe to repeat within the request deadline",
+    "keyTradeoff": "Some transient failures will be surfaced when the budget runs out."
   },
   {
     "id": "rolling-deploy-compatibility",
@@ -1490,7 +1660,9 @@
       "kademeli dağıtım uyumluluğu",
       "sürüm geri alma"
     ],
-    "path": "reliability/rolling-deploy-compatibility.md"
+    "path": "reliability/rolling-deploy-compatibility.md",
+    "appliesWhen": "Multiple versions will run during deploy",
+    "keyTradeoff": "The compatibility phase needs measured completion and temporary extra code."
   },
   {
     "id": "slo-error-budget",
@@ -1507,7 +1679,9 @@
       "hata bütçesi",
       "kullanıcı hataları uyarısı"
     ],
-    "path": "reliability/slo-error-budget.md"
+    "path": "reliability/slo-error-budget.md",
+    "appliesWhen": "A user outcome has stable success and eligibility signals",
+    "keyTradeoff": "Eligibility and low-volume behavior require careful definitions."
   },
   {
     "id": "structured-logging",
@@ -1524,7 +1698,9 @@
       "istek kimliğiyle logları eşleştir",
       "günlüklerde hassas bilgi"
     ],
-    "path": "reliability/structured-logging.md"
+    "path": "reliability/structured-logging.md",
+    "appliesWhen": "Several components process one request or job",
+    "keyTradeoff": "High-cardinality values need a retention and indexing policy."
   },
   {
     "id": "authorization-object-scope",
@@ -1545,7 +1721,9 @@
       "invoice accessible from another workspace",
       "başka çalışma alanından fatura numarası"
     ],
-    "path": "security/authorization-object-scope.md"
+    "path": "security/authorization-object-scope.md",
+    "appliesWhen": "Permissions align to a simple owner or tenant",
+    "keyTradeoff": "Scopes must be applied to bulk, export and background paths too."
   },
   {
     "id": "content-security-policy",
@@ -1562,7 +1740,9 @@
       "tarayıcı betiklerini sınırla",
       "CSP rapor modu"
     ],
-    "path": "security/content-security-policy.md"
+    "path": "security/content-security-policy.md",
+    "appliesWhen": "An application can inventory and control most resources",
+    "keyTradeoff": "Changing libraries can require policy and test updates."
   },
   {
     "id": "cryptographic-randomness",
@@ -1579,7 +1759,9 @@
       "kriptografik rastgele sayı",
       "gizli anahtar için entropi"
     ],
-    "path": "security/cryptographic-randomness.md"
+    "path": "security/cryptographic-randomness.md",
+    "appliesWhen": "A secret must resist guessing or prediction",
+    "keyTradeoff": "Stronger randomness does not replace rate limiting and authorization."
   },
   {
     "id": "csrf-protection",
@@ -1596,7 +1778,9 @@
       "oturum çerezi ve CSRF belirteci",
       "farklı siteden gelen form isteği"
     ],
-    "path": "security/csrf-protection.md"
+    "path": "security/csrf-protection.md",
+    "appliesWhen": "Browser cookies authenticate state-changing requests",
+    "keyTradeoff": "Cross-site integrations and token refresh need deliberate support."
   },
   {
     "id": "mfa-recovery-and-factor-lifecycle",
@@ -1615,7 +1799,9 @@
       "yedek kodlar",
       "MFA kurtarma"
     ],
-    "path": "security/mfa-recovery-and-factor-lifecycle.md"
+    "path": "security/mfa-recovery-and-factor-lifecycle.md",
+    "appliesWhen": "A user may lose or replace an enrolled factor",
+    "keyTradeoff": "More lifecycle states need careful implementation, but avoid treating recovery as an informal password reset."
   },
   {
     "id": "parameterized-queries",
@@ -1632,7 +1818,9 @@
       "veritabanı girdisini güvenli bağla",
       "kullanıcıdan gelen sıralama alanı"
     ],
-    "path": "security/parameterized-queries.md"
+    "path": "security/parameterized-queries.md",
+    "appliesWhen": "User input maps to a comparison value",
+    "keyTradeoff": "The database API's parameter conventions must remain correct across queries."
   },
   {
     "id": "passkeys-and-phishing-resistant-authentication",
@@ -1649,7 +1837,9 @@
       "passkey ile giriş",
       "oltalamaya dayanıklı kimlik doğrulama"
     ],
-    "path": "security/passkeys-and-phishing-resistant-authentication.md"
+    "path": "security/passkeys-and-phishing-resistant-authentication.md",
+    "appliesWhen": "An account needs protection against credential phishing",
+    "keyTradeoff": "The browser and authenticator handle more of the protocol, but supported devices and recovery options need product planning."
   },
   {
     "id": "safe-file-ingest",
@@ -1666,7 +1856,9 @@
       "dosya işleme karantinası",
       "yükleme boyut sınırı"
     ],
-    "path": "security/safe-file-ingest.md"
+    "path": "security/safe-file-ingest.md",
+    "appliesWhen": "Only a narrow set of file types is required",
+    "keyTradeoff": "Validation and content transformation can add latency and cost."
   },
   {
     "id": "secret-lifecycle",
@@ -1683,7 +1875,9 @@
       "API anahtarı rotasyonu",
       "erişim anahtarını loglama"
     ],
-    "path": "security/secret-lifecycle.md"
+    "path": "security/secret-lifecycle.md",
+    "appliesWhen": "A managed workload can use short-lived identity",
+    "keyTradeoff": "Identity provider availability and refresh handling become important."
   },
   {
     "id": "step-up-authentication-and-session-assurance",
@@ -1700,7 +1894,9 @@
       "hassas işlemde yeniden doğrulama",
       "oturum güven seviyesi"
     ],
-    "path": "security/step-up-authentication-and-session-assurance.md"
+    "path": "security/step-up-authentication-and-session-assurance.md",
+    "appliesWhen": "A logged-in user starts a high-impact action",
+    "keyTradeoff": "Extra proof can interrupt a flow, so apply it to risk-sensitive actions and make the reason clear."
   },
   {
     "id": "totp-enrollment-and-verification",
@@ -1719,7 +1915,9 @@
       "authenticator kodu",
       "tek kullanımlık kod doğrulama"
     ],
-    "path": "security/totp-enrollment-and-verification.md"
+    "path": "security/totp-enrollment-and-verification.md",
+    "appliesWhen": "A product accepts manually entered codes from an authenticator app",
+    "keyTradeoff": "Clock tolerance improves usability but expands the period in which a stolen code may work; manual codes can be relayed by phishing."
   },
   {
     "id": "webhook-verification",
@@ -1736,7 +1934,9 @@
       "ham istek gövdesi",
       "bildirim tekrarını önleme"
     ],
-    "path": "security/webhook-verification.md"
+    "path": "security/webhook-verification.md",
+    "appliesWhen": "Provider signing supports timestamped signatures",
+    "keyTradeoff": "Clock drift and secret rotation must remain compatible."
   },
   {
     "id": "contract-testing",
@@ -1753,7 +1953,9 @@
       "eski istemci alanı kaldırılınca bozuluyor",
       "sağlayıcı uyumluluğu"
     ],
-    "path": "testing/contract-testing.md"
+    "path": "testing/contract-testing.md",
+    "appliesWhen": "Consumers and providers deploy independently",
+    "keyTradeoff": "Contracts need stale-consumer retirement and representative provider fixtures."
   },
   {
     "id": "deterministic-time-tests",
@@ -1770,7 +1972,9 @@
       "sahte saat",
       "uyuma olmadan son kullanma süresi testi"
     ],
-    "path": "testing/deterministic-time-tests.md"
+    "path": "testing/deterministic-time-tests.md",
+    "appliesWhen": "The decision can read time through a small seam",
+    "keyTradeoff": "The integration path still needs a check for the production time source."
   },
   {
     "id": "fault-injection-basics",
@@ -1787,7 +1991,9 @@
       "bağımlılık kesintisini canlandır",
       "işlem ortasında hata testi"
     ],
-    "path": "testing/fault-injection-basics.md"
+    "path": "testing/fault-injection-basics.md",
+    "appliesWhen": "A decision has identifiable side-effect boundaries",
+    "keyTradeoff": "Fixtures must represent durable state and actual retries."
   },
   {
     "id": "load-test-arrival-model",
@@ -1804,7 +2010,9 @@
       "yanıt yavaşlayınca test yükü düşüyor",
       "gerçekçi yük testi"
     ],
-    "path": "testing/load-test-arrival-model.md"
+    "path": "testing/load-test-arrival-model.md",
+    "appliesWhen": "Production demand arrives independently of server latency",
+    "keyTradeoff": "The generator needs its own headroom to maintain target arrival rate."
   },
   {
     "id": "property-based-testing",
@@ -1821,7 +2029,9 @@
       "rastgele girdilerle değişmezi doğrula",
       "en küçük başarısız örneği bul"
     ],
-    "path": "testing/property-based-testing.md"
+    "path": "testing/property-based-testing.md",
+    "appliesWhen": "Behavioral invariants or a reference oracle are available",
+    "keyTradeoff": "Developers must choose strong properties and constrain test budgets."
   },
   {
     "id": "snapshot-test-scope",
@@ -1838,7 +2048,9 @@
       "beklenen çıktı dosyası",
       "testte değişken zaman damgası"
     ],
-    "path": "testing/snapshot-test-scope.md"
+    "path": "testing/snapshot-test-scope.md",
+    "appliesWhen": "The serialized output is a meaningful, stable interface",
+    "keyTradeoff": "A format change requires updating and reviewing the stored output."
   },
   {
     "id": "test-double-boundaries",
@@ -1855,6 +2067,8 @@
       "mock yerine gerçek veritabanı testi",
       "sahte bağımlılık"
     ],
-    "path": "testing/test-double-boundaries.md"
+    "path": "testing/test-double-boundaries.md",
+    "appliesWhen": "An isolated policy has stable inputs and outputs",
+    "keyTradeoff": "A unit test will not prove real database or transport behavior."
   }
 ]

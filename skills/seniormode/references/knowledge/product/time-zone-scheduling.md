@@ -3,6 +3,7 @@ id: "time-zone-scheduling"
 title: "Scheduling across time zones and DST"
 category: "product"
 summary: "Decide whether a schedule follows a local clock or a fixed elapsed interval and define ambiguous times."
+discoveryDecision: 0
 aliases: ["daylight saving","recurring schedule","time zone","DST overlap","local wall time","saat dilimine göre tekrarlanan görev","yaz saati geçişi","yerel saatle zamanlama"]
 decisions: [{"when":"The event recurs at a local wall time","use":"Store local schedule, IANA zone and explicit gap or overlap rules, then compute each occurrence.","tradeoff":"Timezone rule updates can change future occurrences."},{"when":"The task runs at a fixed elapsed time or known instant","use":"Store and compare an instant and render it in the viewer's preferred zone.","tradeoff":"The displayed wall time may shift when timezone rules change."}]
 checks: ["Test spring gaps, fall overlaps and a zone with a non-hour offset.","Verify job retries cannot create two effects for one logical occurrence."]

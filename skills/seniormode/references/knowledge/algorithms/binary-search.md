@@ -3,6 +3,7 @@ id: "binary-search"
 title: "Binary search and boundary conditions"
 category: "algorithms"
 summary: "Find a position in ordered data while making the boundary and duplicate semantics explicit."
+discoveryDecision: 0
 aliases: ["binary search","sorted lookup","lower bound","ikili arama","binary search overflow","sıralı listede arananı bulma","sıralı dizide ilk eşleşme"]
 decisions: [{"when":"The input is ordered and random access is cheap","use":"Use a half-open lower-bound search with an explicit monotone predicate.","tradeoff":"The index must retain a compatible ordering and comparison rule."},{"when":"There are very few items or no stable ordering","use":"Measure a linear scan or build an index only when repeated searches justify it.","tradeoff":"A scan is simple but grows linearly with input size."}]
 checks: ["Test empty, singleton, equal timestamps and keys beyond both ends.","Compare search results with a linear oracle across randomized ordered inputs."]

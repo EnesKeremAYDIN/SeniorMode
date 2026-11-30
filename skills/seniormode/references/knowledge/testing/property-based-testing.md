@@ -3,6 +3,7 @@ id: "property-based-testing"
 title: "Property-based tests for invariants"
 category: "testing"
 summary: "Explore input combinations with reproducible generators and meaningful invariants."
+discoveryDecision: 0
 aliases: ["property based testing","fast check","generative testing","invariants","shrinking","özellik tabanlı test","rastgele girdilerle değişmezi doğrula","en küçük başarısız örneği bul"]
 decisions: [{"when":"Behavioral invariants or a reference oracle are available","use":"Generate boundary-rich inputs, assert the properties and record reproducible failure seeds.","tradeoff":"Developers must choose strong properties and constrain test budgets."},{"when":"A narrow product rule has only a few meaningful cases","use":"Start with explicit examples including one failing case and a boundary.","tradeoff":"Examples are readable but explore fewer combinations."}]
 checks: ["Introduce a deliberately broken implementation and verify a property fails.","Replay one reported failure from its seed and preserve it as a regression case."]

@@ -3,6 +3,7 @@ id: "durable-job-scheduling"
 title: "Durable scheduled work and missed runs"
 category: "backend"
 summary: "Define scheduling, catch-up and duplicate execution for work that must survive process restarts."
+discoveryDecision: 0
 aliases: ["persistent cron","durable jobs","scheduled tasks","missed run","worker lease","kalıcı zamanlanmış iş","yeniden başlatmada kaçan görev","gecelik görev bir kez çalışsın"]
 decisions: [{"when":"A missed run has a real business impact","use":"Use a durable scheduler and unique occurrence ID, then lease or claim work atomically.","tradeoff":"Persistent state and clock behavior need monitoring."},{"when":"Work is periodic, cheap and allowed to skip","use":"Use an existing scheduler with an explicit non-overlap and skip policy.","tradeoff":"Downtime leaves gaps that are acceptable only under the stated contract."}]
 checks: ["Restart just before and after the scheduled time and verify the catch-up rule.","Run two workers against the same eligible job and assert one durable effect."]

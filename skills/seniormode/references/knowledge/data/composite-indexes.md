@@ -3,6 +3,7 @@ id: "composite-indexes"
 title: "Composite indexes for access patterns"
 category: "data"
 summary: "Design database indexes around actual filters, sorting, selectivity and write costs."
+discoveryDecision: 0
 aliases: ["composite index","multi column index","sql query plan","covering index","database performance","çok sütunlu indeks","sorgu planı","filtre sırasına göre birleşik indeks"]
 decisions: [{"when":"Equality filters and a bounded ordered read dominate","use":"Use a composite index aligned with equality keys and the ordered range, validating with plans.","tradeoff":"Index maintenance adds write and storage cost."},{"when":"Multiple independent query shapes have different cardinalities","use":"Choose indexes from measured workload and validate each representative plan.","tradeoff":"Specialization can make maintenance harder and redundant indexes should be removed."}]
 checks: ["Compare EXPLAIN estimates with realistic data and verify examined rows.","Measure write overhead and test ordering for equal sort values."]

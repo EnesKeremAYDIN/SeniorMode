@@ -238,7 +238,7 @@ node bin/seniormode.js show payment-idempotency
 
 | قورال | كىرگۈزۈش | نەتىجىدە |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | رەت تەرتىپى ماسلاشتۇرۇلغان |
+| `search_patterns` | `query`, `category?`, `limit?` | ماۋزۇ، قوللىنىش دائىرىسى، ئاساسىي مۇرەسسە ۋە ئالاقىدارلىقنىڭ تەخمىنىي نومۇرى |
 | `get_pattern` | `id` | خاتىرىلەش ، تاللاش ، تەكشۈرۈش ۋە مەنبە |
 | `compare_approaches` | `id` | قارار قائىدىسى ۋە سودا-سېتىق |
 | `get_checklist` | `id` | تەكشۈرۈش تىزىملىكى |

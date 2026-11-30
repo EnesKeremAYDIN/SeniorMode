@@ -238,7 +238,7 @@ node bin/seniormode.js show payment-idempotency
 
 | أداة | الإدخال | النتيجة |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | سجلات مطابقة مرتبة |
+| `search_patterns` | `query`, `category?`, `limit?` | العنوان، مجال التطبيق، المفاضلة الرئيسية ودرجة الصلة التقريبية |
 | `get_pattern` | `id` | السجل والخيارات والفحوصات والمصادر |
 | `compare_approaches` | `id` | قواعد القرار والمفاضلات |
 | `get_checklist` | `id` | قائمة التحقق |

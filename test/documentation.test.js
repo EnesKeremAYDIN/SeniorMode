@@ -87,6 +87,8 @@ test('all README pages include onboarding, examples, Directory and FAQ', () => {
     for (const name of ['search_patterns','get_pattern','compare_approaches','get_checklist','list_standards','get_standard','get_workflow']) {
       assert(install.includes('| `' + name + '` |'), locale + ' ' + name);
     }
+    assert(install.includes('| `search_patterns` | `query`, `category?`, `limit?` | '
+      + readmeSectionsByLocale[locale].tools[0] + ' |'), locale + ' localized MCP result description');
     for (const config of ['codex mcp add', 'claude mcp add', '.cursor/mcp.json', '.gemini/settings.json', 'https://opencode.ai/config.json']) {
       assert(install.includes(config), locale + ' ' + config);
     }

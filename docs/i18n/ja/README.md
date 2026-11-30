@@ -200,7 +200,7 @@ CLI の絶対パスと `mcp` 引数を指定して、エージェントから No
 
 | ツール | 入力 | 結果 |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | 関連する記録の一覧 |
+| `search_patterns` | `query`, `category?`, `limit?` | タイトル、適用条件、主なトレードオフ、参考関連度スコア |
 | `get_pattern` | `id` | 記録、選択肢、確認方法、出典 |
 | `compare_approaches` | `id` | 判断条件とトレードオフ |
 | `get_checklist` | `id` | 確認項目 |

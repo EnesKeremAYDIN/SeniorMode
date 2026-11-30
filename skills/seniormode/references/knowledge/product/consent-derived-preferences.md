@@ -3,6 +3,7 @@ id: "consent-derived-preferences"
 title: "Preference updates and deferred changes"
 category: "product"
 summary: "Apply user preference changes with understandable scope and durable enforcement across asynchronous consumers."
+discoveryDecision: 0
 aliases: ["preference setting","notification toggle","preference consistency","unsubscribe","opt out","bildirim tercihini kapatma","abonelikten çıkanlara kuyruktaki epostayı gönderme","gönderim öncesi tercih kontrolü"]
 decisions: [{"when":"A preference forbids a later external action","use":"Persist an authoritative version, acknowledge the save and recheck at dispatch.","tradeoff":"Each delivery may require a fresh read or a versioned revocation path."},{"when":"A preference only changes low-risk local presentation","use":"Use local state with eventual synchronization and a documented conflict rule.","tradeoff":"Devices may briefly show different views."}]
 checks: ["Revoke consent after enqueue and before dispatch authorization, and verify the provider receives no send request.","Race revocation against an in-flight handoff and verify the reported outcome follows the documented boundary.","Race cross-device updates and verify the final saved value is visible."]

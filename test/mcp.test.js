@@ -28,12 +28,25 @@ test('MCP stdio exposes all seven read-only tools and opens canonical guidance o
     ['compare_approaches', 'get_checklist', 'get_pattern', 'get_standard', 'get_workflow', 'list_standards', 'search_patterns']);
   assert(tools.every(tool => tool.annotations?.readOnlyHint && !tool.annotations.destructiveHint));
   assert(tools.every(tool => tool.outputSchema?.type === 'object'));
+  const searchTool = tools.find(tool => tool.name === 'search_patterns');
+  for (const field of ['appliesWhen', 'keyTradeoff', 'relevanceScore']) {
+    assert(searchTool.outputSchema.properties.patterns.items.properties[field], `search_patterns.${field}`);
+  }
+  assert.match(searchTool.description, /heuristic relevance score.*not a confidence probability/i);
   for (const name of ['list_standards', 'get_standard', 'get_workflow']) {
     assert.equal(tools.find(tool => tool.name === name).inputSchema.additionalProperties, false, name);
   }
 
   const lookup = await client.callTool({ name: 'search_patterns', arguments: { query: 'stable cursor pagination', limit: 1 } });
   assert.equal(lookup.structuredContent.patterns[0].id, 'cursor-pagination');
+  const concise = await client.callTool({ name: 'search_patterns', arguments: { query: 'artist aware shuffle', limit: 1 } });
+  const candidate = concise.structuredContent.patterns[0];
+  assert.equal(candidate.id, 'music-shuffle');
+  assert.equal(candidate.appliesWhen, 'The product prioritizes perceived variety');
+  assert.match(candidate.keyTradeoff, /permutation uniformity/);
+  assert.equal(candidate.relevanceScore, 100);
+  assert(!concise.content[0].text.includes('## Failure modes'));
+  assert(!Object.hasOwn(candidate, 'body'));
   const natural = await client.callTool({ name: 'search_patterns', arguments: {
     query: 'ödeme yanıtı kayboldu tekrar deneyince iki kere ücret çekiliyor', category: 'concurrency', limit: 1,
   } });
@@ -45,6 +58,9 @@ test('MCP stdio exposes all seven read-only tools and opens canonical guidance o
   const id = 'music-shuffle';
   const record = (await client.callTool({ name: 'get_pattern', arguments: { id } })).structuredContent;
   assert.equal(record.id, id);
+  assert.equal(record.appliesWhen, candidate.appliesWhen);
+  assert.equal(record.keyTradeoff, candidate.keyTradeoff);
+  assert(record.body.includes('## Failure modes'));
   const comparison = await client.callTool({ name: 'compare_approaches', arguments: { id } });
   assert.deepEqual(comparison.structuredContent.decisions, record.decisions);
   const checklist = await client.callTool({ name: 'get_checklist', arguments: { id } });

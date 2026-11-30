@@ -3,6 +3,7 @@ id: "count-min-sketch"
 title: "Count-Min Sketch for approximate frequency"
 category: "algorithms"
 summary: "Estimate high-volume event counts within bounded memory while preserving ranking semantics."
+discoveryDecision: 0
 aliases: ["count min sketch","heavy hitters","trending hashtags","yaklaşık sayaç","top k","popüler etiket sayımı","yaklaşık frekans","yükselen başlıklara sayaç"]
 decisions: [{"when":"There are many keys and estimates are acceptable","use":"Use independently seeded rows and the minimum tracked count with a bounded candidate list.","tradeoff":"Counts can overestimate and windowing consumes additional memory."},{"when":"Accurate billable or regulatory counts are required","use":"Use exact counters in a durable store or compute exact aggregates from the event log.","tradeoff":"Storage and processing grow with cardinality."}]
 checks: ["Compare estimates with exact counts, including colliding rare keys.","Test whether a sudden burst is visible after the window advances."]

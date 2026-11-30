@@ -3,6 +3,7 @@ id: "resumable-uploads"
 title: "Resumable uploads and content integrity"
 category: "backend"
 summary: "Choose an upload protocol that preserves completeness across retry, interruption and finalization."
+discoveryDecision: 0
 aliases: ["resumable upload","chunk upload","multipart upload","checksums","interrupted upload","dosya yükleme yarıda kesilince","kaldığı yerden dosya yükleme","parçalı dosya yükleme","yüklemeyi baştan yapmak"]
 decisions: [{"when":"Uploads are large or links are unreliable","use":"Use an existing resumable protocol with server-defined offsets and checksums, then finalize atomically.","tradeoff":"Sessions, expiry and cleanup require additional state."},{"when":"Files are small and the connection is predictable","use":"Use a bounded single upload with request limits and a whole-file integrity check.","tradeoff":"A network interruption restarts that small request."}]
 checks: ["Re-send a chunk and resume at a server-reported offset.","Reject mismatches and never expose a partially assembled file as complete."]

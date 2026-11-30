@@ -3,6 +3,7 @@ id: "responsive-table"
 title: "Responsive tables and usable data views"
 category: "frontend"
 summary: "Preserve relationships in dense tabular data while keeping narrow layouts navigable."
+discoveryDecision: 0
 aliases: ["responsive table","mobile data table","column visibility","accessible grid","table overflow","mobilde geniş tablo","tablo yatay kaydırma","tablo başlıkları erişilebilirliği"]
 decisions: [{"when":"Comparing columns is the main task","use":"Keep semantic table markup with labeled horizontal scrolling and sticky headers where appropriate.","tradeoff":"A small viewport still limits simultaneous context."},{"when":"Reviewing one record is the main mobile task","use":"Offer a compact detail view with clear labels and a route back to the table.","tradeoff":"Maintaining two layouts requires shared data and behavior."}]
 checks: ["Test ties between headers and cells with a screen reader.","Verify all required information is reachable at narrow width and high zoom."]

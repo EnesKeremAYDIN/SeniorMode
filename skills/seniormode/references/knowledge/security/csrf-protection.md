@@ -3,6 +3,7 @@ id: "csrf-protection"
 title: "CSRF protection for browser sessions"
 category: "security"
 summary: "Protect browser-authenticated state mutations against requests initiated by another origin."
+discoveryDecision: 0
 aliases: ["csrf","same site cookies","anti csrf token","cross site request forgery","origin validation","siteler arası istek sahteciliğine karşı koruma","oturum çerezi ve CSRF belirteci","farklı siteden gelen form isteği"]
 decisions: [{"when":"Browser cookies authenticate state-changing requests","use":"Use framework CSRF protection or session-bound tokens, with safe HTTP methods and suitable cookie attributes.","tradeoff":"Cross-site integrations and token refresh need deliberate support."},{"when":"Authorization uses a non-ambient credential controlled by the client","use":"Verify that cookies or other ambient credentials cannot silently authenticate the same endpoint.","tradeoff":"CORS configuration and client storage risks still need separate review."}]
 checks: ["Verify normal and expired-token submissions from the app work as expected.","Assert a request from an untrusted origin without valid proof cannot change state."]

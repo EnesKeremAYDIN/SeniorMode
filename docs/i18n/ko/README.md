@@ -202,7 +202,7 @@ CLI에 대한 절대 경로 및 `mcp` 인수를 사용하여 Node를 실행하�
 
 | 도구 | 입력 | 결과 |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | 순위 매칭 기록 |
+| `search_patterns` | `query`, `category?`, `limit?` | 제목, 적용 조건, 주요 절충점 및 휴리스틱 관련성 점수 |
 | `get_pattern` | `id` | 기록, 옵션, 확인 및 출처 |
 | `compare_approaches` | `id` | 결정 규칙과 장단점 |
 | `get_checklist` | `id` | 검증 체크리스트 |

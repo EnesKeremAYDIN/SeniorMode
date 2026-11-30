@@ -3,6 +3,7 @@ id: "slo-error-budget"
 title: "Service-level objectives and burn alerts"
 category: "reliability"
 summary: "Define an observable reliability target from user outcomes and alert on meaningful consumption."
+discoveryDecision: 0
 aliases: ["slo","error budget","sli","burn rate","availability target","hizmet seviyesi hedefi","hata bütçesi","kullanıcı hataları uyarısı"]
 decisions: [{"when":"A user outcome has stable success and eligibility signals","use":"Define a request-based SLI with an explicit window and alert on fast and sustained error-budget burn.","tradeoff":"Eligibility and low-volume behavior require careful definitions."},{"when":"A normal interaction cannot be measured from server logs","use":"Add representative synthetic or client instrumentation and compare its coverage.","tradeoff":"Synthetic paths may miss browser, geography and account-specific conditions."}]
 checks: ["Replay a known outage and verify alerts and eligible-event counts.","Confirm benign maintenance and a real user-visible failure have the intended accounting."]

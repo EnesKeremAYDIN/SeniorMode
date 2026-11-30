@@ -3,6 +3,7 @@ id: "circuit-breaker"
 title: "Circuit breakers for dependency failure"
 category: "reliability"
 summary: "Constrain repeated attempts to a dependency whose health is below the service's tolerance."
+discoveryDecision: 0
 aliases: ["circuit breaker","half open probe","dependency failure","fail fast","fallback","bağımlılık hata verince istekleri durdur","devre kesici","servis toparlanınca deneme isteği"]
 decisions: [{"when":"Repeated dependency failure can exhaust caller resources","use":"Use per-operation breaker state with thresholds, timeouts and bounded half-open probes.","tradeoff":"Tuning is nontrivial and the fallback must preserve the product contract."},{"when":"Failures are rare or a bounded timeout is sufficient","use":"Prefer explicit deadlines and a small retry budget, observing recovery first.","tradeoff":"Fewer moving parts but callers still experience individual failures."}]
 checks: ["Simulate failing and recovered dependencies and verify controlled half-open traffic.","Verify a breaker for one dependency leaves independent paths available."]

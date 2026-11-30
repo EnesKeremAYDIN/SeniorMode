@@ -200,7 +200,7 @@ Starte Node über deinen Agenten mit dem absoluten CLI-Pfad und dem Argument `mc
 
 | Werkzeug | Eingabe | Ergebnis |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Passende Einträge nach Relevanz |
+| `search_patterns` | `query`, `category?`, `limit?` | Titel, Anwendbarkeit, zentrale Abwägung und heuristischer Relevanzwert |
 | `get_pattern` | `id` | Eintrag, Optionen, Prüfungen und Quellen |
 | `compare_approaches` | `id` | Entscheidungsregeln und Abwägungen |
 | `get_checklist` | `id` | Prüfliste |

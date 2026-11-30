@@ -3,6 +3,7 @@ id: "atomic-file-replacement"
 title: "Atomic file replacement and recovery"
 category: "concurrency"
 summary: "Publish complete local files while accounting for concurrency, durability and platform semantics."
+discoveryDecision: 0
 aliases: ["atomic rename","atomic file write","temp file fsync","crash safe configuration","replace file","dosyayı atomik değiştirme","yarım yazılan ayar dosyası","geçici dosya kullanarak güvenli kayıt"]
 decisions: [{"when":"Readers need either the old or the new complete file","use":"Write and validate a temp file in the same directory, then rename with documented durability settings.","tradeoff":"Writer coordination and filesystem behavior still need evaluation."},{"when":"Several writers merge state or transactional history is required","use":"Use a database or a durable versioned journal with an explicit commit boundary.","tradeoff":"A heavier dependency brings recovery and concurrency capabilities."}]
 checks: ["Interrupt before and after replacement and confirm readers see a complete supported version.","Race writers and test permission, disk-space and same-volume assumptions."]

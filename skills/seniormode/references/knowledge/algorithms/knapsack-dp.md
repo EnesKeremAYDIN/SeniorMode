@@ -3,6 +3,7 @@ id: "knapsack-dp"
 title: "Knapsack and capacity-bounded optimization"
 category: "algorithms"
 summary: "Select indivisible items under a capacity constraint when simple greedy ordering is insufficient."
+discoveryDecision: 0
 aliases: ["knapsack","dynamic programming","capacity selection","dinamik programlama","bagaj problemi","ağırlık sınırı","çantaya en değerli eşyaları sığdırma","kapasiteye göre seçim"]
 decisions: [{"when":"Capacity is a manageable discrete integer","use":"Use descending-capacity 0/1 dynamic programming and keep reconstruction data if needed.","tradeoff":"Runtime depends on numeric capacity, so changing units can change cost substantially."},{"when":"Capacity is large or the constraints are richer","use":"Consider a solver, meet-in-the-middle for small item sets, or a documented approximation.","tradeoff":"More dependencies or approximate optimality require explicit need."}]
 checks: ["Compare with exhaustive enumeration for small test sets.","Cover zero capacity, an item heavier than capacity and reconstruction ties."]

@@ -3,6 +3,7 @@ id: "reservation-concurrency"
 title: "Concurrent reservations and expiring holds"
 category: "concurrency"
 summary: "Preserve one owner for a scarce time slot while payment or confirmation is asynchronous."
+discoveryDecision: 0
 aliases: ["double booking","pessimistic locking","inventory hold","çifte rezervasyon","room reservation","son odayı aynı anda ayırtma","aynı yer için iki rezervasyon","süreli yer tutma","son odayı aynı anda ayırtıyor"]
 decisions: [{"when":"Inventory has a row with a predictable owner","use":"Use a short transaction with a row lock or a guarded state transition, then persist a lease expiry.","tradeoff":"Hot slots can serialize and the expiry worker must be idempotent."},{"when":"The resource is naturally identified by a unique key","use":"Use a unique constraint and an atomic claim with a bounded retry policy.","tradeoff":"Losers must receive an explicit conflict, and leased claims still need expiry."}]
 checks: ["Race two independent connections and assert at most one active claim.","Deliver a confirmation after expiration and verify it cannot revive a released slot."]

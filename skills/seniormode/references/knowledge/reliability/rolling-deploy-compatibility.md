@@ -3,6 +3,7 @@ id: "rolling-deploy-compatibility"
 title: "Mixed-version deployment compatibility"
 category: "reliability"
 summary: "Plan deploys and rollbacks for a period when old and new code read and write the same data."
+discoveryDecision: 0
 aliases: ["rolling deployment","version skew","backward compatible rollout","rollback compatibility","mixed versions","eski yeni sürümler birlikte çalışsın","kademeli dağıtım uyumluluğu","sürüm geri alma"]
 decisions: [{"when":"Multiple versions will run during deploy","use":"Use expand, migrate and contract with tolerant readers and version-checked writers.","tradeoff":"The compatibility phase needs measured completion and temporary extra code."},{"when":"A genuinely isolated replacement is possible","use":"Deploy into versioned storage, quiesce writers and switch readers at a verified boundary.","tradeoff":"The cutover can introduce downtime or state synchronization cost."}]
 checks: ["Run old and new writer-reader combinations against representative old and new data.","Practice rollback across every boundary where the change is advertised as reversible."]

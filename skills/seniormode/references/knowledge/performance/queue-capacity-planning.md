@@ -3,6 +3,7 @@ id: "queue-capacity-planning"
 title: "Queue capacity and latency budgeting"
 category: "performance"
 summary: "Size queue and worker capacity using arrival rate, service rate and an explicit latency objective."
+discoveryDecision: 0
 aliases: ["queue capacity","little law","service rate","queue lag","latency budget","kuyruk kapasitesi hesaplama","iş gelme hızı ve işçi kapasitesi","kuyruk bekleme süresi"]
 decisions: [{"when":"Demand spikes are short and completion can lag briefly","use":"Use a bounded queue and measure time-to-drain against expected bursts.","tradeoff":"Users may wait, and queue growth needs admission limits."},{"when":"Demand stays above safe service capacity","use":"Scale the measured bottleneck or reject/defer work within explicit service policies.","tradeoff":"Scaling the wrong stage leaves the bottleneck in place."}]
 checks: ["Measure arrival, completion and age under a representative burst.","Verify predictable degradation and bounded storage during sustained overload."]

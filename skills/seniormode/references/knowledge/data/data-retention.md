@@ -3,6 +3,7 @@ id: "data-retention"
 title: "End-to-end data retention and deletion"
 category: "data"
 summary: "Define where an entity's data lives and how authorized deletion propagates to derived copies."
+discoveryDecision: 0
 aliases: ["data retention","personal data deletion","tombstone","data lifecycle","backup deletion","kayıt silme bütün kopyalara uygulansın","veri saklama süresi","silinen verinin yedekten dönmesi"]
 decisions: [{"when":"Operational copies must stop serving deleted records","use":"Record the deletion durably, apply it to projections and verify acknowledgements or convergence.","tradeoff":"Propagation takes time and failures require a clear reconciliation path."},{"when":"Backup copies rotate under an approved retention policy","use":"Scope access, age out snapshots and replay applicable deletions after restoration.","tradeoff":"Recovery remains possible only within documented retention bounds."}]
 checks: ["Trace a seeded record through each store and confirm authorized deletion propagates.","Restore a backup and verify previously deleted records do not reappear in production views."]

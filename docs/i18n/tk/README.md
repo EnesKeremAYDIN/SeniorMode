@@ -202,7 +202,7 @@ Nx-i CLI we `mcp` argumentine mutlak ýol bilen işletmek üçin agentiňizi saz
 
 | Gural | Giriş | Netije |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Reýtingdäki gabat gelýän ýazgylar |
+| `search_patterns` | `query`, `category?`, `limit?` | Başlyk, ulanylyş ýagdaýy, esasy ylalaşyk we çaklama esasly degişlilik baly |
 | `get_pattern` | `id` | Recordazga alyň, opsiýalar, barlaglar we çeşmeler |
 | `compare_approaches` | `id` | Karar düzgünleri we söwda şertnamalary |
 | `get_checklist` | `id` | Barlag sanawy |

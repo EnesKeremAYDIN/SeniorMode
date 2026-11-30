@@ -202,7 +202,7 @@ Agentinizi CLI və `mcp` arqumentinə mütləq yol ilə Node-u işə salmaq üç
 
 | Alət | Giriş | Nəticə |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Reytinqdə uyğun gələn rekordlar |
+| `search_patterns` | `query`, `category?`, `limit?` | Başlıq, tətbiq sahəsi, əsas güzəşt və təxmini uyğunluq balı |
 | `get_pattern` | `id` | Qeyd, seçimlər, çeklər və mənbələr |
 | `compare_approaches` | `id` | Qərar vermə qaydaları və mübadilələr |
 | `get_checklist` | `id` | Doğrulama yoxlama siyahısı |

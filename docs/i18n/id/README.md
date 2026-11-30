@@ -202,7 +202,7 @@ Konfigurasikan agen Anda untuk menjalankan Node dengan jalur absolut ke argumen 
 
 | Alat | Masukan | Hasil |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Catatan yang cocok diberi peringkat |
+| `search_patterns` | `query`, `category?`, `limit?` | Judul, kapan berlaku, trade-off utama, dan skor relevansi heuristik |
 | `get_pattern` | `id` | Rekam, opsi, pemeriksaan dan sumber |
 | `compare_approaches` | `id` | Aturan pengambilan keputusan dan trade-off |
 | `get_checklist` | `id` | Daftar periksa verifikasi |

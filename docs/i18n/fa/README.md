@@ -238,7 +238,7 @@ node bin/seniormode.js show payment-idempotency
 
 | ابزار | ورودی | نتیجه |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | رکوردهای مطابق رتبه بندی شده |
+| `search_patterns` | `query`, `category?`, `limit?` | عنوان، زمان کاربرد، بده‌بستان اصلی و امتیاز تقریبی ارتباط |
 | `get_pattern` | `id` | ضبط، گزینه ها، بررسی ها و منابع |
 | `compare_approaches` | `id` | قوانین تصمیم گیری و مبادلات |
 | `get_checklist` | `id` | چک لیست تایید |

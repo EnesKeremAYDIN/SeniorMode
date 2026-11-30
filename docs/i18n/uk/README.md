@@ -202,7 +202,7 @@ node bin/seniormode.js show payment-idempotency
 
 | Інструмент | Введення | Результат |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Рейтинг відповідних записів |
+| `search_patterns` | `query`, `category?`, `limit?` | Назва, умови застосування, основний компроміс і евристична оцінка релевантності |
 | `get_pattern` | `id` | Запис, варіанти, перевірки та джерела |
 | `compare_approaches` | `id` | Правила прийняття рішень і компроміси |
 | `get_checklist` | `id` | Контрольний список перевірки |

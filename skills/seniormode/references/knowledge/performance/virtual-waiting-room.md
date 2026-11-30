@@ -3,6 +3,7 @@ id: "virtual-waiting-room"
 title: "Virtual waiting rooms for traffic spikes"
 category: "performance"
 summary: "Meter entry to a scarce service while making fairness and failure behavior explicit."
+discoveryDecision: 0
 aliases: ["virtual waiting room","admission control","ticket queue","sanal bekleme odası","flash crowd","bilet satışında sanal bekleme odası","konser bileti trafik artışı","sayfayı yenileyince sıra korunuyor"]
 decisions: [{"when":"Temporary arrival rate greatly exceeds safe capacity","use":"Use a server-managed queue, scoped queue token and measured admission budget.","tradeoff":"Users wait and operational fairness rules must be clearly defined."},{"when":"Demand is predictable and a queue would add friction","use":"Apply capacity controls or scheduled reservations with clear per-user limits.","tradeoff":"The approach depends on forecasts and can still require a fallback."}]
 checks: ["Load-test admission, refresh, reconnect and queue token reuse protections.","Check transparent handling of sold-out events and abandoned admissions."]

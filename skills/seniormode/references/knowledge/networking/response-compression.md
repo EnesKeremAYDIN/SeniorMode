@@ -3,6 +3,7 @@ id: "response-compression"
 title: "HTTP compression with explicit variants"
 category: "networking"
 summary: "Reduce response transfer size without overloading the server or mixing encoding variants in caches."
+discoveryDecision: 0
 aliases: ["gzip","brotli","content encoding","vary accept encoding","http compression","HTTP yanıtını sıkıştırma","Brotli Gzip","sıkıştırılmış önbellek varyantı"]
 decisions: [{"when":"Mostly static text is large enough to benefit","use":"Precompress assets or use controlled gzip or Brotli with correct Vary behavior.","tradeoff":"Build storage or runtime CPU is traded for transfer size."},{"when":"Inputs mix already compressed media or sensitive reflected content","use":"Use selective compression and pick conservative rules at the response boundary.","tradeoff":"Some responses remain larger to avoid cost or unwanted leakage."}]
 checks: ["Verify headers, decoding and cache behavior for two supported encodings.","Measure compressed bytes and CPU under realistic payload sizes."]

@@ -3,6 +3,7 @@ id: "bounded-concurrency"
 title: "Bounded concurrency and backpressure"
 category: "concurrency"
 summary: "Bound in-flight work and queue growth when producers are faster than downstream resources."
+discoveryDecision: 0
 aliases: ["bounded concurrency","worker pool","backpressure","parallel uploads","concurrency limit","eşzamanlı işi sınırla","iş kuyruğu şişiyor","paralel işlerin sınırı","geri basınç"]
 decisions: [{"when":"The workload can be slowed or rejected upstream","use":"Bound both concurrently active tasks and waiting work, and propagate backpressure or explicit rejection.","tradeoff":"Burst latency increases or requests must be retried by clients."},{"when":"Work requires durable delayed processing","use":"Use a durable queue with concurrency limits and a separate admission policy.","tradeoff":"Operations need observable lag, storage limits and retry handling."}]
 checks: ["Send work faster than it completes and assert memory and queue growth remain bounded.","Verify cancelled and failed tasks release their capacity exactly once."]

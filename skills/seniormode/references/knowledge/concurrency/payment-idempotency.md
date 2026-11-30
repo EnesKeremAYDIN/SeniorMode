@@ -3,6 +3,7 @@ id: "payment-idempotency"
 title: "Idempotent payments and retry identity"
 category: "concurrency"
 summary: "Preserve one durable financial effect per payment intent despite timeouts, retries and concurrent submissions."
+discoveryDecision: 0
 aliases: ["idempotency key","double charge","duplicate payment","çift ödeme","payment retry","ödeme isteği zaman aşımı","iki kere para çekilmesi","aynı tahsilatı tekrar deneme","çift tahsilat"]
 decisions: [{"when":"The provider supports a durable idempotency key","use":"Reuse the same scoped intent key and persist outcomes under a unique constraint.","tradeoff":"The record needs retention rules and a recovery path for unknown outcomes."},{"when":"External outcome and local state can diverge","use":"Track pending states and reconcile provider confirmations via independently validated events.","tradeoff":"Operations must handle eventual confirmation and manual escalation for ambiguity."}]
 checks: ["Race identical requests and assert one processor effect through recorded counters.","Retry after a timeout and reject key reuse for a different payload or caller.","Simulate provider acceptance followed by a lost reply and key expiry, and verify reconciliation without a second charge."]

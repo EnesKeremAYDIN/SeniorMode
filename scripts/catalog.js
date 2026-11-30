@@ -49,7 +49,14 @@ const outputs = [
   ...recordDocuments,
   ...['LICENSE', 'LICENSE-CONTENT.md'].map(name => [join(skillRoot, name), readFileSync(join(repository, name), 'utf8')]),
 ];
-const index = records.map(({ id, title, category, summary, aliases, path }) => ({ id, title, category, summary, aliases, path }));
+const index = records.map(({ id, title, category, summary, aliases, path, decisions, discoveryDecision }) => {
+  const selected = decisions[discoveryDecision];
+  return {
+    id, title, category, summary, aliases, path,
+    appliesWhen: selected.when,
+    keyTradeoff: selected.tradeoff,
+  };
+});
 outputs.push([join(catalog, 'index.json'), JSON.stringify(index, null, 2) + '\n']);
 const check = process.argv[2] === '--check';
 if (!check && process.argv[2] !== '--write') throw new Error('Use --write or --check.');

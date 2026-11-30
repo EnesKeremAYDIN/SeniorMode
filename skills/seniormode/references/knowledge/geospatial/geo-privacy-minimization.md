@@ -3,6 +3,7 @@ id: "geo-privacy-minimization"
 title: "Location minimization and aggregation"
 category: "geospatial"
 summary: "Limit collection and precision according to the purpose of a location feature."
+discoveryDecision: 0
 aliases: ["location privacy","location retention","spatial aggregation","coordinate precision","location permissions","konum verisini azaltma","hassas konum bilgisi saklama","anonim konum yoğunluğu"]
 decisions: [{"when":"Aggregate spatial patterns meet product requirements","use":"Coarsen at collection or aggregation time, use retention bounds and avoid releasing sparse groups.","tradeoff":"Precision decreases, and coarsening is not a proof of anonymity."},{"when":"A specific user-facing action needs precise location briefly","use":"Use narrowly scoped consent and processing, minimize storage, and document deletion behavior.","tradeoff":"The feature must work or degrade gracefully when users decline."}]
 checks: ["Exercise accepted and declined location permissions and verify data collection scope.","Verify sensitive raw samples and sparse aggregates are not exported through public paths."]

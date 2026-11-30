@@ -3,6 +3,7 @@ id: "consistent-hashing"
 title: "Sharding and consistent hashing"
 category: "architecture"
 summary: "Assign keys to changing storage or worker sets while limiting unnecessary movement."
+discoveryDecision: 0
 aliases: ["consistent hashing","virtual nodes","hash ring","resharding","tutarlı hash dağıtımı","sunucu ekleyince kayıtları taşıma","tutarlı karma","yeniden bölümleme"]
 decisions: [{"when":"The worker set changes frequently","use":"Use a consistent hash ring or rendezvous hashing with agreed membership and controlled handoff.","tradeoff":"Rebalancing still needs migration and monitoring for skew."},{"when":"The partition count is stable and transparent routing is valuable","use":"Use fixed virtual partitions and an explicit assignment table.","tradeoff":"A coordinator maintains assignments, but moving one partition is predictable."}]
 checks: ["Measure moved-key fraction and imbalance after membership changes.","Check staged handoff and retries during a partition transfer."]

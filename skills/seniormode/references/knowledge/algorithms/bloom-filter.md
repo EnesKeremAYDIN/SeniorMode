@@ -3,6 +3,7 @@ id: "bloom-filter"
 title: "Bloom filters for negative lookups"
 category: "algorithms"
 summary: "Reduce expensive negative membership lookups without treating probabilistic positives as authoritative."
+discoveryDecision: 0
 aliases: ["bloom filter","probabilistic membership","false positive","bloom filtresi","username lookup","üyelik filtresi","kullanıcı adı müsait mi","varlığı hızlı kontrol etme"]
 decisions: [{"when":"Negatives dominate and the filter is current","use":"Use a sized Bloom filter before the authoritative store, and verify every positive there.","tradeoff":"Memory and false-positive rate trade off, and rollout must handle freshness."},{"when":"Deletions or strict lookup freshness dominate","use":"Use an exact index or a counting filter with reviewed deletion behavior.","tradeoff":"Exactness or delete support can increase storage and rebuild work."}]
 checks: ["Assert every inserted key passes before relying on negative responses.","Measure false positives under expected load and force a write during a filter rebuild.","For a counting filter, replay a deletion and exercise counter saturation with colliding keys."]
