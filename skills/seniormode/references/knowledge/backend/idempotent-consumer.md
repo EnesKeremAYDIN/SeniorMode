@@ -4,6 +4,8 @@ title: "Idempotent event consumers and inboxes"
 category: "backend"
 summary: "Apply broker messages in a recoverable way when multiple deliveries are possible."
 discoveryDecision: 0
+discoveryAppliesWhen: "The effect and deduplication record share a database."
+discoveryCaveat: "A transient in-memory seen set disappears on restart."
 aliases: ["consumer deduplication","processed event IDs","inbox pattern","duplicate event","idempotent consumer","aynı olay iki kez işlendi","tüketicide tekrarları önleme","işlenmiş olay kimliği"]
 decisions: [{"when":"The effect and deduplication record share a database","use":"Record the event ID and apply the effect in one transaction with a unique constraint.","tradeoff":"Deduplication state grows and needs retention tied to replay policy."},{"when":"The downstream system owns the effect","use":"Pass a stable idempotency key to the downstream API and reconcile ambiguous outcomes.","tradeoff":"The external provider's key lifetime and error semantics constrain recovery."}]
 checks: ["Kill a worker after committing the effect but before acknowledging the message.","Deliver one event to two workers and verify one durable effect.","Replay an old dead-letter delivery at the retention boundary and verify the declared behavior."]

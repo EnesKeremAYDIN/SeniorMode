@@ -4,6 +4,8 @@ title: "Content Security Policy for browser applications"
 category: "security"
 summary: "Roll out browser content restrictions that reflect real dependencies and expose blocked resource usage."
 discoveryDecision: 0
+discoveryAppliesWhen: "An application can inventory and control most resources."
+discoveryCaveat: "Overbroad source expressions weaken protection."
 aliases: ["csp","script policy","nonce","report only csp","browser defense in depth","içerik güvenliği politikası","tarayıcı betiklerini sınırla","CSP rapor modu"]
 decisions: [{"when":"An application can inventory and control most resources","use":"Use a narrowly scoped policy with nonces or hashes where appropriate and monitor report-only results before enforcement.","tradeoff":"Changing libraries can require policy and test updates."},{"when":"Legacy pages must be migrated gradually","use":"Deploy policy per route and prioritize removing dependencies that need broad permissions.","tradeoff":"Coverage differences need a documented rollout and monitoring plan."}]
 checks: ["Test primary workflows under the enforced response headers.","Confirm violations are observable and report handling avoids retaining sensitive URLs."]

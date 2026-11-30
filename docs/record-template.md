@@ -21,6 +21,8 @@ decisions:
     use: Describe an alternative with a different useful guarantee.
     tradeoff: Explain what the alternative makes harder or more expensive.
 discoveryDecision: 0
+discoveryAppliesWhen: "Use this when the condition applies."
+discoveryCaveat: "This approach fails when its key assumption is false."
 checks:
   - Describe an observable normal case.
   - Describe a test that reproduces the important failure.
@@ -30,7 +32,7 @@ sources:
 ---
 ```
 
-`discoveryDecision` is the zero-based index of the decision whose `when` and `tradeoff` best represent the record in a compact search result. Choose the most useful entry for discovery; the full record still contains every decision.
+`discoveryDecision` is the zero-based index of the decision whose `when` and `tradeoff` best represent the record in a compact search result. `discoveryAppliesWhen` is a separately authored, single-sentence summary of when the choice applies. `discoveryCaveat` is one sentence identifying the most important case that could invalidate or change the recommendation; ground it in the record's failure modes or limitations. Keep both lines concise. The complete decision and failure-mode details remain in the full record.
 
 Start the body with three level-two headers in order.
 

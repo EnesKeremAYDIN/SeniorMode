@@ -21,7 +21,7 @@ Contribute new or improved engineering records, category proposals, runnable exa
 3. Create or update the canonical Markdown using the [record template](../docs/record-template.md) and [schema](../schema/pattern.schema.json).
 4. Cite primary sources and verify that each source supports its associated technical claim.
 5. Explain the original scenario, failure trigger, conditions, trade-offs and implementation guidance.
-6. Add relevant edge cases, observable checks and aliases people might actually say. Set `discoveryDecision` to the zero-based decision index whose condition and trade-off best summarize the record in search results.
+6. Add relevant edge cases, observable checks and aliases people might actually say. Set `discoveryDecision` to the zero-based decision index whose condition and trade-off best summarize the record. Add concise, single-sentence `discoveryAppliesWhen` and `discoveryCaveat` fields grounded in that record; the latter should name its most important limiting case.
 7. Verify every related ID and link records that inform a distinct decision.
 8. Add a title and a short, plain-language problem for the record ID in every file under `scripts/directory-locales/`. The generator rejects missing, duplicate, and unknown IDs.
 9. Run `npm run catalog` and `npm run docs:generate`. Commit the generated files with the canonical record and its translations.

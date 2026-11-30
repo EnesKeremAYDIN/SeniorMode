@@ -4,6 +4,8 @@ title: "Distributed tracing and sampling"
 category: "reliability"
 summary: "Connect a slow or failed user interaction to its upstream and downstream work with affordable trace coverage."
 discoveryDecision: 0
+discoveryAppliesWhen: "Work spans independently observed components."
+discoveryCaveat: "Missing propagation breaks traces."
 aliases: ["distributed tracing","trace context","spans","open telemetry","sampling latency","dağıtık izleme","isteğin servisler arasında izini sürme","gecikme hangi serviste başladı"]
 decisions: [{"when":"Work spans independently observed components","use":"Propagate standard trace context and instrument defined boundaries with safe tags.","tradeoff":"Span collection and sampling add overhead and require retention controls."},{"when":"One local process is the only bottleneck","use":"Start with latency metrics and targeted profiling before adding cross-service tracing.","tradeoff":"Metrics show distribution but provide less detail for a single operation."}]
 checks: ["Trace a request across a queued job and ensure privacy-sensitive inputs are absent.","Induce a tail-latency problem and verify sampled traces can show the cause."]

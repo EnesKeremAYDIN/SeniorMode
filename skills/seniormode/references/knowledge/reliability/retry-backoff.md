@@ -4,6 +4,8 @@ title: "Retry budgets, backoff and jitter"
 category: "reliability"
 summary: "Recover transient failures within a deadline without multiplying downstream load."
 discoveryDecision: 0
+discoveryAppliesWhen: "The operation is safe to repeat within the request deadline."
+discoveryCaveat: "Nested retries multiply calls."
 aliases: ["retry backoff","retry storm","exponential jitter","transient errors","retry budget","artan aralıklarla tekrar deneme","yeniden deneme fırtınası","rastgele bekleme","tekrar deneme bütçesi"]
 decisions: [{"when":"The operation is safe to repeat within the request deadline","use":"Retry at one responsible layer with capped exponential backoff, jitter and an explicit attempt budget.","tradeoff":"Some transient failures will be surfaced when the budget runs out."},{"when":"A timeout may hide a completed non-idempotent side effect","use":"Use a stable operation key, check status, or surface a recoverable pending result.","tradeoff":"The workflow needs durable state and reconciliation."}]
 checks: ["Inject transient and permanent errors and count total downstream calls.","Verify backoff does not extend the caller's deadline and handles cancellation."]

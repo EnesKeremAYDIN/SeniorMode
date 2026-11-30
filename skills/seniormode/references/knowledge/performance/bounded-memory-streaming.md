@@ -4,6 +4,8 @@ title: "Streaming transforms with bounded memory"
 category: "performance"
 summary: "Transform large input incrementally while bounding buffers and preserving failure semantics."
 discoveryDecision: 0
+discoveryAppliesWhen: "The transform can preserve limited state per chunk."
+discoveryCaveat: "Collecting all chunks in an array defeats streaming."
 aliases: ["streaming parser","large file memory","incremental processing","stream backpressure","chunked parsing","belleğe almadan büyük dosya işleme","parça parça kayıt dönüştürme","bellek sınırında veri akışı"]
 decisions: [{"when":"The transform can preserve limited state per chunk","use":"Use a streaming parser and backpressure-aware pipeline with an atomic final output.","tradeoff":"Chunk boundaries, resource cleanup and late errors need targeted tests."},{"when":"The transform needs a global ordering or aggregation","use":"Use external sort, bounded partitioning or a database-backed intermediate result.","tradeoff":"I/O and temporary storage increase to keep memory bounded."}]
 checks: ["Process an input larger than available RAM and record memory peaks.","Inject a partial multibyte value, malformed record and output failure."]

@@ -202,7 +202,7 @@ node bin/seniormode.js show payment-idempotency
 
 | Công cụ | đầu vào | kết quả |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Tiêu đề, phạm vi áp dụng, đánh đổi chính và điểm liên quan ước tính |
+| `search_patterns` | `query`, `category?`, `limit?` | Tiêu đề, điều kiện áp dụng trong một câu, giới hạn quan trọng, đánh đổi và điểm liên quan ước tính |
 | `get_pattern` | `id` | Ghi lại, tùy chọn, kiểm tra và nguồn |
 | `compare_approaches` | `id` | Quy tắc quyết định và sự đánh đổi |
 | `get_checklist` | `id` | Danh sách kiểm tra xác minh |

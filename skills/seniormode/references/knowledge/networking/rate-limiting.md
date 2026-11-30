@@ -4,6 +4,8 @@ title: "Token-bucket rate limiting"
 category: "networking"
 summary: "Bound sustained requests and explicitly allow or reject bursts for a scoped resource."
 discoveryDecision: 0
+discoveryAppliesWhen: "Bursts are acceptable within a defined budget."
+discoveryCaveat: "Aligned fixed windows allow boundary bursts."
 aliases: ["token bucket","rate limiting","burst control","sms doğrulama","istek sınırlandırma","doğrulama kodu sınırı","dakika değişince çok istek","jeton kovası"]
 decisions: [{"when":"Bursts are acceptable within a defined budget","use":"Implement a token bucket with atomic state and an authoritative clock at the coordination boundary.","tradeoff":"Distributed state adds latency and loss of the store needs a defined fallback."},{"when":"A strict sliding count is required","use":"Use an exact sliding-window log or choose a counter approximation only if the contract allows estimation.","tradeoff":"Exact logs can consume per-request storage."}]
 checks: ["Consume a full idle burst across two replicas and verify elapsed-time refill without a window-boundary bonus.","Simulate the clock moving backward and verify each identity scope and the intended response when the limiter is unavailable."]

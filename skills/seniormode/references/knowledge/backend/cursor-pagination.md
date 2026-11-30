@@ -4,6 +4,8 @@ title: "Stable cursor pagination"
 category: "backend"
 summary: "Preserve deterministic traversal when rows arrive between paginated reads."
 discoveryDecision: 0
+discoveryAppliesWhen: "New rows arrive while a chronological walk continues."
+discoveryCaveat: "An offset shifts when rows arrive."
 aliases: ["cursor pagination","keyset pagination","offset pagination","akış sayfalama","infinite scroll duplicates","sonraki sayfada kayıt tekrarı","akışa yeni kayıt gelince sayfalama","imleç ile sayfalama","liste kaydırırken yeni kayıt","kayıtlar tekrarlanıyor","akışta öğeler iki kez görünüyor","feed items show up twice"]
 decisions: [{"when":"New rows arrive while a chronological walk continues","use":"Use a cursor with stable timestamp and unique tie-breaker, aligned composite index and explicit filter scope.","tradeoff":"Jump-to-page and arbitrary sort patterns become less direct."},{"when":"The collection is small, stable and random page jumps matter","use":"Use offset pagination with deterministic ordering and documented consistency.","tradeoff":"Deep offsets cost more and edits between reads can shift results."}]
 checks: ["Insert new rows after the first response and assert no duplicates on the next page.","Test identical timestamps, invalid cursors and changed filters."]

@@ -8,6 +8,7 @@ export const skillRoot = fileURLToPath(new URL('../skills/seniormode/', import.m
 export const knowledgeRoot = join(skillRoot, 'references', 'knowledge');
 const schema = JSON.parse(readFileSync(new URL('../schema/pattern.schema.json', import.meta.url), 'utf8'));
 const validator = new Ajv({ allErrors: true }).compile(schema);
+const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
 export const categories = Object.freeze([...schema.properties.category.enum]);
 const requiredSections = ['Scenario', 'Failure modes', 'Explain it simply'];
 const optionalSections = new Set([
@@ -55,6 +56,13 @@ export function parsePattern(raw, source = 'pattern') {
   }
   if (metadata.discoveryDecision >= metadata.decisions.length) {
     throw new Error(`${source}: discoveryDecision must identify an existing decision`);
+  }
+  for (const field of ['discoveryAppliesWhen', 'discoveryCaveat']) {
+    const value = metadata[field].trim();
+    const sentences = [...sentenceSegmenter.segment(value)].filter(part => part.segment.trim());
+    if (sentences.length !== 1 || !/[.!?]["')\]]*$/.test(value)) {
+      throw new Error(`${source}: ${field} must be one complete sentence`);
+    }
   }
   const body = markdown.trim().replace(generatedTitle, '').replace(generatedDetails, '');
   const headings = bodyHeadings(body);

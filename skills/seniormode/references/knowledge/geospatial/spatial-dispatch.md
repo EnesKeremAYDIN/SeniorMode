@@ -4,6 +4,8 @@ title: "Spatial indexes for driver dispatch"
 category: "geospatial"
 summary: "Narrow driver candidates spatially before evaluating travel time and availability."
 discoveryDecision: 0
+discoveryAppliesWhen: "Regular grid cells fit update and lookup patterns."
+discoveryCaveat: "A fixed cell ring can miss nearby vehicles at borders or in sparse areas."
 aliases: ["h3","geospatial index","driver matching","yakındaki araç","hexagonal cells","en yakın aracı eşleştir","altıgen hücre koordinatları","coğrafi indeks"]
 decisions: [{"when":"Regular grid cells fit update and lookup patterns","use":"Index live locations by cell and expand neighboring rings within a search budget.","tradeoff":"Resolution trades index churn for candidate volume."},{"when":"Accuracy depends on geographic predicates","use":"Use a geographic database index and radius query before route-time ranking.","tradeoff":"More precise geometry costs more and still needs fresh availability."}]
 checks: ["Compare candidates against a brute-force oracle near cell boundaries.","Cover stale pings, isolated regions and a river crossing."]

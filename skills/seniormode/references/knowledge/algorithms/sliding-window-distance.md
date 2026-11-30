@@ -4,6 +4,8 @@ title: "Sliding-window distance queries"
 category: "algorithms"
 summary: "Find best fixed-distance or fixed-threshold intervals using monotone boundaries and explicit interpolation."
 discoveryDecision: 0
+discoveryAppliesWhen: "Cumulative distance is monotone and segments follow one path."
+discoveryCaveat: "Treating samples as equally spaced introduces error."
 aliases: ["sliding window","fastest kilometer","gps analytics","kayan pencere","running segment","GPS örneklerinden en hızlı kilometre","kayan pencereyle hız","koşu verisinde en hızlı bölüm"]
 decisions: [{"when":"Cumulative distance is monotone and segments follow one path","use":"Use two pointers with deadline or distance constraints and interpolate elapsed time at boundaries.","tradeoff":"Noisy data and a chosen interpolation model determine real accuracy."},{"when":"Many ad hoc thresholds need repeated exact lookups","use":"Precompute prefix distance and timestamp arrays, then binary-search the boundary for each query.","tradeoff":"More indexing work can improve reuse but does not remove measurement uncertainty."}]
 checks: ["Compare against a brute-force reference on small clean tracks.","Verify duplicate distances, holes in sampling and sub-sample boundaries."]

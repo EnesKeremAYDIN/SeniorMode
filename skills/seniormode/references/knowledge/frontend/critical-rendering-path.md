@@ -4,6 +4,8 @@ title: "Rendering priority and loading strategy"
 category: "frontend"
 summary: "Prioritize the first useful content and delay resources that are unnecessary for the initial interaction."
 discoveryDecision: 0
+discoveryAppliesWhen: "A small above-the-fold artifact determines perceived load time."
+discoveryCaveat: "Lazy-loading the largest above-the-fold image can delay it."
 aliases: ["critical rendering path","lcp","render blocking","lazy loading","web performance","ilk ekran açılışı yavaş","sayfa görünmeden önce yüklenen kaynaklar","geç görüntülenen büyük görsel"]
 decisions: [{"when":"A small above-the-fold artifact determines perceived load time","use":"Prioritize critical content and measure navigations under realistic cache, CPU and network conditions.","tradeoff":"Priority hints must remain selective and responsive to changes."},{"when":"Large media is below the initial viewport","use":"Defer offscreen assets with known sizes and test scrolling and slow networks.","tradeoff":"Content arrives later and should not jump the layout."}]
 checks: ["Measure render timing and layout shifts before and after the change.","Verify the critical content is not deferred and remains usable without optional analytics."]

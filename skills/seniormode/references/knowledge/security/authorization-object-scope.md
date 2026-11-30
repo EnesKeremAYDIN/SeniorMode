@@ -4,6 +4,8 @@ title: "Object-level authorization and tenancy"
 category: "security"
 summary: "Enforce read and write permissions at the boundary for every object backed by user-controlled identifiers."
 discoveryDecision: 0
+discoveryAppliesWhen: "Permissions align to a simple owner or tenant."
+discoveryCaveat: "UI filtering does not enforce permission."
 aliases: ["access control","object authorization","tenant isolation","record ownership","permissions check","başka kiracıya ait faturayı görüyor","kurumlar arası kayıt erişimi","nesne bazlı yetki kontrolü","başka şirketin faturası","cross workspace invoice number","invoice accessible from another workspace","başka çalışma alanından fatura numarası"]
 decisions: [{"when":"Permissions align to a simple owner or tenant","use":"Scope lookups and mutations to the caller's allowed tenant and enforce role checks for actions.","tradeoff":"Scopes must be applied to bulk, export and background paths too."},{"when":"Objects have delegated membership or shared ACLs","use":"Centralize reusable policy evaluation with clear deny-by-default and membership freshness behavior.","tradeoff":"Policy caching and delegation expand the test matrix."}]
 checks: ["Verify a same-role user in another tenant receives no object on read or update.","Test missing membership, revoked sharing and bulk operation scoping."]

@@ -37,7 +37,7 @@ export const readmeSectionsByLocale = {
       "Result"
     ],
     "tools": [
-      "Title, applicability, key trade-off and heuristic relevance score",
+      "Title, one-sentence applicability, key limiting case, trade-off and heuristic relevance score",
       "Record, options, checks and sources",
       "Decision rules and trade-offs",
       "Verification checklist",
@@ -88,7 +88,7 @@ export const readmeSectionsByLocale = {
       "Sonuç"
     ],
     "tools": [
-      "Başlık, geçerlilik koşulu, temel ödünleşim ve yaklaşık alaka puanı",
+      "Başlık, tek cümlelik geçerlilik koşulu, kritik sınırlayıcı durum, ödünleşim ve yaklaşık alaka puanı",
       "Kayıt, seçenekler, testler ve kaynaklar",
       "Karar kuralları ve ödünleşimler",
       "Doğrulama listesi",
@@ -139,7 +139,7 @@ export const readmeSectionsByLocale = {
       "Ergebnis"
     ],
     "tools": [
-      "Titel, Anwendbarkeit, zentrale Abwägung und heuristischer Relevanzwert",
+      "Titel, ein Satz zur Anwendbarkeit, entscheidender Grenzfall, Abwägung und heuristischer Relevanzwert",
       "Eintrag, Optionen, Prüfungen und Quellen",
       "Entscheidungsregeln und Abwägungen",
       "Prüfliste",
@@ -190,7 +190,7 @@ export const readmeSectionsByLocale = {
       "Resultado"
     ],
     "tools": [
-      "Título, aplicabilidad, principal contrapartida y puntuación heurística de relevancia",
+      "Título, aplicabilidad en una frase, caso límite clave, contrapartida y puntuación heurística de relevancia",
       "Registro, opciones, comprobaciones y fuentes",
       "Reglas y ventajas e inconvenientes",
       "Lista de comprobación",
@@ -241,7 +241,7 @@ export const readmeSectionsByLocale = {
       "Résultat"
     ],
     "tools": [
-      "Titre, applicabilité, compromis principal et score indicatif de pertinence",
+      "Titre, applicabilité en une phrase, limite décisive, compromis et score indicatif de pertinence",
       "Fiche, options, vérifications et sources",
       "Règles et compromis",
       "Liste de vérification",
@@ -292,7 +292,7 @@ export const readmeSectionsByLocale = {
       "結果"
     ],
     "tools": [
-      "タイトル、適用条件、主なトレードオフ、参考関連度スコア",
+      "タイトル、適用条件を示す一文、重要な制約条件、主なトレードオフ、参考関連度スコア",
       "記録、選択肢、確認方法、出典",
       "判断条件とトレードオフ",
       "確認項目",
@@ -343,7 +343,7 @@ export const readmeSectionsByLocale = {
       "Resultado"
     ],
     "tools": [
-      "Título, aplicabilidade, principal contrapartida e pontuação indicativa de relevância",
+      "Título, aplicabilidade em uma frase, principal caso limitante, contrapartida e pontuação indicativa de relevância",
       "Registro, opções, verificações e fontes",
       "Regras de decisão e contrapartidas",
       "Lista de verificações",
@@ -394,7 +394,7 @@ export const readmeSectionsByLocale = {
       "结果"
     ],
     "tools": [
-      "标题、适用场景、主要取舍和启发式相关度评分",
+      "标题、一句话说明适用条件、关键限制情形、主要取舍和启发式相关度评分",
       "记录、方案、验证与来源",
       "决策规则与取舍",
       "验证清单",

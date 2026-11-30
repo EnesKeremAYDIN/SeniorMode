@@ -9,6 +9,13 @@ test('loads the entire source corpus and preserves its structured contract', () 
   assert(records.length >= 100);
   assert.deepEqual([...new Set(records.map(r => r.category))].sort(), [...categories].sort());
   assert(records.every(r => r.sources.length > 0 && r.decisions.length >= 2 && r.checks.length >= 2));
+  const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
+  for (const record of records) {
+    for (const field of ['discoveryAppliesWhen', 'discoveryCaveat']) {
+      assert.equal([...sentenceSegmenter.segment(record[field])].length, 1, `${record.id} ${field}`);
+      assert.match(record[field], /[.!?]$/u, `${record.id} ${field} punctuation`);
+    }
+  }
   const sample = records.find(r => r.id === 'music-shuffle');
   assert.match(formatPattern(sample), /Fisher–Yates/);
   assert.match(formatPattern(sample), /## Verification/);
@@ -42,7 +49,8 @@ test('metadata index links to the canonical records', () => {
     const record = parsePattern(readFileSync(file, 'utf8'));
     assert.equal(record.id, row.id);
     const selected = canonical.get(row.id).decisions[canonical.get(row.id).discoveryDecision];
-    assert.equal(row.appliesWhen, selected.when);
+    assert.equal(row.appliesWhen, canonical.get(row.id).discoveryAppliesWhen);
+    assert.equal(row.keyLimitation, canonical.get(row.id).discoveryCaveat);
     assert.equal(row.keyTradeoff, selected.tradeoff);
   }
 });
@@ -62,14 +70,28 @@ test('MCP discovery returns the selected canonical decision and a bounded heuris
   t.after(() => index.close());
   const result = index.searchForMcp('artist aware shuffle', { limit: 1 })[0];
   assert.equal(result.id, 'music-shuffle');
-  assert.equal(result.appliesWhen, 'The product prioritizes perceived variety');
+  assert.equal(result.appliesWhen, 'The product prioritizes perceived variety.');
+  assert.equal(result.keyLimitation, 'If one artist dominates the playlist, avoiding same-artist neighbors may be impossible.');
   assert.equal(result.keyTradeoff, 'Constrained schedules sacrifice permutation uniformity.');
   assert.equal(result.relevanceScore, 100);
   assert.deepEqual(Object.keys(index.search('artist aware shuffle', { limit: 1 })[0]),
     ['id', 'title', 'category', 'summary', 'path']);
   for (const row of index.searchForMcp('shuffle', { limit: 5 })) {
     assert(Number.isInteger(row.relevanceScore) && row.relevanceScore >= 0 && row.relevanceScore <= 100);
-    assert(row.appliesWhen && row.keyTradeoff);
+    assert(row.appliesWhen && row.keyLimitation && row.keyTradeoff);
   }
   assert.deepEqual(index.searchForMcp('unmatchablezzxy123'), []);
+});
+
+test('canonical search summaries reject multiple sentences', () => {
+  const path = new URL('../skills/seniormode/references/knowledge/product/music-shuffle.md', import.meta.url);
+  const raw = readFileSync(path, 'utf8');
+  assert.throws(() => parsePattern(raw.replace(
+    /^(discoveryAppliesWhen:) .*$/m,
+    '$1 "The behavior fits this case. A second sentence is too much."',
+  )), /discoveryAppliesWhen must be one complete sentence/);
+  assert.throws(() => parsePattern(raw.replace(
+    /^(discoveryCaveat:) .*$/m,
+    '$1 "The caveat is concise. This second sentence is not."',
+  )), /discoveryCaveat must be one complete sentence/);
 });

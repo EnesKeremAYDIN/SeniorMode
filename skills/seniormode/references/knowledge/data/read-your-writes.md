@@ -4,6 +4,8 @@ title: "Replica lag and read-your-writes"
 category: "data"
 summary: "Choose a read routing strategy that makes a user's own successful writes visible when required."
 discoveryDecision: 0
+discoveryAppliesWhen: "A subset of reads needs guaranteed freshness."
+discoveryCaveat: "A fixed time window is weaker than tracking a commit position when lag exceeds the estimate."
 aliases: ["replication lag","read your writes","replica stale read","veritabanı replikasyonu","profile photo","değişiklikten sonra eski kayıt görünüyor","replika gecikmesi","kendi yazdığını okuma","profil güncellendi eski fotoğraf"]
 decisions: [{"when":"A subset of reads needs guaranteed freshness","use":"Read from the primary or a replica known to have reached the write position.","tradeoff":"Primary load or waiting time increases only for gated reads."},{"when":"Stale reads are acceptable with a clear product contract","use":"Read replicas with a staleness budget and monitor lag, falling back when it exceeds policy.","tradeoff":"Users may briefly see an older value."}]
 checks: ["Pause replay and assert critical read-after-write returns the committed value.","Test cross-device reads, failover and fallback under extended lag."]

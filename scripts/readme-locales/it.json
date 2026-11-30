@@ -241,7 +241,7 @@
       "Risultato"
     ],
     "tools": [
-      "Titolo, ambito di applicazione, compromesso principale e punteggio euristico di pertinenza",
+      "Titolo, applicabilità in una frase, limite principale, compromesso e punteggio euristico di pertinenza",
       "Record, opzioni, controlli e fonti",
       "Regole decisionali e compromessi",
       "Lista di controllo per la verifica",

@@ -4,6 +4,8 @@ title: "Recovery objectives and restore verification"
 category: "reliability"
 summary: "Align backups and failover with stated recovery-point and recovery-time objectives."
 discoveryDecision: 0
+discoveryAppliesWhen: "The acceptable recovery point is similar to backup cadence."
+discoveryCaveat: "A backup success notification does not prove restorability."
 aliases: ["disaster recovery","rpo","rto","backup restore","restore drill","yedekten geri yükleme tatbikatı","kabul edilebilir veri kaybı","kurtarma süresi hedefi"]
 decisions: [{"when":"The acceptable recovery point is similar to backup cadence","use":"Use tested snapshots with a documented restore order and separate access controls.","tradeoff":"Snapshots leave a gap between backups."},{"when":"A narrow recovery point or short outage is required","use":"Add point-in-time recovery or managed standby and run regular failover drills.","tradeoff":"Storage, coordination and operational overhead grow."}]
 checks: ["Restore into isolation and check representative records and permission paths.","Measure elapsed time and lost acknowledged changes against the stated objectives."]

@@ -4,6 +4,8 @@ title: "Choosing test doubles and integration seams"
 category: "testing"
 summary: "Choose test doubles according to the behavior the test is intended to prove."
 discoveryDecision: 0
+discoveryAppliesWhen: "An isolated policy has stable inputs and outputs."
+discoveryCaveat: "Mocking internal call order makes safe refactors brittle."
 aliases: ["test doubles","fake vs mock","overmocking","integration test","test seam","test dublörü seçimi","mock yerine gerçek veritabanı testi","sahte bağımlılık"]
 decisions: [{"when":"An isolated policy has stable inputs and outputs","use":"Test it directly using a small fake or data fixture at an external boundary.","tradeoff":"A unit test will not prove real database or transport behavior."},{"when":"A transaction, protocol or consistency contract is part of the invariant","use":"Use an integration test with a representative dependency and assert observable outcomes.","tradeoff":"These tests are more expensive and need controlled setup and teardown."}]
 checks: ["Demonstrate a meaningful fault the chosen test would catch.","Confirm a refactor that preserves the public behavior leaves the test valid."]

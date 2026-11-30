@@ -4,6 +4,8 @@ title: "WebSocket presence and reconnect"
 category: "networking"
 summary: "Maintain low-latency presence updates with expiration, recovery and explicit scale limits."
 discoveryDecision: 0
+discoveryAppliesWhen: "Updates are frequent or bidirectional."
+discoveryCaveat: "A transport connection can become half-open."
 aliases: ["websocket","heartbeat","online status","typing indicator","çevrimiçi durum","metroya inince çevrimiçi görünmeye devam","mesaj yazıyor göstergesi","WebSocket bağlantısı koptu","çevrimiçi durum gecikmesi"]
 decisions: [{"when":"Updates are frequent or bidirectional","use":"Use WebSockets with heartbeat, lease expiration and reconnect snapshot or replay.","tradeoff":"Long-lived connections require backpressure, routing and capacity planning."},{"when":"Updates are infrequent or travel only server-to-client","use":"Use bounded polling or server-sent events with a fresh snapshot on reconnect.","tradeoff":"Polling increases round trips and SSE is a one-way channel."}]
 checks: ["Test abrupt link loss, reconnect and overlapping sessions.","Apply slow-client backpressure and assert connections do not accumulate unbounded data."]

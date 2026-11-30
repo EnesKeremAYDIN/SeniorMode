@@ -4,6 +4,8 @@ title: "Two-hop friend recommendations"
 category: "algorithms"
 summary: "Traverse a local friendship graph and rank eligible candidates by distinct shared neighbors."
 discoveryDecision: 0
+discoveryAppliesWhen: "The local graph fits a bounded traversal."
+discoveryCaveat: "Repeated edges can inflate counts, and high-degree nodes can dominate query time."
 aliases: ["breadth first search","bfs","friends of friends","mutual friends","ortak arkadaş","arkadaş önerisi","ortak arkadaş sayısı","arkadaşın arkadaşları"]
 decisions: [{"when":"The local graph fits a bounded traversal","use":"Expand first-hop neighbors and count distinct valid paths to second-hop candidates.","tradeoff":"High-degree neighbors can make latency variable."},{"when":"Hubs dominate or recommendations can be stale","use":"Use bounded sampling or periodically compute candidates with exposure filters.","tradeoff":"Sampling affects ranking and precomputation must honor current privacy exclusions."}]
 checks: ["Compare against an exact graph fixture with duplicates, blocks and existing friends.","Set a budget for a hub node and verify bounded behavior."]

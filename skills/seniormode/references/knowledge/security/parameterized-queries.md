@@ -4,6 +4,8 @@ title: "Parameterized database queries"
 category: "security"
 summary: "Preserve the separation between executable query structure and untrusted data."
 discoveryDecision: 0
+discoveryAppliesWhen: "User input maps to a comparison value."
+discoveryCaveat: "Escaping strings manually depends on SQL dialect and encoding."
 aliases: ["parameterized query","prepared statement","sql injection prevention","trusted identifiers","safe filtering","parametreli SQL sorgusu","veritabanı girdisini güvenli bağla","kullanıcıdan gelen sıralama alanı"]
 decisions: [{"when":"User input maps to a comparison value","use":"Use the driver or ORM's bound parameters and keep the SQL structure static.","tradeoff":"The database API's parameter conventions must remain correct across queries."},{"when":"Users legitimately choose a sort or field name","use":"Map a small allowed enum to trusted query fragments and parameterize values separately.","tradeoff":"New options require an explicit mapping and tests."}]
 checks: ["Assert special characters and unusual Unicode remain literal query values.","Test unknown sort names are rejected and least-privilege permissions cover the intended query."]

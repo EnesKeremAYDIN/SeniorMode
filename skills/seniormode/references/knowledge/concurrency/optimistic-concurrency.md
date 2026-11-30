@@ -4,6 +4,8 @@ title: "Optimistic concurrency and version checks"
 category: "concurrency"
 summary: "Detect conflicting edits using a version check and explicit conflict handling at the write boundary."
 discoveryDecision: 0
+discoveryAppliesWhen: "Uncontended changes are common and clients can reconcile."
+discoveryCaveat: "A check in application memory can race across replicas."
 aliases: ["optimistic locking","lost update","etag if match","version column","compare and swap","aynı kaydı iki kişi düzenliyor","sürüm numarasıyla çakışma kontrolü","kayıp güncelleme","editor saves overwrite each other","concurrent forms stale edits","iki düzenleme ekranı birbirinin kaydını eziyor"]
 decisions: [{"when":"Uncontended changes are common and clients can reconcile","use":"Use a version predicate or If-Match atomically and return conflict with current state.","tradeoff":"Conflicts are visible and require an intentional UX."},{"when":"Contentions are expected on an exact inventory transition","use":"Use a short transaction with a guarded update or lock and bounded retry.","tradeoff":"Coordination trades throughput for clear state ownership."}]
 checks: ["Interleave two edits and verify the second sees a conflict.","Verify the version changes only on successful updates and that stale deletion is handled."]

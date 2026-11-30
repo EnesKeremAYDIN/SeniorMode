@@ -4,6 +4,8 @@ title: "Timeline delivery and fan-out"
 category: "architecture"
 summary: "Balance write amplification, read latency and fan-out lag for a personalized feed."
 discoveryDecision: 0
+discoveryAppliesWhen: "Followers are moderate and read latency dominates."
+discoveryCaveat: "Large publishers can create queue backlogs and repeated inserts."
 aliases: ["fan out on write","fan out on read","activity feed","instagram akışı","timeline delivery","newsfeed fanout","celebrity followers","timeline materialization","takipçilerin ana sayfa akışı","gönderileri önceden hazırla","çok takipçili hesapların akışı"]
 decisions: [{"when":"Followers are moderate and read latency dominates","use":"Materialize candidate post IDs asynchronously with idempotent inserts.","tradeoff":"Write cost scales with follower count and feeds can lag."},{"when":"Fan-out would be disproportionately large","use":"Merge high-fan-out publisher streams on read with per-user candidates.","tradeoff":"Reads cost more and require stable ordering and deduplication."}]
 checks: ["Measure typical and high-fan-out publisher delivery lag separately.","Verify unfollow, deletion and replay without duplicate feed entries."]

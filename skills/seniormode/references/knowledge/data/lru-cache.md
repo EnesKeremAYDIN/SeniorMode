@@ -4,6 +4,8 @@ title: "LRU cache eviction and admission"
 category: "data"
 summary: "Choose an eviction policy by comparing access locality, memory cost and workload skew."
 discoveryDecision: 0
+discoveryAppliesWhen: "Recent use predicts reuse and bounds are simple."
+discoveryCaveat: "Entry count ignores object size and scans can evict the working set."
 aliases: ["lru cache","least recently used","lfu","önbellek tahliyesi","linked list eviction","en uzun süredir kullanılmayanı sil","kapasite dolunca hangi kayıt silinir"]
 decisions: [{"when":"Recent use predicts reuse and bounds are simple","use":"Use a bounded LRU with reliable recency updates and track bytes where entries vary in size.","tradeoff":"A one-time scan can still evict frequently used entries."},{"when":"Repeated frequency matters more than short-term recency","use":"Compare LFU or admission policies against replayed access traces.","tradeoff":"Additional state and aging logic increase implementation cost."}]
 checks: ["Test hits, evictions, updates to existing keys and the exact capacity boundary.","Replay a scan-heavy trace and report hit rate and bytes alongside runtime."]

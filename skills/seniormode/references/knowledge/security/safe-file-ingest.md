@@ -4,6 +4,8 @@ title: "Defensive file ingest for user uploads"
 category: "security"
 summary: "Treat uploaded files as untrusted data throughout storage, validation and serving."
 discoveryDecision: 0
+discoveryAppliesWhen: "Only a narrow set of file types is required."
+discoveryCaveat: "Name and MIME hints are user controlled."
 aliases: ["file upload validation","upload content type","object isolation","file processing limits","quarantine","yüklenen dosya türünü doğrulama","dosya işleme karantinası","yükleme boyut sınırı"]
 decisions: [{"when":"Only a narrow set of file types is required","use":"Allowlist supported formats and bound stored and decoded size; serve from a separate controlled origin.","tradeoff":"Validation and content transformation can add latency and cost."},{"when":"High-risk documents require isolated processing","use":"Use an isolated worker with constrained permissions, quarantine and explicit result states.","tradeoff":"Users must see processing status and recoverable failures."}]
 checks: ["Verify type mismatches, decoded-size limits and failed processing leave objects private.","Confirm approved files are served with the expected origin and response headers."]

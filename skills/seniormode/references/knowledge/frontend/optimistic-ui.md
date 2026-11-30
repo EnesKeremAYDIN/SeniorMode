@@ -4,6 +4,8 @@ title: "Optimistic UI and reconciliation"
 category: "frontend"
 summary: "Show immediate low-risk changes while reconciling server truth and out-of-order responses."
 discoveryDecision: 0
+discoveryAppliesWhen: "The action is reversible and succeeds most of the time."
+discoveryCaveat: "Restoring a snapshot from the first failed request can overwrite a newer action."
 aliases: ["optimistic ui","rollback mutation","pending state","client reconciliation","stale response","buton sonucunu hemen ekrana yansıtma","başarısız ekleme ekrandan geri alınsın","eski tıklama yeni durumu geri aldı"]
 decisions: [{"when":"The action is reversible and succeeds most of the time","use":"Use a scoped optimistic patch with a mutation version, pending state and reconciliation.","tradeoff":"Failure and later mutations need explicit recovery semantics."},{"when":"The action is irreversible or failure is costly","use":"Show pending status until the server confirms the effect.","tradeoff":"Feedback feels slower but the displayed outcome remains trustworthy."}]
 checks: ["Resolve repeated mutations in reverse order and assert the last intent wins when accepted.","Force a failed mutation and verify accessible recovery without corrupting newer state."]

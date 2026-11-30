@@ -4,6 +4,8 @@ title: "Shortest paths with route preprocessing"
 category: "geospatial"
 summary: "Choose when to preprocess a road graph for repeated exact shortest-path queries."
 discoveryDecision: 0
+discoveryAppliesWhen: "The graph is small or changes continuously."
+discoveryCaveat: "A shortcut built with one weighting may fail to preserve optimal paths under another."
 aliases: ["dijkstra","contraction hierarchies","road routing","en kısa yol","en kısa rotayı önceden hızlandırma","yol grafiği kısayolları","iki uçtan rota arama"]
 decisions: [{"when":"The graph is small or changes continuously","use":"Use Dijkstra or an admissible A* over the current graph.","tradeoff":"Query work grows, but updates stay cheap and semantics remain explicit."},{"when":"Many queries reuse a mostly stable graph","use":"Preprocess shortcuts and choose a customization strategy appropriate for changing weights.","tradeoff":"Build time, memory and graph update complexity increase."}]
 checks: ["Compare costs and unpacked routes against a reference solver across random endpoints.","Test unreachable routes, one-way roads and changed weights after a refresh."]

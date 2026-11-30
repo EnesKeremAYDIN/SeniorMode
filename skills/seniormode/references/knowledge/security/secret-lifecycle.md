@@ -4,6 +4,8 @@ title: "Secret storage, rotation and observability"
 category: "security"
 summary: "Limit exposure of credentials and practice safe rotation without avoidable downtime."
 discoveryDecision: 0
+discoveryAppliesWhen: "A managed workload can use short-lived identity."
+discoveryCaveat: "Source control and logs persist long after a deployment."
 aliases: ["secret rotation","api key storage","credential lifecycle","log redaction","secret manager","gizli anahtarı değiştirme","API anahtarı rotasyonu","erişim anahtarını loglama"]
 decisions: [{"when":"A managed workload can use short-lived identity","use":"Prefer workload identity or a scoped token fetched at runtime with explicit expiry.","tradeoff":"Identity provider availability and refresh handling become important."},{"when":"A vendor accepts only static keys","use":"Store scoped keys outside source, stage safe overlap for rotation and verify revocation.","tradeoff":"Rotation needs operational ownership and documented recovery."}]
 checks: ["Rotate in a test environment and verify both the new key and old-key revocation.","Check logs, dumps and error reports for accidental secret exposure."]

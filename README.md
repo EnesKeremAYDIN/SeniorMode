@@ -200,7 +200,7 @@ Configure your agent to run Node with the absolute path to the CLI and the `mcp`
 
 | Tool | Input | Result |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Title, applicability, key trade-off and heuristic relevance score |
+| `search_patterns` | `query`, `category?`, `limit?` | Title, one-sentence applicability, key limiting case, trade-off and heuristic relevance score |
 | `get_pattern` | `id` | Record, options, checks and sources |
 | `compare_approaches` | `id` | Decision rules and trade-offs |
 | `get_checklist` | `id` | Verification checklist |

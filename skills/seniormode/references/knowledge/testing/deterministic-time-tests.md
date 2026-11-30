@@ -4,6 +4,8 @@ title: "Deterministic tests for time-dependent code"
 category: "testing"
 summary: "Test time boundaries without wall-clock sleeps or flaky assumptions about scheduling."
 discoveryDecision: 0
+discoveryAppliesWhen: "The decision can read time through a small seam."
+discoveryCaveat: "Sleeping creates slow flaky tests."
 aliases: ["fake clock","fake timers","test expiry","time zones test","deterministic time","zamanı kontrol ederek test","sahte saat","uyuma olmadan son kullanma süresi testi"]
 decisions: [{"when":"The decision can read time through a small seam","use":"Inject a clock and advance it directly in tests.","tradeoff":"The integration path still needs a check for the production time source."},{"when":"Framework timers drive the real flow","use":"Use supported fake timers with explicit promise and task flushing, plus a narrow real-time smoke test.","tradeoff":"Clock simulation may differ from distributed time behavior."}]
 checks: ["Verify before, at and after the boundary without sleeps.","Test clock jumps, timezone conversion or process restart when relevant."]

@@ -4,6 +4,8 @@ title: "Small dependency seams for testable policies"
 category: "architecture"
 summary: "Separate deterministic decisions from time, persistence and external calls where the distinction pays for itself."
 discoveryDecision: 0
+discoveryAppliesWhen: "A policy needs multiple environments or deterministic tests."
+discoveryCaveat: "Framework-driven injection can hide dependencies."
 aliases: ["dependency injection","testable policy","constructor injection","service boundary","interface design","bağımlılık enjeksiyonu","iş mantığına saat geçme","test edilebilir bağımlılık"]
 decisions: [{"when":"A policy needs multiple environments or deterministic tests","use":"Make its relevant inputs explicit and keep transport and storage in adapters around the policy.","tradeoff":"The boundary has to remain narrow as callers evolve."},{"when":"Code is a short orchestrator for one stable dependency","use":"Keep ordinary direct calls and use a meaningful integration test.","tradeoff":"It is harder to trigger synthetic failure modes without a later seam."}]
 checks: ["Verify the same rule through each public entry point.","Test the policy against a deterministic clock or fake only where needed."]

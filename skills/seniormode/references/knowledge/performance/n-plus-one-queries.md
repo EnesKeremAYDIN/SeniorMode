@@ -4,6 +4,8 @@ title: "N+1 queries and bounded batching"
 category: "performance"
 summary: "Remove repeated per-item reads while bounding response size and preserving access rules."
 discoveryDecision: 0
+discoveryAppliesWhen: "A page needs a bounded set of related rows."
+discoveryCaveat: "Joining unbounded relations can expand rows dramatically."
 aliases: ["n plus one","n+1","eager loading","dataloader","batch database reads","her kayıt için ayrı veritabanı sorgusu","toplu ilişkili veriyi çek","N artı bir sorgu","separate SELECT per collection row","database query inside row loop","liste satırı başına ayrı sorgu"]
 decisions: [{"when":"A page needs a bounded set of related rows","use":"Use a join, eager loading or batched keyed fetch with stable mapping.","tradeoff":"Result shape and payload size require verification."},{"when":"Optional relationships are large or often unused","use":"Fetch them on demand with independent pagination and a request-specific batching layer.","tradeoff":"Extra calls remain possible but loaded data stays proportional to use."}]
 checks: ["Assert query counts stay bounded as page size increases.","Verify ordering, missing related rows and separate authorization contexts."]

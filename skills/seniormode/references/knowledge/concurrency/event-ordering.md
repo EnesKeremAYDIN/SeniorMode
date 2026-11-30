@@ -4,6 +4,8 @@ title: "Event ordering and versioned consumers"
 category: "concurrency"
 summary: "Preserve the ordering boundary that matters to correctness while allowing unrelated work to proceed."
 discoveryDecision: 0
+discoveryAppliesWhen: "Each event replaces the full state relevant to the consumer."
+discoveryCaveat: "Global ordering limits throughput."
 aliases: ["out of order events","versioned events","partition key","event sequence","causal order","olaylar ters sırayla geliyor","eski olay yeni kaydı eziyor","varlık bazında olay sırası"]
 decisions: [{"when":"Each event replaces the full state relevant to the consumer","use":"Apply a snapshot only if its source version is newer than the stored version.","tradeoff":"Intermediate versions may be skipped, so each accepted snapshot must carry complete replacement state."},{"when":"Each mutation depends on earlier mutations for the same entity","use":"Partition by entity and verify the expected next event before applying the mutation.","tradeoff":"Hot entities can become local bottlenecks and missing events need bounded recovery."}]
 checks: ["Deliver destination snapshots 42 then 41 and verify that version 42 remains visible.","Deliver dependent deltas 42 then 41 and verify the consumer recovers the gap and applies both once in order."]

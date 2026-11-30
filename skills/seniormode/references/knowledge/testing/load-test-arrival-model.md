@@ -4,6 +4,8 @@ title: "Load tests with realistic arrival models"
 category: "testing"
 summary: "Choose and document load generation that exposes queueing under the stated traffic pattern."
 discoveryDecision: 0
+discoveryAppliesWhen: "Production demand arrives independently of server latency."
+discoveryCaveat: "Closed-loop drivers slow their arrivals when the server gets slower."
 aliases: ["load test methodology","open arrival model","closed load model","coordinated omission","tail latency","yük testinde geliş hızı","yanıt yavaşlayınca test yükü düşüyor","gerçekçi yük testi"]
 decisions: [{"when":"Production demand arrives independently of server latency","use":"Use an open arrival-rate model, track dropped iterations and include errors and tail latency.","tradeoff":"The generator needs its own headroom to maintain target arrival rate."},{"when":"Each real user submits the next request only after a result","use":"Use a closed concurrency model with realistic think times and document the model.","tradeoff":"It can under-represent overload when production arrivals are independent."}]
 checks: ["Inject a slow stage and verify reported latency includes waiting, failures and dropped work.","Confirm the generator reached its configured shape at each recorded load point."]

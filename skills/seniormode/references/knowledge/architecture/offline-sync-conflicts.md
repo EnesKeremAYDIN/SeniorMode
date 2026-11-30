@@ -4,6 +4,8 @@ title: "Offline synchronization and conflict resolution"
 category: "architecture"
 summary: "Design synchronization around missing connectivity, concurrent edits and explicit conflict semantics."
 discoveryDecision: 0
+discoveryAppliesWhen: "A server can own synchronization and conflicts are rare."
+discoveryCaveat: "Last-write-wins clocks can disagree."
 aliases: ["offline sync","local first","conflict resolution","delta sync","sync tombstones","çevrimdışı düzenleme","senkronizasyon çatışması","silinen kaydın geri gelmesi"]
 decisions: [{"when":"A server can own synchronization and conflicts are rare","use":"Upload versioned mutations and resolve conflicting fields using an explicit merge or user choice.","tradeoff":"Clients need an outbox, cursor recovery and visible conflict state."},{"when":"Independent edits must converge automatically","use":"Use an established CRDT for compatible fields with schema and history management.","tradeoff":"Automatic merges can still conflict with domain invariants."}]
 checks: ["Reconnect clients in both orders after conflicting edits and deletes.","Verify full resync after a cursor expires cannot resurrect deleted data."]

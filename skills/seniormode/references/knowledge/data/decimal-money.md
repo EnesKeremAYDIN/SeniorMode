@@ -4,6 +4,8 @@ title: "Exact money values and rounding boundaries"
 category: "data"
 summary: "Store monetary values without binary floating-point drift or ambiguous rounding."
 discoveryDecision: 0
+discoveryAppliesWhen: "Currency uses well-defined minor units and rates are separate."
+discoveryCaveat: "Currency scales differ."
 aliases: ["money decimal","currency minor units","financial rounding","avoid floating point money","ledger cents","para hesabında kuruş yuvarlama","ondalık para hesaplama","kuruş kaybı"]
 decisions: [{"when":"Currency uses well-defined minor units and rates are separate","use":"Store integer minor units with the currency and choose checked arithmetic for totals.","tradeoff":"Conversions and percentage calculations still need a rounding policy."},{"when":"Calculations require fractional accounting precision","use":"Use a decimal type with explicit scale and rounding at the agreed boundary.","tradeoff":"Database and application serialization must preserve the same representation."}]
 checks: ["Assert that split amounts reconcile to the original total across rounding ties.","Test zero- and three-decimal currencies, negative refunds and configured bounds."]

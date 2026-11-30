@@ -4,6 +4,8 @@ title: "Progressive enhancement for essential actions"
 category: "frontend"
 summary: "Keep important user actions functional across limited networks, devices and script failures."
 discoveryDecision: 0
+discoveryAppliesWhen: "A workflow can be expressed using native navigation or forms."
+discoveryCaveat: "Duplicating validation across enhanced and ordinary submissions can create incompatible semantics."
 aliases: ["progressive enhancement","form fallback","server rendered forms","offline fallback","basic interaction","JavaScript olmadan form gönderme","temel işlev önce çalışsın","istemci kodu yüklenmeden işlem"]
 decisions: [{"when":"A workflow can be expressed using native navigation or forms","use":"Provide a server-backed baseline and enhance the same endpoint with compatible client behavior.","tradeoff":"Some rich interactions need alternative, simpler flows."},{"when":"The interaction genuinely requires client-side state","use":"Provide an accessible status, error recovery and a clear fallback for unsupported contexts.","tradeoff":"A richer client raises the minimum runtime floor."}]
 checks: ["Complete the essential flow without optional scripts.","Compare validation and duplicate submission behavior under slow and normal loads."]

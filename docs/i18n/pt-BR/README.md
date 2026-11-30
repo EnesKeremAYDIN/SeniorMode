@@ -200,7 +200,7 @@ Configure o agente para executar Node com o caminho absoluto da CLI e o argument
 
 | Ferramenta | Entrada | Resultado |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Título, aplicabilidade, principal contrapartida e pontuação indicativa de relevância |
+| `search_patterns` | `query`, `category?`, `limit?` | Título, aplicabilidade em uma frase, principal caso limitante, contrapartida e pontuação indicativa de relevância |
 | `get_pattern` | `id` | Registro, opções, verificações e fontes |
 | `compare_approaches` | `id` | Regras de decisão e contrapartidas |
 | `get_checklist` | `id` | Lista de verificações |

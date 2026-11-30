@@ -4,6 +4,8 @@ title: "Step-up authentication and session assurance"
 category: "security"
 summary: "Require fresh, suitable authentication before sensitive actions without treating an old login as current proof."
 discoveryDecision: 0
+discoveryAppliesWhen: "A logged-in user starts a high-impact action."
+discoveryCaveat: "Treating any active session as fresh proof ignores how long ago and how strongly the person authenticated."
 aliases: ["step-up authentication", "reauthenticate before payment", "fresh authentication for sensitive action", "session assurance", "recent login", "ek doğrulama", "hassas işlemde yeniden doğrulama", "oturum güven seviyesi"]
 decisions: [{"when":"A logged-in user starts a high-impact action","use":"Define the action's assurance requirement and require fresh, suitable proof before performing it.","tradeoff":"Extra proof can interrupt a flow, so apply it to risk-sensitive actions and make the reason clear."},{"when":"A service tracks authentication recency or strength","use":"Record verified authentication events server-side and evaluate their age and method at the protected action boundary.","tradeoff":"Assurance metadata adds session policy and expiry cases, but avoids trusting client claims or an old login alone."}]
 checks: ["Verify a stale or insufficient authentication event cannot authorize the sensitive action.","Test step-up success, cancellation, expiry, and retry without performing the action twice.","Confirm authorization is rechecked at execution time and a changed account or target cannot reuse prior proof.","Ensure the session's assurance state is server-controlled and changes after factor removal, recovery, or reauthentication."]

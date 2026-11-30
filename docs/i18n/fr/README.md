@@ -200,7 +200,7 @@ Configurez l’agent pour lancer Node avec le chemin absolu de la CLI et l’arg
 
 | Outil | Entrée | Résultat |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Titre, applicabilité, compromis principal et score indicatif de pertinence |
+| `search_patterns` | `query`, `category?`, `limit?` | Titre, applicabilité en une phrase, limite décisive, compromis et score indicatif de pertinence |
 | `get_pattern` | `id` | Fiche, options, vérifications et sources |
 | `compare_approaches` | `id` | Règles et compromis |
 | `get_checklist` | `id` | Liste de vérification |

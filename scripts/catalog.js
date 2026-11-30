@@ -49,11 +49,13 @@ const outputs = [
   ...recordDocuments,
   ...['LICENSE', 'LICENSE-CONTENT.md'].map(name => [join(skillRoot, name), readFileSync(join(repository, name), 'utf8')]),
 ];
-const index = records.map(({ id, title, category, summary, aliases, path, decisions, discoveryDecision }) => {
+const index = records.map(({ id, title, category, summary, aliases, path, decisions, discoveryDecision,
+  discoveryAppliesWhen, discoveryCaveat }) => {
   const selected = decisions[discoveryDecision];
   return {
     id, title, category, summary, aliases, path,
-    appliesWhen: selected.when,
+    appliesWhen: discoveryAppliesWhen,
+    keyLimitation: discoveryCaveat,
     keyTradeoff: selected.tradeoff,
   };
 });

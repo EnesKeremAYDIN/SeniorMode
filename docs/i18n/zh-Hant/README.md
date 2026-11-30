@@ -202,7 +202,7 @@ node bin/seniormode.js show payment-idempotency
 
 | 工具 | 輸入 | 結果 |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | 標題、適用條件、主要取捨與啟發式相關度分數 |
+| `search_patterns` | `query`, `category?`, `limit?` | 標題、一句話說明適用條件、關鍵限制情況、取捨與啟發式相關度分數 |
 | `get_pattern` | `id` | 記錄、方案、驗證與來源 |
 | `compare_approaches` | `id` | 決策規則與取捨 |
 | `get_checklist` | `id` | 驗證清單 |

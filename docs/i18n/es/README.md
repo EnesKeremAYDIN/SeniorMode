@@ -200,7 +200,7 @@ Configura el agente para ejecutar Node con la ruta absoluta de la CLI y el argum
 
 | Herramienta | Entrada | Resultado |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Título, aplicabilidad, principal contrapartida y puntuación heurística de relevancia |
+| `search_patterns` | `query`, `category?`, `limit?` | Título, aplicabilidad en una frase, caso límite clave, contrapartida y puntuación heurística de relevancia |
 | `get_pattern` | `id` | Registro, opciones, comprobaciones y fuentes |
 | `compare_approaches` | `id` | Reglas y ventajas e inconvenientes |
 | `get_checklist` | `id` | Lista de comprobación |

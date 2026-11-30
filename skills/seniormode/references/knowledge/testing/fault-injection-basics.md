@@ -4,6 +4,8 @@ title: "Controlled fault injection and recovery tests"
 category: "testing"
 summary: "Verify documented rollback and recovery behavior with bounded fault scenarios in test environments."
 discoveryDecision: 0
+discoveryAppliesWhen: "A decision has identifiable side-effect boundaries."
+discoveryCaveat: "Tests that only throw before the operation skip ambiguous post-commit failures."
 aliases: ["fault injection","recovery test","simulate timeout","chaos test","dependency outage","hata enjeksiyonu ile kurtarma testi","bağımlılık kesintisini canlandır","işlem ortasında hata testi"]
 decisions: [{"when":"A decision has identifiable side-effect boundaries","use":"Inject failures around those boundaries in a controlled integration test and replay recovery.","tradeoff":"Fixtures must represent durable state and actual retries."},{"when":"A system must withstand infrastructure-level disruption","use":"Use a scoped nonproduction resilience exercise with explicit abort conditions and baseline monitoring.","tradeoff":"Complex drills are slower and harder to diagnose."}]
 checks: ["Check interrupted work resumes, rolls back or enters a documented pending state.","Verify a successful replay preserves the invariant and yields a usable operator signal."]

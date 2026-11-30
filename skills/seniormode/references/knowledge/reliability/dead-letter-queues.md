@@ -4,6 +4,8 @@ title: "Poison messages and dead-letter handling"
 category: "reliability"
 summary: "Isolate work that cannot complete while preserving diagnostics and controlled replay."
 discoveryDecision: 0
+discoveryAppliesWhen: "A single message can block progress or exhaust retries."
+discoveryCaveat: "A dead-letter queue without ownership loses work silently."
 aliases: ["dead letter queue","poison message","redrive","dlq","retry exhaustion","işlenemeyen mesajları ayrı kuyruğa al","başarısız mesajı tekrar işleme","zehirli mesaj"]
 decisions: [{"when":"A single message can block progress or exhaust retries","use":"Move failed work to a monitored dead-letter queue with reason, attempt and stable ID.","tradeoff":"Operators need a retention window and an intentional redrive workflow."},{"when":"Strict order prevents skipping work","use":"Pause that partition and resolve the blocking event before continuing, with bounded isolation.","tradeoff":"Throughput for that partition falls until the incident is handled."}]
 checks: ["Deliver a persistent failure and verify unrelated work proceeds as intended.","Redrive an already applied event and verify the consumer does not repeat the effect."]

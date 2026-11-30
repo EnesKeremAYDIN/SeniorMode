@@ -4,6 +4,8 @@ title: "Cancelling stale frontend requests"
 category: "frontend"
 summary: "Keep visible data consistent when filters or input change faster than network responses arrive."
 discoveryDecision: 0
+discoveryAppliesWhen: "A new request supersedes the previous display state."
+discoveryCaveat: "Cancellation is best effort and a response can resolve just before abort."
 aliases: ["abort controller","search race","request cancellation","stale results","latest response wins","eski arama yanıtı yeni sonucu siliyor","önceki arama isteğini iptal et","cevaplar ters sırada geliyor"]
 decisions: [{"when":"A new request supersedes the previous display state","use":"Cancel earlier fetches when possible and gate applied results by current request identity.","tradeoff":"The server may keep working after the browser cancels."},{"when":"Requests populate independent cached keys","use":"Preserve their separate results and show data scoped to the currently selected key.","tradeoff":"The cache needs size, retention and invalidation rules."}]
 checks: ["Resolve two responses in reverse order and verify the screen matches current input.","Unmount or abort a request and verify errors and loading state remain consistent."]

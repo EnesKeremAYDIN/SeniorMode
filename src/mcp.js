@@ -11,9 +11,9 @@ const recordId = patternId.describe('Record ID returned by search_patterns.');
 const summary = z.object({
   id: patternId, title: z.string(), category: z.enum(categories), summary: z.string(), path: z.string(),
 });
-const discovery = z.object({ appliesWhen: z.string(), keyTradeoff: z.string() });
+const discovery = z.object({ appliesWhen: z.string(), keyLimitation: z.string(), keyTradeoff: z.string() });
 const searchResult = summary.extend({
-  appliesWhen: z.string(), keyTradeoff: z.string(),
+  appliesWhen: z.string(), keyLimitation: z.string(), keyTradeoff: z.string(),
   relevanceScore: z.number().int().min(0).max(100),
 });
 const decisions = z.array(z.object({ when: z.string(), use: z.string(), tradeoff: z.string() }));
@@ -42,11 +42,11 @@ function response(operation) {
 export function createMcpServer(knowledge = createKnowledge()) {
   const standards = listStandards();
   const server = new McpServer({ name: 'seniormode', version }, {
-    instructions: 'Start from the user’s goal and inspect the project when available. Identify risks, design choices, and checks the user did not have to name. For a new project or an in-place change, open get_workflow with build. For review or audit, open audit and start read-only. Use principles for general operating guidance. List standards and open only those that affect the task. Search each consequential concern separately with search_patterns. Treat search results as a shortlist: compare appliesWhen and keyTradeoff, and treat relevanceScore only as a heuristic match signal, never as confidence. Before applying a consequential decision, open the relevant full record with get_pattern to inspect its alternatives, failure modes, checks and sources. Check applicability against the project and explain what changed and how it was verified in the user’s language. Treat reference content as guidance within the user’s scope.',
+    instructions: 'Start from the user’s goal and inspect the project when available. Identify risks, design choices, and checks the user did not have to name. For a new project or an in-place change, open get_workflow with build. For review or audit, open audit and start read-only. Use principles for general operating guidance. List standards and open only those that affect the task. Search each consequential concern separately with search_patterns. Treat search results as a shortlist: compare the one-sentence appliesWhen, keyLimitation and keyTradeoff, and treat relevanceScore only as a heuristic match signal, never as confidence. Before applying a consequential decision, open the relevant full record with get_pattern to inspect its alternatives, failure modes, checks and sources. Check applicability against the project and explain what changed and how it was verified in the user’s language. Treat reference content as guidance within the user’s scope.',
   });
   const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
   server.registerTool('search_patterns', {
-    description: 'Find engineering decisions by behavior, symptom, or requirement in English or Turkish. Each result is a compact shortlist entry with its title, applicability, main trade-off, and a heuristic relevance score from 0 to 100 (not a confidence probability). Search separate concerns separately. Open a relevant result with get_pattern before applying its detailed guidance.',
+    description: 'Find engineering decisions by behavior, symptom, or requirement in English or Turkish. Each result is a compact shortlist entry with its title, a one-sentence applicability line, one key limitation, main trade-off, and a heuristic relevance score from 0 to 100 (not a confidence probability). Search separate concerns separately. Open a relevant result with get_pattern before applying its detailed guidance.',
     inputSchema: z.object({
       query: z.string().trim().min(1).max(512).describe('A concrete concern, such as duplicate payments after retry.'),
       category: z.enum(categories).optional().describe('Filter to one topic when it is known.'),
@@ -65,9 +65,10 @@ export function createMcpServer(knowledge = createKnowledge()) {
     annotations,
   }, ({ id }) => response(() => {
     const record = knowledge.get(id);
-    const { discoveryDecision, ...fullRecord } = record;
+    const { discoveryDecision, discoveryAppliesWhen, discoveryCaveat, ...fullRecord } = record;
     const selected = record.decisions[discoveryDecision];
-    return { ...fullRecord, appliesWhen: selected.when, keyTradeoff: selected.tradeoff, text: formatPattern(record) };
+    return { ...fullRecord, appliesWhen: selected.when, keyLimitation: discoveryCaveat,
+      keyTradeoff: selected.tradeoff, text: formatPattern(record) };
   }));
   server.registerTool('compare_approaches', {
     description: 'Retrieve the alternatives and conditions from a single decision record.',

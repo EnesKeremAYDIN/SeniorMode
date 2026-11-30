@@ -4,6 +4,8 @@ title: "Leases and fencing tokens"
 category: "concurrency"
 summary: "Protect shared state from a worker that continues after losing a lease or being replaced."
 discoveryDecision: 0
+discoveryAppliesWhen: "The shared state can validate monotonic ownership."
+discoveryCaveat: "A time-limited lock only controls eligibility at acquisition."
 aliases: ["distributed lock","fencing token","expired lease","zombie worker","monotonic epoch","kilit süresi geçen eski işçi","süreli kilit ve sıra numarası","eski sahip yazmaya devam ediyor"]
 decisions: [{"when":"The shared state can validate monotonic ownership","use":"Use leases for liveness and enforce fencing epochs at the write boundary.","tradeoff":"Every relevant writer needs to preserve the epoch check."},{"when":"Work is local or the shared resource cannot check epochs","use":"Use a transactional claim, idempotent effects or move coordination inside the authoritative store.","tradeoff":"Limits some distribution options but avoids unchecked shared authority."}]
 checks: ["Pause the old worker past expiry, acquire a newer lease and reject the old write.","Test recovery after the winner's crash and verify epochs never move backward."]

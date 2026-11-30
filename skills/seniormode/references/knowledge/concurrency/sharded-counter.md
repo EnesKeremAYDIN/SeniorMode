@@ -4,6 +4,8 @@ title: "Sharded counters for write-heavy metrics"
 category: "concurrency"
 summary: "Distribute high-volume increments while being explicit about aggregate freshness and duplication."
 discoveryDecision: 0
+discoveryAppliesWhen: "Bursty writes dominate and approximate freshness is acceptable."
+discoveryCaveat: "Reading all shards per request shifts the bottleneck to reads."
 aliases: ["sharded counter","hot counter","view count","parçalı sayaç","write contention","izlenme sayacını parçalara bölme","yoğun yazmada sayaç satırı kilitleniyor","dağıtık sayaç toplamı"]
 decisions: [{"when":"Bursty writes dominate and approximate freshness is acceptable","use":"Increment partitioned counters and project their aggregate on a schedule.","tradeoff":"Reads become cheaper but the displayed total is temporarily stale."},{"when":"An exact current balance is a correctness invariant","use":"Use a transactional ledger or a serialized update with retry and exact reads.","tradeoff":"Throughput is bounded by the write coordination boundary."}]
 checks: ["Stress concurrent increments and verify final aggregate equals accepted events.","Retry deliveries and change shard count without losing previously written totals."]

@@ -4,6 +4,8 @@ title: "Graceful shutdown and work draining"
 category: "reliability"
 summary: "Stop accepting new work, finish safe in-flight operations and leave unfinished work recoverable."
 discoveryDecision: 0
+discoveryAppliesWhen: "The platform gives a timed shutdown grace period."
+discoveryCaveat: "An unregister step can race incoming traffic."
 aliases: ["graceful shutdown","sigterm","connection draining","rolling shutdown","stop accepting traffic","kapanırken aktif istekleri bitirme","zarif durdurma","dağıtım sırasında işi bırakma"]
 decisions: [{"when":"The platform gives a timed shutdown grace period","use":"Mark unready, drain requests, honor cancellation and requeue work before deadline.","tradeoff":"Long operations may still need checkpoints and idempotency."},{"when":"Fast abrupt termination is expected under failures","use":"Design durable boundaries and recovery independent of shutdown hooks.","tradeoff":"More persistent state is needed, even though planned drains can reduce interruption."}]
 checks: ["Terminate during a request and during durable processing, then verify behavior on restart.","Assert deadline expiration leaves no indefinitely held lease."]

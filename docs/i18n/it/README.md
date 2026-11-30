@@ -202,7 +202,7 @@ Configura il tuo agente per eseguire Node con il percorso assoluto dell'argoment
 
 | Strumento | Ingresso | Risultato |
 |---|---|---|
-| `search_patterns` | `query`, `category?`, `limit?` | Titolo, ambito di applicazione, compromesso principale e punteggio euristico di pertinenza |
+| `search_patterns` | `query`, `category?`, `limit?` | Titolo, applicabilità in una frase, limite principale, compromesso e punteggio euristico di pertinenza |
 | `get_pattern` | `id` | Record, opzioni, controlli e fonti |
 | `compare_approaches` | `id` | Regole decisionali e compromessi |
 | `get_checklist` | `id` | Lista di controllo per la verifica |

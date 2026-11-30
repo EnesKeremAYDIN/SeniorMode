@@ -3,7 +3,7 @@
   "title": "SeniorMode engineering decision record",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "category", "summary", "aliases", "decisions", "discoveryDecision", "checks", "sources"],
+  "required": ["id", "title", "category", "summary", "aliases", "decisions", "discoveryDecision", "discoveryAppliesWhen", "discoveryCaveat", "checks", "sources"],
   "properties": {
     "id": {"$ref": "#/definitions/slug"},
     "title": {"type": "string", "minLength": 8, "maxLength": 90},
@@ -26,6 +26,8 @@
       }
     },
     "discoveryDecision": {"type": "integer", "minimum": 0, "maximum": 4},
+    "discoveryAppliesWhen": {"type": "string", "minLength": 20, "maxLength": 220},
+    "discoveryCaveat": {"type": "string", "minLength": 20, "maxLength": 220},
     "checks": {"type": "array", "minItems": 2, "maxItems": 6, "uniqueItems": true, "items": {"type": "string", "minLength": 18}},
     "sources": {
       "type": "array",

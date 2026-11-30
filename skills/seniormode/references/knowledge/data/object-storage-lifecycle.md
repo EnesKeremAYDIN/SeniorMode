@@ -4,6 +4,8 @@ title: "Object retention and deletion lifecycle"
 category: "data"
 summary: "Express how object versions are retained, restored and ultimately removed."
 discoveryDecision: 0
+discoveryAppliesWhen: "Normal recovery and cost control dominate."
+discoveryCaveat: "Deleting a current key can leave earlier versions recoverable."
 aliases: ["object storage retention","lifecycle policy","version expiration","delete marker","data retention","nesne deposu sürüm saklama","dosya sürümlerinin süresi dolması","silme işaretçisi"]
 decisions: [{"when":"Normal recovery and cost control dominate","use":"Use versioned buckets with explicit current, noncurrent and incomplete-upload lifecycle rules.","tradeoff":"Lifecycle changes are asynchronous and need monitoring."},{"when":"Some objects must remain immutable for a stated period","use":"Use appropriate retention locks or holds and audit authorized transitions separately.","tradeoff":"Irreversibility and storage cost need deliberate ownership."}]
 checks: ["Verify expected state for current and noncurrent versions after logical deletion.","Test restore and expiry with representative lifecycle settings and hold states."]

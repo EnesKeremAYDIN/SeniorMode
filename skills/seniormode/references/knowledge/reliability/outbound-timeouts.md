@@ -4,6 +4,8 @@ title: "End-to-end deadlines and timeouts"
 category: "reliability"
 summary: "Bound a dependency's latency and make cancellation meaningful through the whole request path."
 discoveryDecision: 0
+discoveryAppliesWhen: "Calls are synchronous and the caller needs a response."
+discoveryCaveat: "A per-attempt timer can exceed the caller's overall budget."
 aliases: ["request deadline","connect timeout","downstream cancellation","timeout propagation","latency budget","toplam zaman aşımı bütçesi","dış servis çağrısı iptali","çağrılar son süreyi aşıyor"]
 decisions: [{"when":"Calls are synchronous and the caller needs a response","use":"Propagate a deadline, set connect and read budgets, and cancel work when supported.","tradeoff":"Aggressive deadlines may increase retries or visible failures."},{"when":"Work can outlive the original interaction","use":"Accept it durably and provide progress or later completion with an explicit deadline.","tradeoff":"Async work needs reconciliation, persistence and a way to check status."}]
 checks: ["Hang a dependency and assert response returns within the deadline.","Verify client cancellation releases capacity and retries respect the remaining budget."]

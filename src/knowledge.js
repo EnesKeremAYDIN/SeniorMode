@@ -121,7 +121,8 @@ export function createKnowledge(records = readPatterns()) {
           const selected = record.decisions[record.discoveryDecision];
           return {
             ...compact(record),
-            appliesWhen: selected.when,
+            appliesWhen: record.discoveryAppliesWhen,
+            keyLimitation: record.discoveryCaveat,
             keyTradeoff: selected.tradeoff,
             relevanceScore,
           };

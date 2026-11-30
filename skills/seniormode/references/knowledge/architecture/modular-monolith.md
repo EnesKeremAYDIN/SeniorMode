@@ -4,6 +4,8 @@ title: "Modular monolith or independent service"
 category: "architecture"
 summary: "Choose a deployment boundary according to ownership, failure isolation and operational constraints."
 discoveryDecision: 0
+discoveryAppliesWhen: "One team and shared transactional logic dominate."
+discoveryCaveat: "Splitting tightly coupled features into services can create distributed transactions and coordinated releases."
 aliases: ["microservice boundary","modular monolith","service ownership","independent deployment","architecture choice","modüler monolit","mikroservise bölmek","bağımsız dağıtım sınırı"]
 decisions: [{"when":"One team and shared transactional logic dominate","use":"Use a modular monolith with deliberate interfaces and ownership of data.","tradeoff":"Deployments remain shared and independent scaling is limited."},{"when":"A boundary has distinct ownership, uptime or scaling needs","use":"Extract the service only after defining contracts, observability and fallback behavior.","tradeoff":"The service introduces network, deployment and reconciliation costs."}]
 checks: ["Measure actual reasons for an extraction and compare simpler remedies.","Test independent failure and backward-compatible deployment before switching callers."]

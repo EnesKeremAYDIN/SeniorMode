@@ -4,6 +4,8 @@ title: "Search index freshness and recoverability"
 category: "data"
 summary: "Manage search as a derived view with measurable lag and a repeatable rebuild path."
 discoveryDecision: 0
+discoveryAppliesWhen: "Low lag is acceptable and changes can be replayed."
+discoveryCaveat: "Lost events leave records stale."
 aliases: ["search indexing lag","index rebuild","read model","projection lag","reindex","arama indeksi güncel değil","arama indeksini yeniden oluşturma","silinen içerik aramada görünüyor"]
 decisions: [{"when":"Low lag is acceptable and changes can be replayed","use":"Publish durable versioned changes, apply idempotently and rebuild into a versioned index before switching.","tradeoff":"Additional lag, monitoring and storage are expected."},{"when":"Strong freshness is required for a subset of records","use":"Confirm critical membership or access against the source and use an appropriate exact lookup.","tradeoff":"Authoritative checks add latency, particularly after a broad search."}]
 checks: ["Drop and replay changes and verify the rebuilt index equals the expected projection.","Switch indexes under writes and confirm deletions and authorization are preserved."]

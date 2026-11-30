@@ -4,6 +4,8 @@ title: "Segmented live streaming latency"
 category: "networking"
 summary: "Trade live delay against playback stability and origin load when delivering a live stream."
 discoveryDecision: 0
+discoveryAppliesWhen: "Stability and broad device support dominate."
+discoveryCaveat: "Smaller buffers reduce delay but cause stalls on unstable networks."
 aliases: ["hls","ll-hls","live video","cdn","canlı yayın gecikmesi","komşu golü önce görüyor","canlı yayın geriden geliyor","HLS parça tamponu"]
 decisions: [{"when":"Stability and broad device support dominate","use":"Use conventional HLS segments, CDN caching and a measured playback buffer.","tradeoff":"Viewers can sit several segments behind capture."},{"when":"End-to-end latency has a tight target","use":"Use Low-Latency HLS partial segments and verify CDN and player support.","tradeoff":"Expect more requests and lower tolerance for network jitter."}]
 checks: ["Measure capture-to-playback latency alongside rebuffering under the same network profile.","Load-test origin requests and verify the player recovers after a missing part."]

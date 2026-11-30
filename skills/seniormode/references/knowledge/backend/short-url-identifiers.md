@@ -4,6 +4,8 @@ title: "Short URL identifier allocation"
 category: "backend"
 summary: "Allocate compact resolvable IDs with collision handling and explicit predictability requirements."
 discoveryDecision: 0
+discoveryAppliesWhen: "Predictability is acceptable for public links."
+discoveryCaveat: "Base62 is an encoding, not an entropy source."
 aliases: ["base62","url shortener","id blocks","short link collision","url kısaltıcı","kısa bağlantı kodu","URL kısaltma","benzersiz bağlantı kimliği"]
 decisions: [{"when":"Predictability is acceptable for public links","use":"Allocate unique IDs centrally or in disjoint blocks and encode them in Base62.","tradeoff":"Block allocation trades throughput for gaps and preserves some ordering information."},{"when":"Guessing a link would disclose an unlisted resource","use":"Use sufficiently random identifiers with a unique constraint and enforce authorization at the destination.","tradeoff":"Longer IDs reduce guessing and the database remains the collision authority."}]
 checks: ["Generate concurrent IDs on separate workers and assert uniqueness.","Check expired, updated and unauthorized destinations through the redirect entry point."]

@@ -4,6 +4,8 @@ title: "Persistent playback queue and resume behavior"
 category: "product"
 summary: "Keep shuffle and playback progress coherent across pauses, crashes and playlist edits."
 discoveryDecision: 0
+discoveryAppliesWhen: "Users expect the current sequence to survive app restart."
+discoveryCaveat: "Re-shuffling on every resume can replay and skip clips."
 aliases: ["resume playlist","persistent shuffle","playback queue","resume music","track cursor","müzikte kaldığı yerden devam etme","karışık çalma sırasını saklama","cihaz kapanınca aynı sıra"]
 decisions: [{"when":"Users expect the current sequence to survive app restart","use":"Persist queue item identities and progress together, and define how deleted items are skipped.","tradeoff":"Snapshot state adds storage and requires a versioned format."},{"when":"Sessions are disposable or deliberately restart the order","use":"Persist minimal state and explicitly signal that resume starts a new sequence.","tradeoff":"Restart is cheap but can feel like lost progress."}]
 checks: ["Restart after repeated IDs and verify the next distinct entry is preserved.","Remove the current track during a pause and verify the published resume rule."]
